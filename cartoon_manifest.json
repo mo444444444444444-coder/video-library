@@ -31,14 +31,16 @@
     "ماذا فعل كوكو في يوم المطر الطويل؟ | كوكو",
     "كوكو يصنع صديقًا جديدًا! كيف ساعد الخجول؟ | كوكو",
     "من أين يأتي هذا الصوت الغريب في الحديقة؟ | كوكو",
-    "لماذا يبكي كوكو من الألم؟ السبب مفاجأة! | كوكو"
+    "لماذا يبكي كوكو من الألم؟ السبب مفاجأة! | كوكو",
+    "كوكو يرفض مشاركة ألعابه! ماذا حدث له؟ | كوكو"
    ],
    "remote": {
     "23": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "24": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "25": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "26": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "28": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -54,7 +56,8 @@
     "23": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "24": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "25": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "26": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "26": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    },
    "titles": {
     "21": "من سرق اللؤلؤة؟ لغز الشعاب المرجانية | حكايات المحيط - الجزء الأول",
@@ -62,7 +65,8 @@
     "23": "من صاحب الصوت العميق داخل السفينة الغارقة؟ | حكايات المحيط - الجزء الأول",
     "24": "سر الحوت الأزرق الحزين في السفينة الغارقة | حكايات المحيط - الجزء الثاني",
     "25": "فقاعةٌ تتكلم في قاع البحر! ما سرّها؟ | حكايات المحيط (الجزء ١)",
-    "26": "هل وصلت الفقاعة إلى ملكة الأصداف قبل الغروب؟ | حكايات المحيط (الجزء ٢)"
+    "26": "هل وصلت الفقاعة إلى ملكة الأصداف قبل الغروب؟ | حكايات المحيط (الجزء ٢)",
+    "27": "نجمة بحرٍ صغيرة تبكي وحدها! هل ستجد أمها؟ | حكايات المحيط"
    }
   },
   {
@@ -74,14 +78,16 @@
     "لماذا نرى البرق أولًا ثم نسمع الرعد؟ | علوم للأطفال",
     "لماذا ماء البحر مالح وماء النهر عذب؟ | علوم للأطفال",
     "كيف تطير طائرةٌ أثقل من الفيل؟ السرّ في الأجنحة! | علوم للأطفال",
-    "هل يتغير شكل القمر حقًّا؟ الحقيقة ستفاجئك! | علوم للأطفال"
+    "هل يتغير شكل القمر حقًّا؟ الحقيقة ستفاجئك! | علوم للأطفال",
+    "كيف تتحول بذرةٌ صغيرة إلى شجرةٍ عملاقة؟ | علوم للأطفال"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "4": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "5": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "5": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "6": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -105,6 +111,17 @@
    "pref": "numbers",
    "eps": [
     "تعلّم العدّ ١ ٢ ٣ مع كوكو وريما! | تعلّم الأرقام"
+   ],
+   "remote": {
+    "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+   }
+  },
+  {
+   "id": "riddles",
+   "title": "سلسلة ألغاز وأجوبة",
+   "pref": "riddles",
+   "eps": [
+    "هل تستطيع حلّ هذه الألغاز؟ تحدّى نفسك مع كوكو وريما! | ألغاز وأجوبة"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
