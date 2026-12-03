@@ -108,13 +108,15 @@
     "تعلّم حرف الألف مع كوكو وريما | الحروف للأطفال",
     "تعلّم حرف الباء مع كوكو وريما | الحروف للأطفال",
     "ما هذا الحرف ذو النقطتين؟ تعلّم حرف التاء مع كوكو وريما! | تعلّم الحروف",
-    "ما هذا الحرف ذو الثلاث نقاط؟ تعلّم حرف الثاء! | تعلّم الحروف"
+    "ما هذا الحرف ذو الثلاث نقاط؟ تعلّم حرف الثاء! | تعلّم الحروف",
+    "ما هذا الحرف ذو النقطة تحت؟ تعلّم حرف الجيم! | تعلّم الحروف"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "4": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "4": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "5": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -135,10 +137,12 @@
    "title": "سلسلة ألغاز وأجوبة",
    "pref": "riddles",
    "eps": [
-    "هل تستطيع حلّ هذه الألغاز؟ تحدّى نفسك مع كوكو وريما! | ألغاز وأجوبة"
+    "هل تستطيع حلّ هذه الألغاز؟ تحدّى نفسك مع كوكو وريما! | ألغاز وأجوبة",
+    "لغزان صعبان! هل تحلّهما قبل أن نكشف الجواب؟ | ألغاز وأجوبة ٢"
    ],
    "remote": {
-    "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   }
  ]
