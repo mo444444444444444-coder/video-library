@@ -3,3 +3,5 @@
 .chan.has-mark{background:none;border:0;padding:0}
 .ep .chan{margin:0 2px 10px;max-width:calc(100% - 4px);box-sizing:border-box}
 .ep{padding:16px 18px}
+.chan.has-mark img{height:40px;width:auto;max-width:100%;display:block}
+.chan.has-mark{margin:0 0 10px;padding:0}
