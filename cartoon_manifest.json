@@ -35,7 +35,8 @@
     "كوكو يرفض مشاركة ألعابه! ماذا حدث له؟ | كوكو",
     "كاد كوكو يعبر الشارع وحده! هل تعرف الطريقة الآمنة؟ | كوكو",
     "من كسر الإناء؟ كوكو يخفي سرًّا! | كوكو",
-    "غرفة كوكو مليئة بالفوضى! كيف رتّبها في دقائق؟ | كوكو"
+    "غرفة كوكو مليئة بالفوضى! كيف رتّبها في دقائق؟ | كوكو",
+    "كوكو يصرخ على ريما! الكلمتان السحريتان اللتان غيّرتا كل شيء"
    ],
    "remote": {
     "23": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
@@ -46,7 +47,8 @@
     "28": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "29": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "30": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "31": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "31": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "32": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -54,7 +56,8 @@
    "title": "سلسلة حكايات المحيط",
    "pref": "ocean",
    "eps": [
-    "حكايات المحيط: حلقة %d"
+    "حكايات المحيط: حلقة %d",
+    "هل ستعود المنارة للإضاءة؟ نهاية مغامرة اللؤلؤة المضيئة! (الجزء 2)"
    ],
    "remote": {
     "21": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
@@ -66,7 +69,8 @@
     "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "28": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "29": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "30": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "30": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "31": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    },
    "titles": {
     "21": "من سرق اللؤلؤة؟ لغز الشعاب المرجانية | حكايات المحيط - الجزء الأول",
@@ -116,7 +120,8 @@
     "ما هذا الحرف ذو النقطتين؟ تعلّم حرف التاء مع كوكو وريما! | تعلّم الحروف",
     "ما هذا الحرف ذو الثلاث نقاط؟ تعلّم حرف الثاء! | تعلّم الحروف",
     "ما هذا الحرف ذو النقطة تحت؟ تعلّم حرف الجيم! | تعلّم الحروف",
-    "ما هذا الحرف الذي يشبه الجيم؟ تعلّم حرف الحاء! | تعلّم الحروف"
+    "ما هذا الحرف الذي يشبه الجيم؟ تعلّم حرف الحاء! | تعلّم الحروف",
+    "حرف الخاء! خروف وخيمة وخبز وخيار، هل تحفظونها كلها؟"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
@@ -124,7 +129,8 @@
     "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "4": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "5": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "6": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "6": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "7": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -134,12 +140,14 @@
    "eps": [
     "تعلّم العدّ ١ ٢ ٣ مع كوكو وريما! | تعلّم الأرقام",
     "تعلّم الأرقام ٤ ٥ ٦ مع كوكو وريما! | تعلّم الأرقام",
-    "تعلّم الأرقام ٧ ٨ ٩ مع كوكو وريما! | تعلّم الأرقام"
+    "تعلّم الأرقام ٧ ٨ ٩ مع كوكو وريما! | تعلّم الأرقام",
+    "الرقم عشرة! كيف نعدّ حتى مئة بسرعة؟ العدّ بالعشرات"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "4": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -148,11 +156,13 @@
    "pref": "riddles",
    "eps": [
     "هل تستطيع حلّ هذه الألغاز؟ تحدّى نفسك مع كوكو وريما! | ألغاز وأجوبة",
-    "لغزان صعبان! هل تحلّهما قبل أن نكشف الجواب؟ | ألغاز وأجوبة ٢"
+    "لغزان صعبان! هل تحلّهما قبل أن نكشف الجواب؟ | ألغاز وأجوبة ٢",
+    "لغزان في دقيقة! هل تعرف من هو ملك الغابة وما هي الثمرة الحمراء؟"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   }
  ]
