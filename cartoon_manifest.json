@@ -32,7 +32,8 @@
     "كوكو يصنع صديقًا جديدًا! كيف ساعد الخجول؟ | كوكو",
     "من أين يأتي هذا الصوت الغريب في الحديقة؟ | كوكو",
     "لماذا يبكي كوكو من الألم؟ السبب مفاجأة! | كوكو",
-    "كوكو يرفض مشاركة ألعابه! ماذا حدث له؟ | كوكو"
+    "كوكو يرفض مشاركة ألعابه! ماذا حدث له؟ | كوكو",
+    "كاد كوكو يعبر الشارع وحده! هل تعرف الطريقة الآمنة؟ | كوكو"
    ],
    "remote": {
     "23": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
@@ -40,7 +41,8 @@
     "25": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "26": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "28": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "28": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "29": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -57,7 +59,8 @@
     "24": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "25": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "26": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "27": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "28": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    },
    "titles": {
     "21": "من سرق اللؤلؤة؟ لغز الشعاب المرجانية | حكايات المحيط - الجزء الأول",
@@ -66,7 +69,8 @@
     "24": "سر الحوت الأزرق الحزين في السفينة الغارقة | حكايات المحيط - الجزء الثاني",
     "25": "فقاعةٌ تتكلم في قاع البحر! ما سرّها؟ | حكايات المحيط (الجزء ١)",
     "26": "هل وصلت الفقاعة إلى ملكة الأصداف قبل الغروب؟ | حكايات المحيط (الجزء ٢)",
-    "27": "نجمة بحرٍ صغيرة تبكي وحدها! هل ستجد أمها؟ | حكايات المحيط"
+    "27": "نجمة بحرٍ صغيرة تبكي وحدها! هل ستجد أمها؟ | حكايات المحيط",
+    "28": "صوتٌ غامض يتردد في أعماق البحر! من صاحبه؟ | حكايات المحيط"
    }
   },
   {
@@ -97,12 +101,14 @@
    "eps": [
     "تعلّم حرف الألف مع كوكو وريما | الحروف للأطفال",
     "تعلّم حرف الباء مع كوكو وريما | الحروف للأطفال",
-    "ما هذا الحرف ذو النقطتين؟ تعلّم حرف التاء مع كوكو وريما! | تعلّم الحروف"
+    "ما هذا الحرف ذو النقطتين؟ تعلّم حرف التاء مع كوكو وريما! | تعلّم الحروف",
+    "ما هذا الحرف ذو الثلاث نقاط؟ تعلّم حرف الثاء! | تعلّم الحروف"
    ],
    "remote": {
     "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
     "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
-    "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "3": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "4": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
@@ -110,10 +116,12 @@
    "title": "سلسلة تعلّم الأرقام",
    "pref": "numbers",
    "eps": [
-    "تعلّم العدّ ١ ٢ ٣ مع كوكو وريما! | تعلّم الأرقام"
+    "تعلّم العدّ ١ ٢ ٣ مع كوكو وريما! | تعلّم الأرقام",
+    "تعلّم الأرقام ٤ ٥ ٦ مع كوكو وريما! | تعلّم الأرقام"
    ],
    "remote": {
-    "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
+    "1": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/",
+    "2": "https://mo444444444444444-coder.github.io/video-library-2/cartoon/"
    }
   },
   {
