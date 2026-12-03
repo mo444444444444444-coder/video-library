@@ -9,7 +9,7 @@ def card(pref,i,title,remote=None):
     f=f"{pref}-ep{i:02d}"
     base=f
     if remote:
-        f="/downloads/vlib2/cartoon/"+f; base=remote+base
+        f=("/downloads/vlib3/cartoon/" if "video-library-3" in remote else "/downloads/vlib2/cartoon/")+f; base=remote+base
     if not os.path.exists(f+".mp4"): return ""
     if not os.path.exists(f+".jpg"): subprocess.run(['ffmpeg','-v','error','-y','-ss','3','-i',f+'.mp4','-frames:v','1','-vf','scale=480:-2','-q:v','5',f+'.jpg'])
     d,mb,h=info(f+".mp4")
