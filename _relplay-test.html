@@ -1,9 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>release play test</title>
-<video id="v" controls muted playsinline preload="auto" width="480" src="https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/koko-ep21.mp4"></video>
-<pre id="o">loading</pre>
-<script>
-var v=document.getElementById('v'),o=document.getElementById('o');
-function s(){o.textContent='state='+v.readyState+' err='+(v.error?v.error.code:'none')+' dur='+v.duration+' size='+v.videoWidth+'x'+v.videoHeight+' t='+v.currentTime}
-v.addEventListener('loadeddata',function(){v.play().catch(function(e){o.textContent='playerr '+e})});
-setInterval(s,500);
-</script>
