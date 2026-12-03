@@ -1,0 +1,3 @@
+.chan{display:inline-block;font:700 12px/1.2 sans-serif;color:#e0b655;background:rgba(224,182,85,.12);border:1px solid rgba(224,182,85,.35);border-radius:999px;padding:3px 10px;margin:0 0 8px}
+.chan img{display:block;height:22px;width:auto}
+.chan.has-mark{background:none;border:0;padding:0}
