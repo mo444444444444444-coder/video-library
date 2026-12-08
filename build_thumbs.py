@@ -1,13 +1,21 @@
 import os, re, shutil, subprocess
 SRC='/downloads/thumbs/1280x720'; SRV='/downloads/thumbs/1080x1920'; D='/tmp/vl/thumbs/img'
 os.makedirs(D, exist_ok=True)
+AR2EN=str.maketrans('٠١٢٣٤٥٦٧٨٩','0123456789')
+NEW={'nasiha':{61:'قايمة قبل السوق',62:'متذاكرش وانت تعبان',63:'الجنيهات الصغيرة بتعمل مبلغ كبير',64:'شمس الصبح شوية تفرق في تركيزك ونومك',65:'صندوق طوارئ صغير يسندك وقت الأزمة',66:'آخر مرة قلت لأمك أو أبوك كلمة حلوة؟',67:'العشا من غير موبايلات: اللمّة اللي ولادك هيفتكروها',68:'اقلب العلبة واقرا المكونات قبل ما تشتري',69:'ادّخر أول ما الراتب ينزل، مش آخر الشهر',70:'قوم وامشي: حرّك رقبتك وكتافك وفرد ضهرك'},
+     'maalouma':{61:'بحيرة نصفها وردي ونصفها أزرق؟',62:'بحيرة سدّ بركان طريقها إلى البحر؟',63:'جزيرة انفصلت عن قارة بسبب البحر؟',64:'قرش يسبح في بحيرة عذبة؟',65:'جزيرة تجمع النار والجليد في مكان واحد؟',66:'جزيرة تشطرها سلسلة جبال جليدية؟',67:'شبه جزيرة كاملة تشتعل بالبراكين؟',68:'سخالين.. جزيرة أكبر من دول كاملة',69:'بحيرة تسبح فيها أسماك أكثر من أي بحيرة في العالم.',70:'شبه جزيرة تفصل خليجا عن المحيط، أين هي؟'}}
 def titles(ser):
-    s=open('/tmp/vl/%s/index.html'%ser,encoding='utf-8').read()
+    s=open('/tmp/vl/thumbs/index.html',encoding='utf-8').read()
     out={}
-    for c in re.findall(r'<h2>(.*?)</h2>',s,re.S):
-        t=re.sub(r'<[^>]+>',' ',c); t=re.sub(r'\s+',' ',t).strip()
-        m=re.match(r'(\d+)\s+(.*)',t)
-        if m: out[int(m.group(1))]=m.group(2)
+    for chunk in s.split('<article')[1:]:
+        if 'data-cat="%s"'%ser not in chunk: continue
+        me=re.search(r'<span class="ep">الحلقة ([٠-٩]+)</span>',chunk)
+        mh=re.search(r'<h2>(.*?)</h2>',chunk,re.S)
+        if not (me and mh): continue
+        n=int(me.group(1).translate(AR2EN))
+        t=re.sub(r'<[^>]+>',' ',mh.group(1)); t=re.sub(r'\s+',' ',t).strip()
+        out[n]=t
+    out.update(NEW[ser])
     return out
 T1=titles('nasiha'); T2=titles('maalouma')
 HOOK1={1:'الرخيص<br>بيغلّى',2:'فلوسك<br>هتتضاعف إمتى؟',3:'راتبك بيخلص<br>قبل آخر الشهر؟',4:'استنى يوم واحد<br>قبل ما تضغط',5:'أصعب كلمة<br>في العلاقات',6:'قاعدة<br>الدقيقتين',7:'قبل ما تنصح<br>اسأل سؤال',8:'ليه اعتذارك<br>مش مقبول؟',9:'ارفض<br>بلطف',10:'غضبان؟<br>متبعتش'}
@@ -15,7 +23,7 @@ HOOK2={1:'قناة واحدة<br>بـ ١٠ مليار دولار',2:'مصر كل
 def ar(n): return str(n).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
 cards={'nasiha':[],'maalouma':[]}
 for ser,pre,ttl,label in [('nasiha','n',T1,'نصيحة'),('maalouma','m',T2,'معلومة')]:
-    for i in range(1,61):
+    for i in range(1,71):
         base='%s%02d'%(pre,i)
         src='%s/%s.png'%(SRC,base); assert os.path.exists(src),src
         shutil.copy2(src,'%s/%s.png'%(D,base))
@@ -59,8 +67,8 @@ p.secdesc{margin:6px 0 2px;color:#9fb0c8;font-size:14px;line-height:1.7}
 .dl2{display:block;text-align:center;padding:12px 6px;border-radius:12px;background:transparent;border:2px solid #ffd166;color:#ffd166;font-weight:800;text-decoration:none;font-size:14px}
 footer{text-align:center;color:#7d8ca6;font-size:13px;padding:26px 18px 40px;line-height:1.8}
 @media(max-width:420px){header h1{font-size:24px}.grid{gap:14px;padding:10px}}'''
-SEC=[('nasiha','نصيحة على الماشي','١–٦٠','أغلفة حلقات سلسلة النصيحة: شارة صفراء، ولكل حلقة خطها ورقمها وتكوينها.'),
-     ('maalouma','معلومة على الماشي','١–٦٠','أغلفة حلقات سلسلة المعلومة: شارة تركواز، وكل حلقة بلغة بصرية خاصة بموضوعها.')]
+SEC=[('nasiha','نصيحة على الماشي','١–٧٠','أغلفة حلقات سلسلة النصيحة: شارة صفراء، ولكل حلقة خطها ورقمها وتكوينها.'),
+     ('maalouma','معلومة على الماشي','١–٧٠','أغلفة حلقات سلسلة المعلومة: شارة تركواز، وكل حلقة بلغة بصرية خاصة بموضوعها.')]
 secs=''
 for _ser,_title,_rng,_desc in SEC:
     secs+='<section id="%s"><h2 class="sec">%s <span>الحلقات %s</span></h2><p class="secdesc">%s</p><div class="grid">%s</div></section>\n'%(_ser,_title,_rng,_desc,'\n'.join(cards[_ser]))
@@ -70,7 +78,7 @@ html='''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="description" content="أغلفة حلقات سلسلتي نصيحة على الماشي ومعلومة على الماشي، كل غلاف بلغة بصرية خاصة بموضوع حلقته.">
 <style>%s</style></head><body>
 <p class="back"><a href="../">&rarr; المكتبة</a> &middot; <a href="../posters/">البوسترات</a> &middot; <a href="../brand/">هوية القناة</a></p>
-<header><h1>أغلفة الحلقات</h1><p>١٢٠ غلاف: أول ٦٠ حلقة من «نصيحة على الماشي» وأول ٦٠ من «معلومة على الماشي».<br>كل غلاف مرسوم بلغة بصرية خاصة بموضوع حلقته، ورقم الحلقة مقروء حتى على ٣٦٠px.<br>كل غلاف بمقاسين: <span dir="ltr">1280×720</span> للثمبنيل و<span dir="ltr">1080×1920</span> للشورتس.</p></header>
+<header><h1>أغلفة الحلقات</h1><p>١٤٠ غلاف: أول ٧٠ حلقة من «نصيحة على الماشي» وأول ٧٠ من «معلومة على الماشي».<br>كل غلاف مرسوم بلغة بصرية خاصة بموضوع حلقته، ورقم الحلقة مقروء حتى على ٣٦٠px.<br>كل غلاف بمقاسين: <span dir="ltr">1280×720</span> للثمبنيل و<span dir="ltr">1080×1920</span> للشورتس.</p></header>
 <nav class="chips"><a class="chip" href="#nasiha">نصيحة على الماشي</a><a class="chip" href="#maalouma">معلومة على الماشي</a></nav>
 %s
 <footer>المقاسان: <span dir="ltr">1280×720</span> و<span dir="ltr">1080×1920</span> لكل غلاف.<br>الأرقام والخطوط عربية، والصور مرسومة بالكود مش مولّدة.</footer>
