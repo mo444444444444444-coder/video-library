@@ -31,7 +31,7 @@
     }
   }
 
-  shown = more ? STEP : cards.length;
+  shown = STEP;
   render();
 
   if (more) more.addEventListener('click', function () { shown += STEP; render(); });
@@ -62,4 +62,25 @@
     var p = v.play();
     if (p && p.catch) p.catch(function () {});
   });
+
+  // الأعداد في الصفحة الرئيسية بتتحسب من صفحات الأقسام نفسها وقت التحميل
+  var secRows = Array.prototype.slice.call(document.querySelectorAll('.sec[data-count-from]'));
+  if (secRows.length) {
+    secRows.forEach(function (row) {
+      var url = row.getAttribute('data-count-from');
+      var sel = row.getAttribute('data-sel') || 'article.card';
+      var unit = row.getAttribute('data-unit') || '';
+      var badge = row.querySelector('.cnt');
+      fetch(url, {credentials: 'same-origin'}).then(function (r) {
+        if (!r.ok) throw new Error('bad');
+        return r.text();
+      }).then(function (text) {
+        var doc = new DOMParser().parseFromString(text, 'text/html');
+        var n = doc.querySelectorAll(sel).length;
+        if (!n) return;
+        badge.textContent = n + ' ' + unit;
+        badge.hidden = false;
+      }).catch(function () { badge.hidden = true; });
+    });
+  }
 })();
