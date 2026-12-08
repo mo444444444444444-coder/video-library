@@ -27,7 +27,7 @@ for ser,pre,ttl,label in [('nasiha','n',T1,'نصيحة'),('maalouma','m',T2,'م�
 <div class="top"><span class="badge %s">%s</span><span class="ep">الحلقة %s</span></div>
 <h2>%s</h2>
 <a href="img/%s.png" target="_blank" rel="noopener"><img src="img/thumb_%s.jpg" alt="غلاف %s الحلقة %s" loading="lazy" width="640" height="360"></a>
-<div class="btns"><a class="dl" href="img/%s.png" download="%s_ep%s_1280x720.png">تحميل <span dir="ltr">1280×720</span></a><a class="dl2" href="img/%s_v.png" download="%s_ep%s_1080x1920.png">تحميل <span dir="ltr">1080×1920</span></a></div>
+<div class="btns"><a class="dl" href="img/%s.png" download="%s_ep%s_1280x720.png">تحميل <span dir="ltr">1280×720</span></a><a class="dl2" href="img/%s_v.png?v=3" download="%s_ep%s_1080x1920.png">تحميل <span dir="ltr">1080×1920</span></a></div>
 </article>'''%(ser,'n' if pre=='n' else 'm',label,ar(i),full,base,base,label,ar(i),base,label,i,base,label,i))
 css='''*{box-sizing:border-box}
 body{margin:0;background:#0b1020;color:#eef2f8;font-family:"Cairo","Segoe UI",Tahoma,sans-serif}
