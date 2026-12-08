@@ -15,7 +15,7 @@ HOOK2={1:'قناة واحدة<br>بـ ١٠ مليار دولار',2:'مصر كل
 def ar(n): return str(n).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
 cards=[]
 for ser,pre,ttl,label in [('nasiha','n',T1,'نصيحة'),('maalouma','m',T2,'معلومة')]:
-    for i in range(1,21):
+    for i in range(1,31):
         base='%s%02d'%(pre,i)
         src='%s/%s.png'%(SRC,base); assert os.path.exists(src),src
         shutil.copy2(src,'%s/%s.png'%(D,base))
@@ -59,7 +59,7 @@ html='''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="description" content="أغلفة حلقات سلسلتي نصيحة على الماشي ومعلومة على الماشي، كل غلاف بلغة بصرية خاصة بموضوع حلقته.">
 <style>%s</style></head><body>
 <p class="back"><a href="../">&rarr; المكتبة</a></p>
-<header><h1>أغلفة الحلقات</h1><p>٤٠ غلاف: أول ٢٠ حلقة من «نصيحة على الماشي» وأول ٢٠ من «معلومة على الماشي».<br>كل غلاف مرسوم بلغة بصرية خاصة بموضوع حلقته، ورقم الحلقة مقروء حتى على ٣٦٠px.<br>كل غلاف بمقاسين: <span dir="ltr">1280×720</span> للثمبنيل و<span dir="ltr">1080×1920</span> للشورتس.</p></header>
+<header><h1>أغلفة الحلقات</h1><p>٦٠ غلاف: أول ٣٠ حلقة من «نصيحة على الماشي» وأول ٣٠ من «معلومة على الماشي».<br>كل غلاف مرسوم بلغة بصرية خاصة بموضوع حلقته، ورقم الحلقة مقروء حتى على ٣٦٠px.<br>كل غلاف بمقاسين: <span dir="ltr">1280×720</span> للثمبنيل و<span dir="ltr">1080×1920</span> للشورتس.</p></header>
 <nav class="chips" id="chips"><button class="on" data-f="all">الكل</button><button data-f="nasiha">نصيحة</button><button data-f="maalouma">معلومة</button></nav>
 <main id="grid">%s</main>
 <footer>المقاسان: <span dir="ltr">1280×720</span> و<span dir="ltr">1080×1920</span> لكل غلاف.<br>الأرقام والخطوط عربية، والصور مرسومة بالكود مش مولّدة.</footer>
