@@ -13,9 +13,9 @@ T1=titles('nasiha'); T2=titles('maalouma')
 HOOK1={1:'الرخيص<br>بيغلّى',2:'فلوسك<br>هتتضاعف إمتى؟',3:'راتبك بيخلص<br>قبل آخر الشهر؟',4:'استنى يوم واحد<br>قبل ما تضغط',5:'أصعب كلمة<br>في العلاقات',6:'قاعدة<br>الدقيقتين',7:'قبل ما تنصح<br>اسأل سؤال',8:'ليه اعتذارك<br>مش مقبول؟',9:'ارفض<br>بلطف',10:'غضبان؟<br>متبعتش'}
 HOOK2={1:'قناة واحدة<br>بـ ١٠ مليار دولار',2:'مصر كلها<br>على شريط',3:'السد اللي<br>حبس النيل',4:'مضيق واحد<br>يتحكم في النفط',5:'أكبر صحراء<br>في العالم... تلج!',6:'دلتا النيل<br>مروحة خضرا',7:'أين تنتهي أوروبا<br>وتبدأ أفريقيا؟',8:'بحر اختفى<br>في ٦٠ سنة',9:'أخفض مكان<br>على الأرض',10:'عين في قلب<br>الصحرا'}
 def ar(n): return str(n).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
-cards=[]
+cards={'nasiha':[],'maalouma':[]}
 for ser,pre,ttl,label in [('nasiha','n',T1,'نصيحة'),('maalouma','m',T2,'معلومة')]:
-    for i in range(1,51):
+    for i in range(1,61):
         base='%s%02d'%(pre,i)
         src='%s/%s.png'%(SRC,base); assert os.path.exists(src),src
         shutil.copy2(src,'%s/%s.png'%(D,base))
@@ -23,7 +23,7 @@ for ser,pre,ttl,label in [('nasiha','n',T1,'نصيحة'),('maalouma','m',T2,'م�
         shutil.copy2(vsrc,'%s/%s_v.png'%(D,base))
         subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vf','scale=640:-1','-q:v','4','%s/thumb_%s.jpg'%(D,base)],check=True)
         full = T1[i] if pre=='n' else T2[i]
-        cards.append('''<article class="card" data-cat="%s">
+        cards[ser].append('''<article class="card" data-cat="%s">
 <div class="top"><span class="badge %s">%s</span><span class="ep">الحلقة %s</span></div>
 <h2>%s</h2>
 <a href="img/%s.png" target="_blank" rel="noopener"><img src="img/thumb_%s.jpg" alt="غلاف %s الحلقة %s" loading="lazy" width="640" height="360"></a>
@@ -36,9 +36,15 @@ header{padding:14px 18px 6px;text-align:center}
 header h1{margin:0 0 8px;font-size:30px;color:#ffd166}
 header p{margin:0;color:#9fb0c8;font-size:15px;line-height:1.7}
 .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:14px 12px 6px}
-.chips button{font-family:inherit;font-size:15px;font-weight:800;padding:10px 20px;border-radius:999px;background:#16203a;color:#cfe0ff;border:1px solid #2a3556;cursor:pointer}
-.chips button.on{background:#ffd166;color:#1b1b1b;border-color:#ffd166}
-main{max-width:1200px;margin:0 auto;padding:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+
+main,section{max-width:1200px;margin:0 auto;padding:0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;padding:6px 0 22px}
+section{padding-top:18px;scroll-margin-top:12px}
+h2.sec{margin:0;font-size:24px;color:#ffd166;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2.sec span{font-size:15px;font-weight:700;color:#9fb0c8}
+p.secdesc{margin:6px 0 2px;color:#9fb0c8;font-size:14px;line-height:1.7}
+.chip{display:inline-block;padding:10px 20px;border-radius:999px;background:#16203a;color:#cfe0ff;border:1px solid #2a3556;text-decoration:none;font-weight:800;font-size:15px}
+.chip:hover{background:#1d2a4a}
 .card{background:#131c33;border:1px solid #1f2b47;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px}
 .card.hide{display:none}
 .top{display:flex;justify-content:space-between;align-items:center}
@@ -52,23 +58,22 @@ main{max-width:1200px;margin:0 auto;padding:14px;display:grid;grid-template-colu
 .dl{display:block;text-align:center;padding:12px 6px;border-radius:12px;background:#ffd166;color:#1b1b1b;font-weight:800;text-decoration:none;font-size:14px}
 .dl2{display:block;text-align:center;padding:12px 6px;border-radius:12px;background:transparent;border:2px solid #ffd166;color:#ffd166;font-weight:800;text-decoration:none;font-size:14px}
 footer{text-align:center;color:#7d8ca6;font-size:13px;padding:26px 18px 40px;line-height:1.8}
-@media(max-width:420px){header h1{font-size:24px}main{padding:10px;gap:14px}}'''
+@media(max-width:420px){header h1{font-size:24px}.grid{gap:14px;padding:10px}}'''
+SEC=[('nasiha','نصيحة على الماشي','١–٦٠','أغلفة حلقات سلسلة النصيحة: شارة صفراء، ولكل حلقة خطها ورقمها وتكوينها.'),
+     ('maalouma','معلومة على الماشي','١–٦٠','أغلفة حلقات سلسلة المعلومة: شارة تركواز، وكل حلقة بلغة بصرية خاصة بموضوعها.')]
+secs=''
+for _ser,_title,_rng,_desc in SEC:
+    secs+='<section id="%s"><h2 class="sec">%s <span>الحلقات %s</span></h2><p class="secdesc">%s</p><div class="grid">%s</div></section>\n'%(_ser,_title,_rng,_desc,'\n'.join(cards[_ser]))
 html='''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أغلفة الحلقات — مكتبة الفيديو</title>
 <meta name="description" content="أغلفة حلقات سلسلتي نصيحة على الماشي ومعلومة على الماشي، كل غلاف بلغة بصرية خاصة بموضوع حلقته.">
 <style>%s</style></head><body>
-<p class="back"><a href="../">&rarr; المكتبة</a></p>
-<header><h1>أغلفة الحلقات</h1><p>١٠٠ غلاف: أول ٥٠ حلقة من «نصيحة على الماشي» وأول ٥٠ من «معلومة على الماشي».<br>كل غلاف مرسوم بلغة بصرية خاصة بموضوع حلقته، ورقم الحلقة مقروء حتى على ٣٦٠px.<br>كل غلاف بمقاسين: <span dir="ltr">1280×720</span> للثمبنيل و<span dir="ltr">1080×1920</span> للشورتس.</p></header>
-<nav class="chips" id="chips"><button class="on" data-f="all">الكل</button><button data-f="nasiha">نصيحة</button><button data-f="maalouma">معلومة</button></nav>
-<main id="grid">%s</main>
+<p class="back"><a href="../">&rarr; المكتبة</a> &middot; <a href="../posters/">البوسترات</a> &middot; <a href="../brand/">هوية القناة</a></p>
+<header><h1>أغلفة الحلقات</h1><p>١٢٠ غلاف: أول ٦٠ حلقة من «نصيحة على الماشي» وأول ٦٠ من «معلومة على الماشي».<br>كل غلاف مرسوم بلغة بصرية خاصة بموضوع حلقته، ورقم الحلقة مقروء حتى على ٣٦٠px.<br>كل غلاف بمقاسين: <span dir="ltr">1280×720</span> للثمبنيل و<span dir="ltr">1080×1920</span> للشورتس.</p></header>
+<nav class="chips"><a class="chip" href="#nasiha">نصيحة على الماشي</a><a class="chip" href="#maalouma">معلومة على الماشي</a></nav>
+%s
 <footer>المقاسان: <span dir="ltr">1280×720</span> و<span dir="ltr">1080×1920</span> لكل غلاف.<br>الأرقام والخطوط عربية، والصور مرسومة بالكود مش مولّدة.</footer>
-<script>
-var c=document.getElementById('chips');
-c.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
-var bs=c.querySelectorAll('button');for(var i=0;i<bs.length;i++)bs[i].classList.toggle('on',bs[i]===b);
-var f=b.getAttribute('data-f'),cards=document.querySelectorAll('.card');
-for(var j=0;j<cards.length;j++)cards[j].classList.toggle('hide',f!=='all'&&cards[j].getAttribute('data-cat')!==f);});
-</script></body></html>'''%(css,'\n'.join(cards))
+</body></html>'''%(css,secs)
 open('/tmp/vl/thumbs/index.html','w',encoding='utf-8').write(html)
 print('cards',len(cards))
