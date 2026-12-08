@@ -1,47 +1,127 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>هوية قناة نصيحة على الماشي</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#120B22;color:#FFF1DC;font-family:Tahoma,Arial,sans-serif}
-.back{margin:16px 18px 0}.back a{color:#FF9F73;text-decoration:none;font-weight:700}
-header{padding:18px;text-align:center}header h1{margin:0 0 8px;font-size:26px;color:#FF6B35}
-header p{margin:0;color:#C9B8D8;font-size:15px;line-height:1.7}
-main{max-width:860px;margin:0 auto;padding:16px}
-.card{background:#1B1130;border:1px solid #33205E;border-radius:18px;padding:16px;margin-bottom:18px}
-.card h2{margin:0 0 4px;font-size:19px}.card .dim{color:#B9A6C9;font-size:14px;margin:0 0 12px}
-.card img{width:100%;height:auto;border-radius:12px;display:block}
-.wm{display:flex;gap:16px;align-items:center}
-.wm .d{background:#180F2E;border-radius:14px;padding:10px}.wm .l{background:#FFF1DC;border-radius:14px;padding:10px}
-.wm img{width:150px;height:150px}
-.dl{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:12px;background:#FF6B35;color:#180F2E;font-weight:800;text-decoration:none}
-footer{text-align:center;color:#7d6f8f;font-size:13px;padding:20px 18px 40px}
-</style></head><body>
-<p class="back"><a href="../">&rarr; المكتبة</a></p>
-<header><h1>هوية قناة «نصيحة على الماشي»</h1><p>الملفات النهائية PNG بالمقاسات المطلوبة، من غير صور ناس.</p></header>
-<main>
-<div class="card">
-<h2>صورة البروفايل — 1000×1000</h2>
-<p class="dim">تشتغل زي ما هي على يوتيوب (800×800) وفيسبوك.</p>
-<img src="img/profile_1000.png" alt="صورة بروفايل نصيحة على الماشي">
-<a class="dl" href="img/profile_1000.png" download="nasiha_profile_1000.png">تحميل PNG</a>
-</div>
-<div class="card">
-<h2>بانر يوتيوب — 2040×1152</h2>
-<p class="dim">كل النص جوه المنطقة الآمنة 1235×338 في النص، فمش هيتقص على الموبايل ولا التلفزيون.</p>
-<img src="img/banner_2048x1152.png" alt="بانر يوتيوب">
-<a class="dl" href="img/banner_2048x1152.png" download="nasiha_banner_2048x1152.png">تحميل PNG</a>
-</div>
-<div class="card">
-<h2>غلاف فيسبوك — 851×315</h2>
-<p class="dim">نفس النظام، والنص في النص عشان يبان على الموبايل.</p>
-<img src="img/fb_cover_851x315.png" alt="غلاف فيسبوك">
-<a class="dl" href="img/fb_cover_851x315.png" download="nasiha_fb_cover_851x315.png">تحميل PNG</a>
-</div>
-<div class="card">
-<h2>ووترمارك يوتيوب — 150×150</h2>
-<p class="dim">خلفية شفافة. باين على الفيديو الغامق والفاتح.</p>
-<div class="wm"><div style="background:#180F2E;border-radius:14px;padding:10px;line-height:0"><img src="img/watermark_150.png" alt="ووترمارك على غامق"></div><div style="background:#FFF1DC;border-radius:14px;padding:10px;line-height:0"><img src="img/watermark_150.png" alt="ووترمارك على فاتح"></div></div>
-<a class="dl" href="img/watermark_150.png" download="nasiha_watermark_150.png">تحميل PNG</a>
-</div>
-</main>
-<footer>الألوان: كورال #FF6B35 وكريمي #FFF1DC وحبر #180F2E. الخط: Baloo Bhaijaan 2 للاسم و IBM Plex Sans Arabic للسطر التاني.</footer>
+<title>هوية القنوات — مكتبة الفيديو</title>
+<meta name="description" content="لوجو كل قناة بكل الأشكال والألوان، وملفات البروفايل والبانر والغلاف">
+<meta name="theme-color" content="#0b1a33">
+<style>/* مكتبة الفيديو — تنسيق موحّد، أولوية للموبايل 360 */
+:root{
+  --bg:#0b1a33; --bg2:#10264a; --line:#2a4373; --ink:#f3ecd8; --dim:#a9b6cc;
+  --gold:#e0b655; --gold2:#f2d68a; --ok:#3fbf8f; --warn:#ffce6b;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.7;
+  overflow-x:hidden}
+a{color:inherit}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding:10px 14px;background:rgba(11,26,51,.96);border-bottom:1px solid var(--line)}
+.topbar a{color:var(--gold2);text-decoration:none;font-weight:700;font-size:15px;padding:6px 4px;min-height:36px;display:inline-flex;align-items:center}
+.topbar .brand{font-size:13px;color:var(--dim)}
+.head{text-align:center;padding:18px 14px 6px;max-width:560px;margin:0 auto}
+.head h1{margin:0;color:var(--gold);font-size:24px;line-height:1.35}
+.head p{margin:6px 0 0;color:var(--dim);font-size:14px}
+.count{display:inline-block;margin:10px 0 0;padding:4px 14px;border:1px solid var(--line);border-radius:999px;
+  font-size:13px;color:var(--gold2);background:var(--bg2)}
+
+.tools{max-width:560px;margin:10px auto 0;padding:0 12px}
+.search{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:#0e2044;
+  color:var(--ink);font:inherit;font-size:16px;padding:10px 14px}
+.search::placeholder{color:#8b9ab3}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#122a52;color:#cfdcf2;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--gold);color:#1b1200;border-color:var(--gold)}
+
+main.grid{max-width:560px;margin:0 auto;padding:12px 12px 8px;display:grid;gap:14px}
+@media(min-width:620px){main.grid{max-width:900px;grid-template-columns:1fr 1fr}}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card.hide{display:none}
+.thumb{position:relative;background:#081426}
+.thumb img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain;background:#081426}
+.noimg{display:grid;place-items:center;min-height:64px;color:#6d7d99;font-size:13px}
+.num{position:absolute;top:8px;inset-inline-start:8px;background:rgba(224,182,85,.95);color:#1b1200;
+  font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px}
+.play{position:absolute;top:50%;inset-inline-start:50%;transform:translate(-50%,-50%);
+  width:56px;height:56px;border-radius:50%;border:0;background:rgba(224,182,85,.95);color:#1b1200;
+  font-size:22px;font-weight:800;cursor:pointer;display:grid;place-items:center;padding:0}
+.play:active{transform:translate(-50%,-50%) scale(.95)}
+.thumb video{display:block;width:100%;height:auto;background:#000}
+.body{padding:12px 14px 14px}
+.body h2{margin:0;font-size:17px;line-height:1.55;font-weight:700}
+.tags{margin:6px 0 0;color:var(--gold2);font-size:12.5px}
+.note{margin:8px 0 0;color:var(--warn);font-size:12.5px;border:1px solid rgba(255,206,107,.35);
+  border-radius:8px;padding:4px 8px;display:inline-block}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.dl{flex:1 1 140px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--gold);color:#1b1200;font-weight:800;font-size:15px;text-decoration:none;border-radius:12px}
+.dl.off{background:#22314f;color:#8b9ab3;font-weight:600}
+.mini{min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line);
+  border-radius:10px;color:var(--gold2);text-decoration:none;font-size:13px;font-weight:700}
+.more{text-align:center;padding:4px 12px 28px}
+.more button{min-height:48px;padding:10px 26px;border-radius:12px;border:1px solid var(--gold);
+  background:transparent;color:var(--gold);font:inherit;font-weight:800;font-size:15px;cursor:pointer}
+.more.hide{display:none}
+.warn{max-width:560px;margin:6px auto 28px;padding:10px 14px;border-radius:12px;
+  border:1px solid rgba(255,206,107,.35);background:rgba(255,206,107,.08);color:var(--warn);font-size:13.5px}
+
+/* صفحات القوائم (الدينية، الهوية) */
+main.list{max-width:560px;margin:0 auto;padding:12px 12px 28px;display:grid;gap:16px}
+.ep{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px}
+.ep h2{margin:0 0 10px;font-size:17px;line-height:1.6;color:var(--gold2);font-weight:700}
+.ep h2 .num{position:static;display:inline-block;margin-inline-end:6px;background:var(--gold);color:#1b1200}
+.pair{display:grid;gap:14px}
+.epfig{margin:0;position:relative}
+.epfig figcaption{font-size:12.5px;color:var(--dim);margin-bottom:6px}
+.epimg{display:block;width:100%;height:auto;border-radius:12px;background:#081426}
+.epfig .play{width:52px;height:52px}
+.epfig .dl{margin-top:8px;width:100%;flex:none}
+.brandprev{background:#fff;border-radius:12px;padding:10px;margin-bottom:10px}
+.brandprev img{display:block;width:100%;height:auto}
+ul.files{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.files li a{display:flex;align-items:center;min-height:48px;padding:8px 12px;border:1px solid var(--line);
+  border-radius:10px;text-decoration:none;font-size:14px;color:var(--ink);background:#0e2044}
+ul.files li a::before{content:"⬇";color:var(--gold);margin-inline-end:10px}
+
+/* الصفحة الرئيسية */
+.gtitle{max-width:560px;margin:20px auto 2px;padding:0 14px;font-size:15px;color:var(--gold);
+  display:flex;align-items:center;gap:10px}
+.gtitle::after{content:"";flex:1;height:1px;background:var(--line)}
+.secs{max-width:560px;margin:0 auto;padding:10px 12px 0;display:grid;gap:10px}
+.sec{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 14px;background:var(--bg2);
+  border:1px solid var(--line);border-radius:16px;text-decoration:none}
+.sec:active{background:#142f5a}
+.sec .ico{flex:none;width:6px;align-self:stretch;border-radius:6px;background:linear-gradient(180deg,var(--gold),rgba(224,182,85,.25))}
+.sec .txt{flex:1;min-width:0}
+.sec .txt b{display:block;font-size:16px;color:var(--gold2);line-height:1.4}
+.sec .txt i{display:block;font-style:normal;font-size:12.5px;color:var(--dim);line-height:1.5}
+.sec .cnt{flex:none;font-size:12.5px;font-weight:800;color:#1b1200;background:var(--gold);
+  border-radius:999px;padding:3px 10px;white-space:nowrap}
+.foot{text-align:center;color:#7d8ca8;font-size:12.5px;padding:26px 14px 34px}
+.foot a{color:var(--gold2);text-decoration:none}
+
+.home .topbar .back{display:none}
+</style>
+</head><body class="">
+<nav class="topbar"><a class="back" href="https://mo444444444444444-coder.github.io/video-library/">→ المكتبة</a><span class="brand">مكتبة الفيديو</span></nav>
+<header class="head"><h1>هوية القنوات</h1><p>لوجو كل قناة بكل الأشكال والألوان، وملفات البروفايل والبانر والغلاف</p><p class="count">3 قنوات · 24 لوجو + 5 ملفات نشر</p></header>
+<main class="list"><section class="ep"><h2>نصيحة على الماشي</h2>
+<div class="brandprev"><img loading="lazy" src="/video-library/brand/channel-naseeha-horizontal-white.png" alt="لوجو نصيحة على الماشي"></div>
+<ul class="files"><li><a href="/video-library/brand/channel-naseeha-horizontal-black.png" download>أفقي · أسود · PNG</a></li><li><a href="/video-library/brand/channel-naseeha-horizontal-black.svg" download>أفقي · أسود · SVG</a></li><li><a href="/video-library/brand/channel-naseeha-horizontal-white.png" download>أفقي · أبيض · PNG</a></li><li><a href="/video-library/brand/channel-naseeha-horizontal-white.svg" download>أفقي · أبيض · SVG</a></li><li><a href="/video-library/brand/channel-naseeha-square-black.png" download>مربع · أسود · PNG</a></li><li><a href="/video-library/brand/channel-naseeha-square-black.svg" download>مربع · أسود · SVG</a></li><li><a href="/video-library/brand/channel-naseeha-square-white.png" download>مربع · أبيض · PNG</a></li><li><a href="/video-library/brand/channel-naseeha-square-white.svg" download>مربع · أبيض · SVG</a></li></ul></section><section class="ep"><h2>معلومة على الماشي</h2>
+<div class="brandprev"><img loading="lazy" src="/video-library/brand/channel-malooma-horizontal-white.png" alt="لوجو معلومة على الماشي"></div>
+<ul class="files"><li><a href="/video-library/brand/channel-malooma-horizontal-black.png" download>أفقي · أسود · PNG</a></li><li><a href="/video-library/brand/channel-malooma-horizontal-black.svg" download>أفقي · أسود · SVG</a></li><li><a href="/video-library/brand/channel-malooma-horizontal-white.png" download>أفقي · أبيض · PNG</a></li><li><a href="/video-library/brand/channel-malooma-horizontal-white.svg" download>أفقي · أبيض · SVG</a></li><li><a href="/video-library/brand/channel-malooma-square-black.png" download>مربع · أسود · PNG</a></li><li><a href="/video-library/brand/channel-malooma-square-black.svg" download>مربع · أسود · SVG</a></li><li><a href="/video-library/brand/channel-malooma-square-white.png" download>مربع · أبيض · PNG</a></li><li><a href="/video-library/brand/channel-malooma-square-white.svg" download>مربع · أبيض · SVG</a></li></ul></section><section class="ep"><h2>السلسلة الدينية</h2>
+<div class="brandprev"><img loading="lazy" src="/video-library/brand/channel-religious-horizontal-white.png" alt="لوجو السلسلة الدينية"></div>
+<ul class="files"><li><a href="/video-library/brand/channel-religious-horizontal-black.png" download>أفقي · أسود · PNG</a></li><li><a href="/video-library/brand/channel-religious-horizontal-black.svg" download>أفقي · أسود · SVG</a></li><li><a href="/video-library/brand/channel-religious-horizontal-white.png" download>أفقي · أبيض · PNG</a></li><li><a href="/video-library/brand/channel-religious-horizontal-white.svg" download>أفقي · أبيض · SVG</a></li><li><a href="/video-library/brand/channel-religious-square-black.png" download>مربع · أسود · PNG</a></li><li><a href="/video-library/brand/channel-religious-square-black.svg" download>مربع · أسود · SVG</a></li><li><a href="/video-library/brand/channel-religious-square-white.png" download>مربع · أبيض · PNG</a></li><li><a href="/video-library/brand/channel-religious-square-white.svg" download>مربع · أبيض · SVG</a></li></ul></section><section class="ep"><h2>ملفات القنوات الجاهزة للنشر</h2>
+<ul class="files">
+<li><a href="https://mo444444444444444-coder.github.io/video-library/brand/img/profile_1000.png" download>صورة بروفايل 1000×1000</a></li>
+<li><a href="https://mo444444444444444-coder.github.io/video-library/brand/img/banner_2048x1152.png" download>بانر يوتيوب 2048×1152</a></li>
+<li><a href="https://mo444444444444444-coder.github.io/video-library/brand/img/fb_cover_851x315.png" download>غلاف فيسبوك 851×315</a></li>
+<li><a href="https://mo444444444444444-coder.github.io/video-library/brand/img/watermark_150.png" download>علامة مائية 150×150</a></li>
+<li><a href="https://mo444444444444444-coder.github.io/video-library/brand/channel-brand-final.zip" download>كل ملفات الهوية في ملف مضغوط</a></li>
+<li><a href="https://mo444444444444444-coder.github.io/video-library-3/fb-kit/">أغلفة وصور بروفايل القنوات الثلاثة (صفحة كاملة)</a></li>
+</ul></section></main>
+<footer class="foot"><a href="https://mo444444444444444-coder.github.io/video-library/">كل الأقسام</a> · تطوير: محمد شعبان محارب</footer>
+<script src="/video-library/assets/lib.js" defer></script>
 </body></html>
