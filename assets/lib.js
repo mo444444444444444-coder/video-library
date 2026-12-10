@@ -51,6 +51,9 @@
     + '.empty{display:none;max-width:560px;margin:16px auto;padding:0 12px;color:var(--dim);font-size:15px;text-align:center}'
     + '.empty.on{display:block}'
     + '.gtitle.hide{display:none}'
+    + '#grid .card.hide,#grid .ep.hide{display:none}'
+    + '.more{max-width:560px;margin:14px auto 6px;padding:0 12px;text-align:center}'
+    + '.more button{min-height:46px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:#122a52;color:var(--ink);font:inherit;font-size:15px;font-weight:700;cursor:pointer}'
     + '@media(min-width:620px){.tools,.chips,.empty{max-width:900px}}';
   var st = document.createElement('style');
   st.textContent = css;
