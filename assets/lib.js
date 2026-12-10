@@ -331,9 +331,14 @@
       });
       empty.classList.toggle('on', visible === 0);
       more.classList.toggle('hide', filtering || total - shown <= 0);
-      if (countEl) countEl.textContent = filtering
-        ? ('بيظهر ' + visible + ' من ' + total + ' ' + unitTxt)
-        : (total + ' ' + unitTxt);
+      if (countEl) {
+        var comps = 0;
+        all.forEach(function (el) { if (el.__num === null) comps++; });
+        var shownTotal = (unitTxt.indexOf('+') !== -1 && comps > 0) ? total - comps : total;
+        countEl.textContent = filtering
+          ? ('بيظهر ' + visible + ' من ' + total + ' ' + unitTxt)
+          : (shownTotal + ' ' + unitTxt);
+      }
     }
 
     var mode = 'new';
