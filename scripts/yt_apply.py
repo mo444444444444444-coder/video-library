@@ -25,7 +25,9 @@ for ch,mapping in MAP.items():
         if key.startswith('_') or not isinstance(v,dict) or v.get('status')!='public': continue
         target=f'/{key}.mp4' if not key.endswith('.mp4') else key
         if key.isdigit(): target=f'/ep{key}.mp4'
-        for mm in re.finditer(r'<article class="card".*?</article>',h,re.S):
+        if ch=='religious': target=f'/ep{key}-vertical.mp4' if key.isdigit() else f'/{key}'
+        block = r'<section class="ep".*?</section>' if ch=='religious' else r'<article class="card".*?</article>'
+        for mm in re.finditer(block,h,re.S):
             b=mm.group(0)
             if target not in b or 'youtu' in b: continue
             new=b.replace('<div class="acts">',f'<div class="acts"><a class="dl" href="{v["url"]}" target="_blank" rel="noopener">يوتيوب</a>',1)
