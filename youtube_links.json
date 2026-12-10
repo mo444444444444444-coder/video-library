@@ -1,38 +1,50 @@
 {
- "_doc": "مصدر لينكات يوتيوب للمكتبة. status: public = لينك شغال يتعرض | scheduled = متجدول ومش عام (مايتحطش على المكتبة) | shorts = شورت مش على صفحة المكتبة",
+ "_doc": "مصدر لينكات يوتيوب للمكتبة. status: public = لينك شغال يتعرض | scheduled = متجدول ومش عام (مايتحطش على المكتبة). publish_time بتوقيت القاهرة.",
  "nasiha": {
   "280": {
    "url": "https://youtube.com/shorts/KO7WqdX_D4g",
    "status": "public",
-   "title": "بتخزن البطاطس جنب البصل في نفس المكان؟"
+   "publish_time": "2026-12-10 12:56"
   },
   "279": {
    "url": "https://youtube.com/shorts/XNOMojCNEdU",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-11 20:00"
   },
   "287": {
    "url": "https://youtube.com/shorts/3pSPR8I8xMU",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-10 14:00"
   },
   "284": {
    "url": "https://youtube.com/shorts/xVk1ketecTA",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-10 18:00"
   },
   "286": {
    "url": "https://youtube.com/shorts/PIfg7JWICg",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-11 14:00"
   },
   "285": {
    "url": "https://youtube.com/shorts/v8Qldqn96Pw",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-12 14:00"
   },
   "282": {
    "url": "https://youtube.com/shorts/29mf-NQs188",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-12 18:00"
   },
   "283": {
+   "url": "https://youtube.com/shorts/-hYFShO0rRc",
+   "status": "scheduled",
+   "publish_time": "2026-12-11 18:00"
+  },
+  "281": {
    "url": "https://youtube.com/shorts/Xi89k0QZKqg",
-   "status": "scheduled"
+   "status": "scheduled",
+   "publish_time": "2026-12-13 14:00"
   }
  },
  "maalouma": {},
