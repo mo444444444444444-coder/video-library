@@ -150,7 +150,7 @@
     function tagsOf(el) {
       var t = el.querySelector('.tags');
       if (!t) return [];
-      return (t.textContent.match(/#[^\s#<]+/g) || []).map(norm);
+      return (t.textContent.match(/#[^\s#<]+/g) || []).map(function (x) { return { raw: x, n: norm(x) }; });
     }
 
     all.forEach(function (el) {
@@ -218,11 +218,11 @@
         cand.push({ label: el.__ser, test: function (x) { return x.__ser === el.__ser; } });
       });
     } else {
-      var freq = {}, order = [];
+      var freq = {}, order = [], raw = {};
       all.forEach(function (el) {
         el.__tags.forEach(function (t) {
-          if (!freq[t]) { freq[t] = 0; order.push(t); }
-          freq[t]++;
+          if (!freq[t.n]) { freq[t.n] = 0; order.push(t.n); raw[t.n] = t.raw; }
+          freq[t.n]++;
         });
       });
       var cut = all.length * 0.8;
@@ -230,7 +230,12 @@
         .filter(function (t) { return freq[t] <= cut && freq[t] >= 3; })
         .sort(function (a, b) { return freq[b] - freq[a]; })
         .slice(0, 6)
-        .map(function (t) { return { label: t.replace(/_/g, ' '), test: function (x) { return x.__tags.indexOf(t) !== -1; } }; });
+        .map(function (t) {
+          return {
+            label: (raw[t] || t).replace(/_/g, ' '),
+            test: function (x) { return x.__tags.some(function (g) { return g.n === t; }); }
+          };
+        });
     }
     if (cand.length >= 2) {
       chipWrap = document.createElement('div');
@@ -274,6 +279,11 @@
 
     var countEl = document.getElementById('epcount') || document.querySelector('.head .count');
     var origCount = countEl ? countEl.textContent.trim() : '';
+    var unitTxt = 'حلقة';
+    if (origCount) {
+      var mm = origCount.match(/^[0-9\u0660-\u0669]+\s*(.*)$/);
+      if (mm && mm[1]) unitTxt = mm[1].trim();
+    }
     var shown = STEP;
 
     function cmp(a, b) {
@@ -295,6 +305,7 @@
       groups.forEach(function (g) {
         if (!g.items.length) return;
         var sorted = g.items.slice().sort(cmp);
+        g.items = sorted;
         var frag = document.createDocumentFragment();
         sorted.forEach(function (el) { frag.appendChild(el); });
         if (g.header) g.header.parentNode.insertBefore(frag, g.header.nextSibling);
@@ -320,7 +331,9 @@
       });
       empty.classList.toggle('on', visible === 0);
       more.classList.toggle('hide', filtering || total - shown <= 0);
-      if (countEl) countEl.textContent = filtering ? ('بيظهر ' + visible + ' من ' + total + ' حلقة') : (origCount || total + ' حلقة');
+      if (countEl) countEl.textContent = filtering
+        ? ('بيظهر ' + visible + ' من ' + total + ' ' + unitTxt)
+        : (total + ' ' + unitTxt);
     }
 
     var mode = 'new';
