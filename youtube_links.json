@@ -1,50 +1,59 @@
 {
- "_doc": "مصدر لينكات يوتيوب للمكتبة. status: public = لينك شغال يتعرض | scheduled = متجدول ومش عام (مايتحطش على المكتبة). publish_time بتوقيت القاهرة.",
+ "_doc": "YouTube links per episode. status=public only gets a button on the library card. Scheduled/private videos 403 for viewers, so they wait.",
  "nasiha": {
   "280": {
    "url": "https://youtube.com/shorts/KO7WqdX_D4g",
    "status": "public",
-   "publish_time": "2026-12-10 12:56"
+   "publish_time": "2026-12-10 12:56",
+   "title": "بتخزن البطاطس جنب البصل في نفس المكان؟"
   },
   "279": {
    "url": "https://youtube.com/shorts/XNOMojCNEdU",
    "status": "scheduled",
-   "publish_time": "2026-12-11 20:00"
+   "publish_time": "2026-12-11 20:00",
+   "title": "بتسيب الأكل برا التلاجة وقت العزايم؟"
   },
   "287": {
    "url": "https://youtube.com/shorts/3pSPR8I8xMU",
    "status": "scheduled",
-   "publish_time": "2026-12-10 14:00"
+   "publish_time": "2026-12-10 14:00",
+   "title": "بتسيب اللابتوب على الشاحن طول اليوم؟"
   },
   "284": {
    "url": "https://youtube.com/shorts/xVk1ketecTA",
    "status": "scheduled",
-   "publish_time": "2026-12-10 18:00"
+   "publish_time": "2026-12-10 18:00",
+   "title": "بتنسى تنضف فلتر التكييف؟"
   },
   "286": {
-   "url": "https://youtube.com/shorts/PIfg7JWICg",
+   "url": "https://youtube.com/shorts/Piflg7JWICg",
    "status": "scheduled",
-   "publish_time": "2026-12-11 14:00"
+   "publish_time": "2026-12-11 14:00",
+   "title": "بتغسل الستاير كل كام شهر؟"
   },
   "285": {
    "url": "https://youtube.com/shorts/v8Qldqn96Pw",
    "status": "scheduled",
-   "publish_time": "2026-12-12 14:00"
+   "publish_time": "2026-12-12 14:00",
+   "title": "بتستخدم منشفة واحدة للوش والجسم؟"
   },
   "282": {
    "url": "https://youtube.com/shorts/29mf-NQs188",
    "status": "scheduled",
-   "publish_time": "2026-12-12 18:00"
+   "publish_time": "2026-12-12 18:00",
+   "title": "بتسيب علبة الدوا في الحمام؟"
   },
   "283": {
-   "url": "https://youtube.com/shorts/-hYFShO0rRc",
+   "url": "https://youtube.com/shorts/-hYFShOOrRc",
    "status": "scheduled",
-   "publish_time": "2026-12-11 18:00"
+   "publish_time": "2026-12-11 18:00",
+   "title": "بتسيب العيش في كيس البلاستيك؟"
   },
   "281": {
    "url": "https://youtube.com/shorts/Xi89k0QZKqg",
    "status": "scheduled",
-   "publish_time": "2026-12-13 14:00"
+   "publish_time": "2026-12-13 14:00",
+   "title": "بتستخدم لوح تقطيع واحد للحمة والخضار؟"
   }
  },
  "maalouma": {},
