@@ -13,6 +13,17 @@
       .trim()
       .toLowerCase();
   }
+  var AR = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
+  function akey(s) {
+    var n = norm(s), out = '';
+    for (var i = 0; i < n.length; i++) {
+      var ch = n[i];
+      if (ch === 'ء') { out += '\u00ff'; continue; }
+      var j = AR.indexOf(ch);
+      out += j >= 0 ? String.fromCharCode(0x100 + j) : ch;
+    }
+    return out;
+  }
   function digits(s) {
     var m = (s || '').match(/[0-9٠-٩]+/);
     if (!m) return null;
@@ -22,7 +33,7 @@
 
   /* ---------- تنسيق الأدوات (يُحقن مرة واحدة) ---------- */
   var css = ''
-    + '.tools{max-width:560px;margin:10px auto 0;padding:0 12px;display:flex;gap:8px;align-items:stretch}'
+    + '.tools{max-width:560px;margin:10px auto 0;padding:8px 12px;display:flex;gap:8px;align-items:stretch;position:sticky;top:46px;z-index:25;background:var(--bg)}'
     + '.tools .search{flex:1 1 auto;min-width:0;min-height:48px;border-radius:12px;border:1px solid var(--line);background:#0e2044;color:var(--ink);font:inherit;font-size:16px;padding:10px 14px}'
     + '.tools .search::placeholder{color:#8b9ab3}'
     + '.sortwrap{position:relative;flex:0 0 auto}'
@@ -33,7 +44,7 @@
     + '.sortmenu button{display:block;width:100%;min-height:46px;text-align:start;padding:10px 12px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}'
     + '.sortmenu button:hover,.sortmenu button:focus{background:#1b3763}'
     + '.sortmenu button[aria-checked="true"]{color:var(--gold);font-weight:800}'
-    + '.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 12px 2px;max-width:560px;margin:0 auto;scrollbar-width:none}'
+    + '.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 12px 8px;max-width:560px;margin:0 auto;scrollbar-width:none;position:sticky;top:104px;z-index:24;background:var(--bg)}'
     + '.chips::-webkit-scrollbar{display:none}'
     + '.chip{flex:none;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#122a52;color:#cfdcf2;font:inherit;font-size:14px;font-weight:700;cursor:pointer}'
     + '.chip.on{background:var(--gold);color:#1b1200;border-color:var(--gold)}'
@@ -119,7 +130,9 @@
       var c = h.cloneNode(true);
       var n = c.querySelector('.num');
       if (n) n.remove();
-      return c.textContent.trim();
+      return c.textContent.trim()
+        .replace(/^الحلقة\s*[0-9\u0660-\u0669]+\s*[—:\-–]?\s*/, '')
+        .trim();
     }
     function seriesOf(el) {
       var a = el.querySelector('.play, .dl');
@@ -139,6 +152,7 @@
 
     all.forEach(function (el) {
       el.__title = titleOf(el);
+      el.__key = akey(el.__title);
       el.__ser = seriesOf(el);
       el.__tags = tagsOf(el);
       el.__num = (function () {
@@ -267,8 +281,9 @@
         return a.__gi - b.__gi;
       }
       if (mode === 'title') {
-        var c = a.__title.localeCompare(b.__title, 'ar', { numeric: true, sensitivity: 'base' });
-        return c !== 0 ? c : a.__gi - b.__gi;
+        var ka = a.__key, kb = b.__key;
+        if (ka !== kb) return ka < kb ? -1 : 1;
+        return a.__gi - b.__gi;
       }
       return a.__gi - b.__gi;
     }
