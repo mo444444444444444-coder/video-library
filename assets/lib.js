@@ -296,10 +296,9 @@
         if (!g.items.length) return;
         var sorted = g.items.slice().sort(cmp);
         var frag = document.createDocumentFragment();
-        if (g.header) frag.appendChild(g.header);
         sorted.forEach(function (el) { frag.appendChild(el); });
-        if (g.header) g.header.parentNode.insertBefore(frag, g.header);
-        else grid.insertBefore(frag, grid.firstChild);
+        if (g.header) g.header.parentNode.insertBefore(frag, g.header.nextSibling);
+        else grid.appendChild(frag);
       });
     }
 
