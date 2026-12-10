@@ -1,50 +1,51 @@
-/* مكتبة الفيديو — تشغيل، بحث، فلتر، وعرض على دفعات */
+/* مكتبة الفيديو — تشغيل، بحث، فلتر بالسلسلة/النوع، ترتيب، وعرض على دفعات
+   كل حاجة بتشتغل من غير إعادة تحميل. أولوية الموبايل 360. */
 (function () {
   var STEP = 24;
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  var more = document.getElementById('more');
-  var search = document.querySelector('.search');
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
-  var shown = 0;
-  var activeChip = '';
 
-  function matches(card) {
-    var q = (search && search.value || '').trim().toLowerCase();
-    var hay = (card.getAttribute('data-q') || '').toLowerCase();
-    if (q && hay.indexOf(q) === -1) return false;
-    if (activeChip && activeChip !== 'all' && hay.indexOf(activeChip.toLowerCase()) === -1) return false;
-    return true;
+  /* ---------- أدوات نصية عربية ---------- */
+  function norm(s) {
+    return (s || '')
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+  }
+  function digits(s) {
+    var m = (s || '').match(/[0-9٠-٩]+/);
+    if (!m) return null;
+    var n = parseInt(m[0].replace(/[٠-٩]/g, function (c) { return String(c.charCodeAt(0) - 0x0660); }), 10);
+    return isNaN(n) ? null : n;
   }
 
-  function render() {
-    var filtering = (search && search.value.trim()) || (activeChip && activeChip !== 'all');
-    var n = 0;
-    cards.forEach(function (c) {
-      if (!matches(c)) { c.classList.add('hide'); return; }
-      if (filtering) { c.classList.remove('hide'); return; }
-      if (n < shown) { c.classList.remove('hide'); } else { c.classList.add('hide'); }
-      n++;
-    });
-    if (more) {
-      var left = filtering ? 0 : cards.filter(function (c) { return matches(c); }).length - shown;
-      more.classList.toggle('hide', left <= 0);
-    }
-  }
+  /* ---------- تنسيق الأدوات (يُحقن مرة واحدة) ---------- */
+  var css = ''
+    + '.tools{max-width:560px;margin:10px auto 0;padding:0 12px;display:flex;gap:8px;align-items:stretch}'
+    + '.tools .search{flex:1 1 auto;min-width:0;min-height:48px;border-radius:12px;border:1px solid var(--line);background:#0e2044;color:var(--ink);font:inherit;font-size:16px;padding:10px 14px}'
+    + '.tools .search::placeholder{color:#8b9ab3}'
+    + '.sortwrap{position:relative;flex:0 0 auto}'
+    + '.sortbtn{min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid var(--gold);background:#122a52;color:var(--gold2);font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis}'
+    + '.sortbtn[aria-expanded="true"]{background:var(--gold);color:#1b1200}'
+    + '.sortmenu{position:absolute;z-index:30;inset-inline-end:0;top:calc(100% + 6px);min-width:215px;background:#122a52;border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.45)}'
+    + '.sortmenu[hidden]{display:none}'
+    + '.sortmenu button{display:block;width:100%;min-height:46px;text-align:start;padding:10px 12px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}'
+    + '.sortmenu button:hover,.sortmenu button:focus{background:#1b3763}'
+    + '.sortmenu button[aria-checked="true"]{color:var(--gold);font-weight:800}'
+    + '.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 12px 2px;max-width:560px;margin:0 auto;scrollbar-width:none}'
+    + '.chips::-webkit-scrollbar{display:none}'
+    + '.chip{flex:none;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#122a52;color:#cfdcf2;font:inherit;font-size:14px;font-weight:700;cursor:pointer}'
+    + '.chip.on{background:var(--gold);color:#1b1200;border-color:var(--gold)}'
+    + '.empty{display:none;max-width:560px;margin:16px auto;padding:0 12px;color:var(--dim);font-size:15px;text-align:center}'
+    + '.empty.on{display:block}'
+    + '.gtitle.hide{display:none}'
+    + '@media(min-width:620px){.tools,.chips,.empty{max-width:900px}}';
+  var st = document.createElement('style');
+  st.textContent = css;
+  document.head.appendChild(st);
 
-  shown = STEP;
-  render();
-
-  if (more) more.addEventListener('click', function () { shown += STEP; render(); });
-  if (search) search.addEventListener('input', function () { shown = STEP; render(); });
-  chips.forEach(function (ch) {
-    ch.addEventListener('click', function () {
-      chips.forEach(function (o) { o.classList.remove('on'); });
-      ch.classList.add('on');
-      activeChip = ch.getAttribute('data-f') || '';
-      render();
-    });
-  });
-
+  /* ---------- زر التشغيل ▶ ---------- */
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('.play') : null;
     if (!b) return;
@@ -63,7 +64,7 @@
     if (p && p.catch) p.catch(function () {});
   });
 
-  // الأعداد في الصفحة الرئيسية بتتحسب من صفحات الأقسام نفسها وقت التحميل
+  /* ---------- عدّاد الأقسام في الصفحة الرئيسية ---------- */
   var secRows = Array.prototype.slice.call(document.querySelectorAll('.sec[data-count-from]'));
   if (secRows.length) {
     secRows.forEach(function (row) {
@@ -71,7 +72,7 @@
       var sel = row.getAttribute('data-sel') || 'article.card';
       var unit = row.getAttribute('data-unit') || '';
       var badge = row.querySelector('.cnt');
-      fetch(url, {credentials: 'same-origin'}).then(function (r) {
+      fetch(url, { credentials: 'same-origin' }).then(function (r) {
         if (!r.ok) throw new Error('bad');
         return r.text();
       }).then(function (text) {
@@ -83,4 +84,278 @@
       }).catch(function () { badge.hidden = true; });
     });
   }
+
+  /* ---------- صفحة قسم ---------- */
+  var grid = document.getElementById('grid');
+  if (!grid) return;
+
+  var SERIES = {
+    koko: 'كوكو', ocean: 'حكايات المحيط', science: 'علوم للأطفال',
+    letters: 'تعلّم الحروف', numbers: 'تعلّم الأرقام', riddles: 'ألغاز وأجوبة',
+    comp: 'مجمعات'
+  };
+
+  function init() {
+    var isItem = function (el) {
+      return el.nodeType === 1 && (el.classList.contains('card') || el.classList.contains('ep'));
+    };
+    var groups = [], cur = { title: '', header: null, items: [] };
+    Array.prototype.slice.call(grid.children).forEach(function (el) {
+      if (el.classList && el.classList.contains('gtitle')) {
+        if (cur.items.length || cur.header) groups.push(cur);
+        cur = { title: el.textContent.trim(), header: el, items: [] };
+      } else if (isItem(el)) {
+        cur.items.push(el);
+      }
+    });
+    if (cur.items.length || cur.header) groups.push(cur);
+
+    var all = [];
+    groups.forEach(function (g) { g.items.forEach(function (el, i) { el.__gi = i; all.push(el); }); });
+
+    function titleOf(el) {
+      var h = el.querySelector('h2');
+      if (!h) return '';
+      var c = h.cloneNode(true);
+      var n = c.querySelector('.num');
+      if (n) n.remove();
+      return c.textContent.trim();
+    }
+    function seriesOf(el) {
+      var a = el.querySelector('.play, .dl');
+      var src = a ? (a.getAttribute('data-src') || a.getAttribute('href') || '') : '';
+      var f = src.split('/').pop();
+      var m = f.match(/^comp-([a-z]+)-/i);
+      if (m) return SERIES.comp;
+      m = f.match(/^([a-z]+)-ep\d+/i);
+      if (m) return SERIES[m[1].toLowerCase()] || '';
+      return '';
+    }
+    function tagsOf(el) {
+      var t = el.querySelector('.tags');
+      if (!t) return [];
+      return (t.textContent.match(/#[^\s#<]+/g) || []).map(norm);
+    }
+
+    all.forEach(function (el) {
+      el.__title = titleOf(el);
+      el.__ser = seriesOf(el);
+      el.__tags = tagsOf(el);
+      el.__num = (function () {
+        var n = el.querySelector('.num');
+        var d = digits(n ? n.textContent : '');
+        if (d === null) d = digits(el.id || '');
+        return d;
+      })();
+      el.__hay = norm(el.getAttribute('data-q') || '') + ' ' + norm(el.__title) + ' ' + norm((el.querySelector('.tags') || {}).textContent || '');
+    });
+
+    /* ---------- شريط الأدوات ---------- */
+    var tools = document.createElement('div');
+    tools.className = 'tools';
+    var search = document.createElement('input');
+    search.className = 'search';
+    search.type = 'search';
+    search.placeholder = 'ابحث في العناوين…';
+    search.setAttribute('aria-label', 'ابحث في عناوين الحلقات');
+    var wrap = document.createElement('div');
+    wrap.className = 'sortwrap';
+    var btn = document.createElement('button');
+    btn.className = 'sortbtn';
+    btn.type = 'button';
+    btn.setAttribute('aria-haspopup', 'true');
+    btn.setAttribute('aria-expanded', 'false');
+    var menu = document.createElement('div');
+    menu.className = 'sortmenu';
+    menu.setAttribute('role', 'menu');
+    menu.hidden = true;
+    var MODES = [
+      { k: 'new', t: 'الأحدث أولًا' },
+      { k: 'old', t: 'الأقدم أولًا' },
+      { k: 'num', t: 'حسب رقم الحلقة' },
+      { k: 'title', t: 'حسب العنوان أبجديًا' }
+    ];
+    MODES.forEach(function (m) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('role', 'menuitemradio');
+      b.setAttribute('data-s', m.k);
+      b.textContent = m.t;
+      menu.appendChild(b);
+    });
+    wrap.appendChild(btn);
+    wrap.appendChild(menu);
+    tools.appendChild(search);
+    tools.appendChild(wrap);
+    grid.parentNode.insertBefore(tools, grid);
+
+    /* ---------- فلتر بالسلسلة أو بالنوع ---------- */
+    var chips = [], activeFilter = null, chipWrap = null;
+    var cand = [];
+    var withSer = all.filter(function (el) { return el.__ser; });
+    if (withSer.length >= all.length * 0.8) {
+      var seen = {};
+      all.forEach(function (el) {
+        if (!el.__ser || seen[el.__ser]) return;
+        seen[el.__ser] = 1;
+        cand.push({ label: el.__ser, test: function (x) { return x.__ser === el.__ser; } });
+      });
+    } else {
+      var freq = {}, order = [];
+      all.forEach(function (el) {
+        el.__tags.forEach(function (t) {
+          if (!freq[t]) { freq[t] = 0; order.push(t); }
+          freq[t]++;
+        });
+      });
+      var cut = all.length * 0.8;
+      cand = order
+        .filter(function (t) { return freq[t] <= cut && freq[t] >= 3; })
+        .sort(function (a, b) { return freq[b] - freq[a]; })
+        .slice(0, 6)
+        .map(function (t) { return { label: t.replace(/_/g, ' '), test: function (x) { return x.__tags.indexOf(t) !== -1; } }; });
+    }
+    if (cand.length >= 2) {
+      chipWrap = document.createElement('div');
+      chipWrap.className = 'chips';
+      function addChip(label, test) {
+        var c = document.createElement('button');
+        c.type = 'button';
+        c.className = 'chip' + (test ? '' : ' on');
+        c.textContent = label;
+        c.addEventListener('click', function () {
+          chips.forEach(function (o) { o.classList.remove('on'); });
+          c.classList.add('on');
+          activeFilter = test || null;
+          shown = STEP;
+          render();
+        });
+        chips.push(c);
+        chipWrap.appendChild(c);
+      }
+      addChip('الكل', null);
+      cand.forEach(function (c) { addChip(c.label, c.test); });
+      tools.parentNode.insertBefore(chipWrap, grid);
+    }
+
+    /* ---------- عرض على دفعات ---------- */
+    var more = document.getElementById('more');
+    if (!more) {
+      more = document.createElement('p');
+      more.className = 'more';
+      more.id = 'more';
+      var mb = document.createElement('button');
+      mb.type = 'button';
+      mb.textContent = 'اعرض المزيد';
+      more.appendChild(mb);
+      grid.parentNode.insertBefore(more, grid.nextSibling);
+    }
+    var empty = document.createElement('p');
+    empty.className = 'empty';
+    empty.textContent = 'مفيش حلقات مطابقة. جرّب كلمة تانية أو اختار «الكل».';
+    grid.parentNode.insertBefore(empty, more);
+
+    var countEl = document.getElementById('epcount') || document.querySelector('.head .count');
+    var origCount = countEl ? countEl.textContent.trim() : '';
+    var shown = STEP;
+
+    function cmp(a, b) {
+      if (mode === 'old') return b.__gi - a.__gi;
+      if (mode === 'num') {
+        var na = a.__num === null ? Infinity : a.__num, nb = b.__num === null ? Infinity : b.__num;
+        if (na !== nb) return na - nb;
+        return a.__gi - b.__gi;
+      }
+      if (mode === 'title') {
+        var c = a.__title.localeCompare(b.__title, 'ar', { numeric: true, sensitivity: 'base' });
+        return c !== 0 ? c : a.__gi - b.__gi;
+      }
+      return a.__gi - b.__gi;
+    }
+
+    function applyOrder() {
+      groups.forEach(function (g) {
+        if (!g.items.length) return;
+        var sorted = g.items.slice().sort(cmp);
+        var frag = document.createDocumentFragment();
+        if (g.header) frag.appendChild(g.header);
+        sorted.forEach(function (el) { frag.appendChild(el); });
+        if (g.header) g.header.parentNode.insertBefore(frag, g.header);
+        else grid.insertBefore(frag, grid.firstChild);
+      });
+    }
+
+    function render() {
+      var q = norm(search.value);
+      var filtering = !!q || !!activeFilter;
+      var visible = 0, total = 0;
+      groups.forEach(function (g) {
+        var gVisible = 0;
+        g.items.forEach(function (el) {
+          var ok = (!activeFilter || activeFilter(el)) && (!q || el.__hay.indexOf(q) !== -1);
+          total++;
+          if (!ok) { el.classList.add('hide'); return; }
+          gVisible++;
+          if (filtering) { el.classList.remove('hide'); visible++; return; }
+          if (visible < shown) { el.classList.remove('hide'); visible++; } else { el.classList.add('hide'); }
+        });
+        if (g.header) g.header.classList.toggle('hide', gVisible === 0);
+      });
+      empty.classList.toggle('on', visible === 0);
+      more.classList.toggle('hide', filtering || total - shown <= 0);
+      if (countEl) countEl.textContent = filtering ? ('بيظهر ' + visible + ' من ' + total + ' حلقة') : (origCount || total + ' حلقة');
+    }
+
+    var mode = 'new';
+    try { var saved = localStorage.getItem('vl-sort'); if (saved) mode = saved; } catch (e) {}
+
+    function label() {
+      var m = MODES.filter(function (x) { return x.k === mode; })[0] || MODES[0];
+      btn.textContent = 'ترتيب: ' + m.t + ' ▾';
+      Array.prototype.forEach.call(menu.children, function (b) {
+        b.setAttribute('aria-checked', b.getAttribute('data-s') === mode ? 'true' : 'false');
+      });
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = menu.hidden;
+      menu.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    menu.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button[data-s]') : null;
+      if (!b) return;
+      mode = b.getAttribute('data-s');
+      try { localStorage.setItem('vl-sort', mode); } catch (err) {}
+      label();
+      menu.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+      applyOrder();
+      shown = STEP;
+      render();
+    });
+    document.addEventListener('click', function (e) {
+      if (!menu.hidden && !wrap.contains(e.target)) {
+        menu.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) {
+        menu.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+        btn.focus();
+      }
+    });
+    search.addEventListener('input', function () { shown = STEP; render(); });
+    more.addEventListener('click', function () { shown += STEP; render(); });
+
+    label();
+    if (mode !== 'new') applyOrder();
+    render();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
 })();
