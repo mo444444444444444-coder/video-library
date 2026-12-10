@@ -1,0 +1,55 @@
+{
+ "_doc": "مصدر لينكات يوتيوب للمكتبة. status: public = لينك شغال يتعرض | scheduled = متجدول ومش عام (مايتحطش على المكتبة) | shorts = شورت مش على صفحة المكتبة",
+ "nasiha": {
+  "280": {
+   "url": "https://youtube.com/shorts/KO7WqdX_D4g",
+   "status": "public",
+   "title": "بتخزن البطاطس جنب البصل في نفس المكان؟"
+  },
+  "279": {
+   "url": "https://youtube.com/shorts/XNOMojCNEdU",
+   "status": "scheduled"
+  },
+  "287": {
+   "url": "https://youtube.com/shorts/3pSPR8I8xMU",
+   "status": "scheduled"
+  },
+  "284": {
+   "url": "https://youtube.com/shorts/xVk1ketecTA",
+   "status": "scheduled"
+  },
+  "286": {
+   "url": "https://youtube.com/shorts/PIfg7JWICg",
+   "status": "scheduled"
+  },
+  "285": {
+   "url": "https://youtube.com/shorts/v8Qldqn96Pw",
+   "status": "scheduled"
+  },
+  "282": {
+   "url": "https://youtube.com/shorts/29mf-NQs188",
+   "status": "scheduled"
+  },
+  "283": {
+   "url": "https://youtube.com/shorts/Xi89k0QZKqg",
+   "status": "scheduled"
+  }
+ },
+ "maalouma": {},
+ "cartoon": {
+  "koko-ep01": {
+   "url": "https://youtu.be/v200E3aqpoA",
+   "status": "scheduled"
+  },
+  "ocean-ep01": {
+   "url": "https://youtu.be/b3JpYQHMb7U",
+   "status": "scheduled"
+  },
+  "_shorts": {
+   "ivafZvKIECQ": "public",
+   "mIdKlvVEjdU": "public",
+   "TW_6gq3YkNE": "public"
+  }
+ },
+ "religious": {}
+}
