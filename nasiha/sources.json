@@ -1,0 +1,52 @@
+{
+ "520": {
+  "title": "ليه بتدفع أكتر لما تستعجل؟",
+  "claim": "ضغط الوقت بيقلل البحث والاختيار بيتأثر بمكان الحاجة اللي شوفتها الأول",
+  "source": "Reutskaja, Nagel, Camerer & Rangel (2011), 'Search Dynamics in Consumer Choice under Time Pressure: An Eye-Tracking Study', American Economic Review 101(2), 900-926",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/aer.101.2.900",
+  "strength": "مباشر على البحث والاختيار تحت ضغط الوقت؛ مش قياس مباشر للمبلغ المدفوع"
+ },
+ "521": {
+  "title": "ليه بتنسى الحاجات اللي كتبتها؟",
+  "claim": "الاعتماد على مخزن خارجي (ورقة/موبايل) بدل الذاكرة، ولازم ترجع له",
+  "source": "Risko & Gilbert (2016), 'Cognitive Offloading', Trends in Cognitive Sciences 20(9)",
+  "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+  "strength": "نظرة عامة محكّمة"
+ },
+ "522": {
+  "title": "ليه الفلوس الصغيرة بتخلص أسرع؟",
+  "claim": "المبالغ الصغيرة المتكررة بتتحسب أقل من قيمتها لما تتقري يوم بيوم",
+  "source": "Gourville (1998), 'Pennies-a-Day: The Effect of Temporal Reframing on Transaction Evaluation', Journal of Consumer Research 24(4), 395-408",
+  "url": "https://academic.oup.com/jcr/article-abstract/24/4/395/1797969",
+  "strength": "مباشر على التقسيم اليومي وتقليل الإحساس بالتكلفة"
+ },
+ "523": {
+  "title": "ليه بتأجل الحاجة اللي بتاخد دقيقتين؟",
+  "claim": "تأجيل المهام الصغيرة نمط معروف في التسويف",
+  "source": "Steel (2007), 'The nature of procrastination: A meta-analytic and theoretical review', Psychological Bulletin 133(1), 65-94",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17201571/",
+  "strength": "مراجعة تلوية؛ قاعدة الدقيقتين طريقة عملية من David Allen (Getting Things Done) مش دراسة"
+ },
+ "524": {
+  "title": "ليه بتفتكر إنك هتفتكر؟",
+  "claim": "الثقة في الذاكرة المستقبلية والاعتماد على أدوات خارجية",
+  "source": "Risko & Gilbert (2016), 'Cognitive Offloading', Trends in Cognitive Sciences 20(9)",
+  "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+  "strength": "نظرة عامة محكّمة؛ تقدير الذاكرة مش قياس مباشر في الكليب"
+ },
+ "525": {
+  "title": "ليه بتشتري حاجة عندك زيها؟",
+  "claim": "تقدير المخزون في البيت بيبقى غلط، والتقدير الغلط هو اللي بيحرك الشراء",
+  "source": "Chandon & Wansink (2006), 'How Biased Household Inventory Estimates Distort Shopping and Storage Decisions', Journal of Marketing 70(4), 118-135",
+  "url": "https://doi.org/10.1509/jmkg.70.4.118",
+  "strength": "مباشر: 4 دراسات و29 فئة منتجات"
+ },
+ "526": {
+  "title": "إزاي تاخد نصيحة من غير زعل؟",
+  "open_question": "اتعادت صياغته كسؤال مفتوح (طريقة عملية) بدل ادعاء عن سلوك المستمع"
+ },
+ "527": {
+  "title": "لو مفيش رد، تسأل امتى؟",
+  "open_question": "اتعادت صياغته كسؤال مفتوح (طريقة عملية) بدل ادعاء عن سلوك المستلم"
+ }
+}
