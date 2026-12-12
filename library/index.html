@@ -1,0 +1,62 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فهرس المكتبة</title>
+<style>
+:root{--bg:#0b1a33;--bg2:#10264a;--line:#2a4373;--ink:#f3ecd8;--dim:#a9b6cc;--gold:#e0b655;--gold2:#f2d68a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif}
+a{color:inherit}.topbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;padding:10px 14px;background:rgba(11,26,51,.96);border-bottom:1px solid var(--line)}
+.topbar a{color:var(--gold2);text-decoration:none;font-weight:700;padding:6px}
+.head{text-align:center;padding:16px 14px 4px}.head h1{margin:0;color:var(--gold);font-size:23px}
+.head p{margin:6px 0 0;color:var(--dim);font-size:13.5px}
+.wrap{max-width:760px;margin:0 auto;padding:0 12px 40px}
+.search{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:#0e2044;color:var(--ink);font:inherit;padding:10px 14px;margin-top:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0}
+.chip{flex:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--gold2);font-size:13px;cursor:pointer}
+.chip.on{background:var(--gold);color:#1b1200;font-weight:800;border-color:var(--gold)}
+.meta{color:var(--dim);font-size:13px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card img{width:100%;display:block;aspect-ratio:9/16;object-fit:cover;background:#08132a}
+.card .b{padding:8px 10px}.card .t{font-size:12.5px;line-height:1.45;color:var(--ink);word-break:break-word}
+.card .s{font-size:11.5px;color:var(--dim);margin-top:4px;display:flex;justify-content:space-between}
+.card a.dl{display:block;text-align:center;padding:7px;background:var(--gold);color:#1b1200;font-weight:800;font-size:12.5px;text-decoration:none}
+.more{width:100%;margin:16px 0;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--gold2);font:inherit;font-weight:700;cursor:pointer}
+</style></head><body>
+<nav class="topbar"><a href="https://mo444444444444444-coder.github.io/video-library/">→ المكتبة</a><a href="help.html">دليل الاستخدام</a></nav>
+<header class="head"><h1>فهرس المكتبة الكامل</h1><p>كل فيديو مسجّل هنا: القسم، الحجم، ولينك التحميل</p></header>
+<main class="wrap">
+<input class="search" id="q" placeholder="ابحث في كل الفيديوهات…">
+<div class="chips" id="chips"></div>
+<p class="meta" id="meta">جاري التحميل…</p>
+<div class="grid" id="grid"></div>
+<button class="more" id="more" style="display:none">حمّل المزيد</button>
+</main>
+<script>
+let DATA=[],SEL="الكل",SHOWN=60,VIEW=[];const PAGE=60;
+function fmt(mb){return mb>=1024?(mb/1024).toFixed(2)+" جيجا":mb.toFixed(1)+" ميجا"}
+function render(){
+  const q=document.getElementById('q').value.trim();
+  VIEW=DATA.filter(d=>(SEL==="الكل"||d.section===SEL)&&(!q||d.title.includes(q)||d.section.includes(q)));
+  document.getElementById('meta').textContent=`${VIEW.length.toLocaleString('ar-EG')} فيديو${SEL!=="الكل"?" في «"+SEL+"»":""} · إجمالي ${(DATA.reduce((a,b)=>a+b.mb,0)/1024).toFixed(1)} جيجا`;
+  const g=document.getElementById('grid');g.innerHTML='';
+  VIEW.slice(0,SHOWN).forEach(d=>{
+    const el=document.createElement('div');el.className='card';
+    el.innerHTML=`${d.poster?`<img loading="lazy" src="${d.poster}" alt="">`:''}
+      <div class="b"><div class="t">${d.title}</div><div class="s"><span>${d.section}</span><span>${fmt(d.mb)}</span></div></div>
+      <a class="dl" href="${d.url}" download>تحميل</a>`;
+    g.appendChild(el);
+  });
+  document.getElementById('more').style.display=SHOWN<VIEW.length?'block':'none';
+}
+fetch('manifest.json').then(r=>r.json()).then(j=>{
+  DATA=j.items;const chips=document.getElementById('chips');
+  ["الكل",...j.sections].forEach(s=>{
+    const c=document.createElement('button');c.className='chip'+(s===SEL?' on':'');c.textContent=s;
+    c.onclick=()=>{SEL=s;SHOWN=PAGE;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');render()};
+    chips.appendChild(c);
+  });
+  render();
+}).catch(()=>document.getElementById('meta').textContent='تعذّر تحميل الفهرس');
+document.getElementById('q').addEventListener('input',()=>{SHOWN=PAGE;render()});
+document.getElementById('more').onclick=()=>{SHOWN+=PAGE;render()};
+</script></body></html>
