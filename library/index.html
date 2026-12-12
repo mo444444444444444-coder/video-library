@@ -54,6 +54,10 @@ function render(){
       <a class="dl" href="${d.url}" download>تحميل</a>`;
     g.appendChild(el);
   });
+  if(VIEW.length===0&&NEXT<CHUNKS.length&&!BUSY){
+    document.getElementById('meta').textContent='جاري البحث في بقية الفهرس…';
+    nextChunk();return;
+  }
   const more=document.getElementById('more');
   more.style.display=(SHOWN<VIEW.length||NEXT<CHUNKS.length)?'block':'none';
   more.textContent=(SHOWN<VIEW.length)?'حمّل المزيد':'تحميل بقية الفهرس';
