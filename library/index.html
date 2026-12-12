@@ -53,12 +53,12 @@ function render(){
   more.style.display=(SHOWN<VIEW.length||NEXT<CHUNKS.length)?'block':'none';
   more.textContent=(SHOWN<VIEW.length)?'حمّل المزيد':'تحميل بقية الفهرس';
 }
-function addItems(arr){DATA=DATA.concat(arr);LOADED=DATA.length;SHOWN+=arr.length;}
+function addItems(arr){DATA=DATA.concat(arr);LOADED=DATA.length;}
 function nextChunk(){
   if(BUSY||NEXT>=CHUNKS.length)return;
   BUSY=true;
   fetch('idx/'+CHUNKS[NEXT]).then(r=>r.json()).then(j=>{
-    NEXT++;addItems(j.items);BUSY=false;render();
+    NEXT++;addItems(j.items);BUSY=false;SHOWN+=PAGE;render();
   }).catch(()=>{BUSY=false;document.getElementById('meta').textContent='تعذّر تحميل بقية الفهرس';});
 }
 fetch('idx/head.json').then(r=>r.json()).then(j=>{
