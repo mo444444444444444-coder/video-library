@@ -38,9 +38,11 @@ function fmt(mb){return mb>=1024?(mb/1024).toFixed(2)+" جيجا":mb.toFixed(1)+
 function render(){
   const q=document.getElementById('q').value.trim();
   const VIEW=DATA.filter(d=>(SEL==="الكل"||d.section===SEL)&&(!q||d.title.includes(q)||d.section.includes(q)));
+  const shownN=Math.min(SHOWN,VIEW.length);
   document.getElementById('meta').textContent=
-    `${VIEW.length.toLocaleString('ar-EG')} ظاهر من ${TOTAL.toLocaleString('ar-EG')} فيديو`+
-    (SEL!=="الكل"?" في «"+SEL+"»":"")+` · محمّل ${LOADED.toLocaleString('ar-EG')}`;
+    `معروض ${shownN.toLocaleString('ar-EG')} من ${VIEW.length.toLocaleString('ar-EG')}`+
+    (SEL!=="الكل"?" في «"+SEL+"»":"")+
+    ` · الفهرس ${LOADED.toLocaleString('ar-EG')} من ${TOTAL.toLocaleString('ar-EG')}`;
   const g=document.getElementById('grid');g.innerHTML='';
   VIEW.slice(0,SHOWN).forEach(d=>{
     const el=document.createElement('div');el.className='card';
