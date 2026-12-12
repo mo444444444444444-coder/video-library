@@ -1,5 +1,5 @@
 {
- "count": 2344,
+ "count": 2345,
  "sections": [
   "السلسلة الدينية",
   "الكرتون زمان",
@@ -25791,6 +25791,17 @@
    "title": "الجارُ قَبلَ الدّار",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/hikayat-ep35.mp4",
    "poster": "https://mo444444444444444-coder.github.io/video-library/cartoon/hikayat-ep35.jpg",
+   "mb": 15.5,
+   "at": "2026-12-12",
+   "tag": "cartoon"
+  },
+  {
+   "id": "cartoon/hikayat-ep36",
+   "section": "الكرتون زمان",
+   "kind": "كرتون",
+   "title": "الهُدوءُ أَقوى مِنَ الغَضَب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/hikayat-ep36.mp4",
+   "poster": "https://mo444444444444444-coder.github.io/video-library/cartoon/hikayat-ep36.jpg",
    "mb": 15.5,
    "at": "2026-12-12",
    "tag": "cartoon"
