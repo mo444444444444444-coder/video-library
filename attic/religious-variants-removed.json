@@ -2113,5 +2113,50 @@
    "at": "2026-12-11",
    "tag": "religious"
   }
+ },
+ {
+  "removed": "2026-12-13",
+  "reason": "same verse, same duration as the vertical copy; vertical stays",
+  "record": {
+   "id": "religious/sh105-upload",
+   "section": "شورتس السلسلة الدينية",
+   "kind": "ديني",
+   "title": "الفيل ١ — ألم تر كيف (نسخة الشورتس)",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious/sh105-upload.mp4",
+   "poster": null,
+   "mb": 16.76,
+   "at": "2026-12-11",
+   "tag": "religious"
+  }
+ },
+ {
+  "removed": "2026-12-13",
+  "reason": "same verse, same duration as the vertical copy; vertical stays",
+  "record": {
+   "id": "religious/sh110-upload",
+   "section": "شورتس السلسلة الدينية",
+   "kind": "ديني",
+   "title": "النصر ١ — إذا جاء نصر الله (نسخة الشورتس)",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious/sh110-upload.mp4",
+   "poster": null,
+   "mb": 13.76,
+   "at": "2026-12-11",
+   "tag": "religious"
+  }
+ },
+ {
+  "removed": "2026-12-13",
+  "reason": "same verse, same duration as the vertical copy; vertical stays",
+  "record": {
+   "id": "religious/sh113-upload",
+   "section": "شورتس السلسلة الدينية",
+   "kind": "ديني",
+   "title": "الفلق ١ — قل أعوذ برب (نسخة الشورتس)",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious/sh113-upload.mp4",
+   "poster": null,
+   "mb": 13.13,
+   "at": "2026-12-11",
+   "tag": "religious"
+  }
  }
 ]
