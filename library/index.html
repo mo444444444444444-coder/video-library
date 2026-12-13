@@ -44,6 +44,7 @@ const PAGE=20;
 const toAr=s=>String(s).replace(/[0-9]/g,d=>String.fromCharCode(0x0660+ +d));
 function fmt(mb){var s=mb>=1024?(mb/1024).toFixed(2)+" جيجا":mb.toFixed(1)+" ميجا";return s.replace(/[0-9]/g,function(d){return String.fromCharCode(0x0660+ +d)})}
 const dupSeen=new Set();
+window.__vlDuplicates=window.__vlDuplicates||[];
 function render(){
   const norm=s=>String(s).replace(/[٠-٩]/g,d=>String(d.charCodeAt(0)-0x0660)).toLowerCase();
   const q=document.getElementById('q').value.trim();
