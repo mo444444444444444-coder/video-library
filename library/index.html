@@ -79,11 +79,11 @@ function addItems(arr){DATA=DATA.concat(arr);LOADED=DATA.length;}
 function nextChunk(){
   if(BUSY||NEXT>=CHUNKS.length)return;
   BUSY=true;
-  fetch('idx/'+CHUNKS[NEXT]).then(r=>r.json()).then(j=>{
+  fetch('idx/'+CHUNKS[NEXT]+'?v='+Date.now()).then(r=>r.json()).then(j=>{
     NEXT++;addItems(j.items);BUSY=false;SHOWN+=PAGE;render();
   }).catch(()=>{BUSY=false;document.getElementById('meta').textContent='تعذّر تحميل بقية الفهرس';});
 }
-fetch('idx/head.json').then(r=>r.json()).then(j=>{
+fetch('idx/head.json?v='+Date.now()).then(r=>r.json()).then(j=>{
   TOTAL=j.count;DATA=j.items.slice();LOADED=DATA.length;
   const chips=document.getElementById('chips');
   ["الكل",...j.sections].forEach(s=>{
@@ -91,7 +91,7 @@ fetch('idx/head.json').then(r=>r.json()).then(j=>{
     c.onclick=()=>{SEL=s;SHOWN=PAGE;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');render()};
     chips.appendChild(c);
   });
-  fetch('idx/index.json').then(r=>r.json()).then(k=>{CHUNKS=k.chunks;render();}).catch(()=>render());
+  fetch('idx/index.json?v='+Date.now()).then(r=>r.json()).then(k=>{CHUNKS=k.chunks;render();}).catch(()=>render());
 }).catch(()=>document.getElementById('meta').textContent='تعذّر تحميل الفهرس');
 document.getElementById('q').addEventListener('input',()=>{SHOWN=PAGE;render()});
 document.getElementById('more').onclick=()=>{
