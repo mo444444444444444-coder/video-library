@@ -44,8 +44,10 @@ const PAGE=20;
 const toAr=s=>String(s).replace(/[0-9]/g,d=>String.fromCharCode(0x0660+ +d));
 function fmt(mb){var s=mb>=1024?(mb/1024).toFixed(2)+" جيجا":mb.toFixed(1)+" ميجا";return s.replace(/[0-9]/g,function(d){return String.fromCharCode(0x0660+ +d)})}
 function render(){
+  const norm=s=>String(s).replace(/[٠-٩]/g,d=>String.fromCharCode(d.charCodeAt(0)-0x0660)).toLowerCase();
   const q=document.getElementById('q').value.trim();
-  const VIEW=DATA.filter(d=>(SEL==="الكل"||d.section===SEL)&&(!q||d.title.includes(q)||d.section.includes(q)));
+  const qn=norm(q);
+  const VIEW=DATA.filter(d=>(SEL==="الكل"||d.section===SEL)&&(!qn||norm(d.title).includes(qn)||norm(d.t||'').includes(qn)||norm(d.section).includes(qn)));
   const shownN=Math.min(SHOWN,VIEW.length);
   document.getElementById('meta').textContent=
     `معروض ${shownN.toLocaleString('ar-EG')} من ${VIEW.length.toLocaleString('ar-EG')}`+
