@@ -43,12 +43,13 @@ let DATA=[],SEL="الكل",SHOWN=20,TOTAL=0,LOADED=0,NEXT=0,CHUNKS=[],BUSY=false
 const PAGE=20;
 const toAr=s=>String(s).replace(/[0-9]/g,d=>String.fromCharCode(0x0660+ +d));
 function fmt(mb){var s=mb>=1024?(mb/1024).toFixed(2)+" جيجا":mb.toFixed(1)+" ميجا";return s.replace(/[0-9]/g,function(d){return String.fromCharCode(0x0660+ +d)})}
+const dupSeen=new Set();
 function render(){
   const norm=s=>String(s).replace(/[٠-٩]/g,d=>String(d.charCodeAt(0)-0x0660)).toLowerCase();
   const q=document.getElementById('q').value.trim();
   const qn=norm(q);
   const seen=new Set();
-  const UNIQ=DATA.filter(d=>{if(seen.has(d.url))return false;seen.add(d.url);return true});
+  const UNIQ=DATA.filter(d=>{if(seen.has(d.url)){if(!dupSeen.has(d.url)){dupSeen.add(d.url);var rec={url:d.url,id:d.id,t:d.t||d.title,section:d.section,at:new Date().toISOString()};window.__vlDuplicates=(window.__vlDuplicates||[]);window.__vlDuplicates.push(rec);console.warn('[library] duplicate card hidden',rec);}return false}seen.add(d.url);return true});
   const VIEW=UNIQ.filter(d=>(SEL==="الكل"||d.section===SEL)&&(!qn||norm(d.title).includes(qn)||norm(d.t||'').includes(qn)||norm(d.section).includes(qn)));
   const shownN=Math.min(SHOWN,VIEW.length);
   document.getElementById('meta').textContent=
