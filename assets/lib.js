@@ -13,6 +13,7 @@
       .trim()
       .toLowerCase();
   }
+  function toAr(v) { return String(v).replace(/[0-9]/g, function (d) { return String.fromCharCode(0x0660 + (+d)); }); }
   var AR = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
   function akey(s) {
     var n = norm(s), out = '';
@@ -93,7 +94,7 @@
         var doc = new DOMParser().parseFromString(text, 'text/html');
         var n = doc.querySelectorAll(sel).length;
         if (!n) return;
-        badge.textContent = n + ' ' + unit;
+        badge.textContent = toAr(n) + ' ' + unit;
         badge.hidden = false;
       }).catch(function () { badge.hidden = true; });
     });
@@ -336,8 +337,8 @@
         all.forEach(function (el) { if (el.__num === null) comps++; });
         var shownTotal = (unitTxt.indexOf('+') !== -1 && comps > 0) ? total - comps : total;
         countEl.textContent = filtering
-          ? ('بيظهر ' + visible + ' من ' + total + ' ' + unitTxt)
-          : (shownTotal + ' ' + unitTxt);
+          ? ('بيظهر ' + toAr(visible) + ' من ' + toAr(total) + ' ' + unitTxt)
+          : (toAr(shownTotal) + ' ' + unitTxt);
       }
     }
 
