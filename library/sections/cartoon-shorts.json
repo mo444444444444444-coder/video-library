@@ -5,6 +5,22 @@
  "type": "shorts",
  "items": [
   {
+   "slug": "short-kz-ep38",
+   "title": "شورت الظِّلُّ الَّذي صَنَعناه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep38.mp4",
+   "duration_s": 36.5,
+   "size_bytes": 2531435,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep37",
+   "title": "شورت خُبزٌ لِلجَميع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep37.mp4",
+   "duration_s": 36.5,
+   "size_bytes": 2501791,
+   "tag": "cartoon-shorts"
+  },
+  {
    "slug": "short-kz-ep29",
    "title": "شورت الجَرَّةُ وَالعَجَلَة",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep29.mp4",
@@ -434,22 +450,6 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep39-r2.mp4",
    "duration_s": 36.8,
    "size_bytes": 2493529,
-   "tag": "cartoon-shorts"
-  },
-  {
-   "slug": "short-kz-ep38",
-   "title": "الظِّلُّ الَّذي صَنَعناه — مقطع",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep38.mp4",
-   "duration_s": 37.6,
-   "size_bytes": 2604262,
-   "tag": "cartoon-shorts"
-  },
-  {
-   "slug": "short-kz-ep37",
-   "title": "خُبزٌ لِلجَميع — مقطع",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep37.mp4",
-   "duration_s": 37.1,
-   "size_bytes": 2570684,
    "tag": "cartoon-shorts"
   },
   {
