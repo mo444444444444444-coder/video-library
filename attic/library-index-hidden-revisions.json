@@ -1,0 +1,194 @@
+{
+ "note": "cards hidden from library/idx because the episode has its own card; the files stay in library/manifest.json and nothing was deleted",
+ "at": "2026-12-14",
+ "items": [
+  {
+   "id": "cartoon/hikayat-ep39-r4",
+   "card": {
+    "id": "cartoon/hikayat-ep39-r4",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "ساعِد نَفسَك",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/hikayat-ep39-r4.mp4",
+    "poster": "https://mo444444444444444-coder.github.io/video-library/cartoon/hikayat-ep39.jpg",
+    "mb": 7.15,
+    "at": "2026-12-14",
+    "tag": "cartoon",
+    "duration_s": 0,
+    "format": "short",
+    "t": "ساعِد نَفسَك"
+   }
+  },
+  {
+   "id": "cartoon/hikayat-ep40-r1",
+   "card": {
+    "id": "cartoon/hikayat-ep40-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "hikayat-ep40-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/hikayat-ep40-r1.mp4",
+    "poster": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2026-12/thumb-ep40fix-hikayat-ep40.webp",
+    "mb": 14.11,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/hikayat-ep43-r3",
+   "card": {
+    "id": "cartoon/hikayat-ep43-r3",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "رِسَالَةٌ فِي السَّلَّةِ",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/hikayat-ep43-r3.mp4",
+    "poster": "https://mo444444444444444-coder.github.io/video-library/cartoon/hikayat-ep43.jpg",
+    "mb": 8.91,
+    "at": "2026-12-14",
+    "tag": "cartoon",
+    "duration_s": 0,
+    "format": "short",
+    "t": "رِسَالَةٌ فِي السَّلَّةِ"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep24-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep24-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep24-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep24-r1.mp4",
+    "poster": null,
+    "mb": 2.7,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep26-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep26-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep26-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep26-r1.mp4",
+    "poster": null,
+    "mb": 3.27,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep27-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep27-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep27-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep27-r1.mp4",
+    "poster": null,
+    "mb": 3.12,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep29-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep29-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep29-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep29-r1.mp4",
+    "poster": null,
+    "mb": 2.87,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep31-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep31-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep31-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep31-r1.mp4",
+    "poster": null,
+    "mb": 3.16,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep32-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep32-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep32-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep32-r1.mp4",
+    "poster": null,
+    "mb": 3.93,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep34-r1",
+   "card": {
+    "id": "cartoon/short-hikayat-ep34-r1",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep34-r1",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep34-r1.mp4",
+    "poster": null,
+    "mb": 4.06,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "cartoon/short-hikayat-ep40-r2",
+   "card": {
+    "id": "cartoon/short-hikayat-ep40-r2",
+    "section": "الكرتون زمان",
+    "kind": "كرتون",
+    "title": "short-hikayat-ep40-r2",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-hikayat-ep40-r2.mp4",
+    "poster": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2026-12/thumb-ep40fix-hikayat-ep40.webp",
+    "mb": 4.22,
+    "at": "2026-12-12",
+    "tag": "cartoon"
+   }
+  },
+  {
+   "id": "maalouma/ep59-v3",
+   "card": {
+    "id": "maalouma/ep59-v3",
+    "section": "معلومة على الماشي",
+    "kind": "معلومة",
+    "title": "ep59-v3",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/maalouma/ep59-v3.mp4",
+    "poster": null,
+    "mb": 13.15,
+    "at": "2026-12-03",
+    "tag": "maalouma"
+   }
+  },
+  {
+   "id": "maalouma/ep60-v2",
+   "card": {
+    "id": "maalouma/ep60-v2",
+    "section": "معلومة على الماشي",
+    "kind": "معلومة",
+    "title": "ep60-v2",
+    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/maalouma/ep60-v2.mp4",
+    "poster": null,
+    "mb": 8.19,
+    "at": "2026-12-03",
+    "tag": "maalouma"
+   }
+  }
+ ]
+}

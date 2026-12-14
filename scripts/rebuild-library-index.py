@@ -1,0 +1,144 @@
+"""Rebuild library/idx from library/manifest.json.
+
+Rules (each one was a real failure):
+  * the URL is the key: one card per link, ever. A second entry with a link that
+    already has a card is merged into it, never appended.
+  * an old revision (-r1, -r2, -v2) never gets its own card while the episode's
+    base card exists: the episode keeps one card, the newest.
+  * a title that was merged/enriched in the index (the manifest title is inside
+    the indexed one, e.g. "الحلقة ٢٤ — الصدق نجاة") is kept, not overwritten.
+  * the build is fail-closed: duplicate links or duplicate ids in the result mean
+    nothing is written at all.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+D = Path('library/idx')
+M = json.loads(Path('library/manifest.json').read_text())
+items = M['items']
+if M['count'] != len(items):
+    sys.exit(f'FAIL manifest count {M["count"]} != items {len(items)}')
+
+ARABIC = re.compile(r'[\u0600-\u06FF]')
+REVISION = re.compile(r'(?:-r\d+|-v\d+)$')
+
+
+def tail(card):
+    return card['id'].rsplit('/', 1)[-1]
+
+
+def score(card):
+    """Which of two cards for the same thing is the one to keep."""
+    s = 0
+    if not REVISION.search(tail(card)):
+        s += 4
+    title = card.get('title') or ''
+    if ARABIC.search(title):
+        s += 2
+    if title and title != tail(card):
+        s += 1
+    return s
+
+
+# titles already published, so a rebuild never flattens a merged title back
+prev_titles = {}
+for f in sorted(D.glob('*.json')):
+    for r in json.loads(f.read_text()).get('items', []):
+        t = r.get('t') or r.get('title')
+        if t:
+            prev_titles[r['id']] = t
+
+# one card per URL, then one card per episode
+by_url, order = {}, []
+for r in items:
+    u = r['url']
+    if u not in by_url:
+        by_url[u] = r
+        order.append(u)
+    elif score(r) > score(by_url[u]):
+        by_url[u] = r
+
+# a revision only folds into its episode when that episode's own card exists;
+# a standalone "v3" with no base card is its own deliverable and stays.
+present = {by_url[u]['id'] for u in order}
+
+
+def episode_key(card):
+    key = REVISION.sub('', card['id'])
+    return key if key != card['id'] and key in present else card['id']
+
+
+winner, dropped = {}, []
+for u in order:
+    r = by_url[u]
+    key = episode_key(r)
+    cur = winner.get(key)
+    if cur is None:
+        winner[key] = r
+    elif score(r) > score(cur):
+        dropped.append(cur)
+        winner[key] = r
+    else:
+        dropped.append(r)
+
+uniq = []
+for u in order:
+    r = by_url[u]
+    if winner[episode_key(r)] is r:
+        title = r.get('title')
+        was = prev_titles.get(r['id'])
+        if was and title and title != was and title in was:
+            title = was
+        elif was and not (title or '').strip():
+            title = was
+        uniq.append({**r, 't': title})
+
+# fail closed before touching a single file
+ids = [r['id'] for r in uniq]
+urls = [r['url'] for r in uniq]
+dup_ids = sorted({i for i in ids if ids.count(i) > 1})
+dup_urls = sorted({u for u in urls if urls.count(u) > 1})
+missing = [r['id'] for r in uniq if not (r.get('t') or '').strip()]
+if dup_ids or dup_urls or missing:
+    sys.exit(f'FAIL build not written: dup ids {dup_ids[:5]} dup urls {dup_urls[:5]} no title {missing[:5]}')
+
+head_items, rest = uniq[:20], uniq[20:]
+old = json.loads((D / 'index.json').read_text())['chunks']
+chunks, payload = [], {}
+for i in range(0, len(rest), 200):
+    name = f'p{i // 200 + 1:03d}.json'
+    payload[name] = {'items': rest[i:i + 200]}
+    chunks.append(name)
+
+H = json.loads((D / 'head.json').read_text())
+sections = H['sections']
+for s in dict.fromkeys(r['section'] for r in items):
+    if s not in sections:
+        sections.append(s)
+head = {'count': len(uniq), 'sections': sections, 'items': head_items}
+
+for name, body in payload.items():
+    (D / name).write_text(json.dumps(body, ensure_ascii=False, separators=(',', ':')))
+(D / 'index.json').write_text(json.dumps({'chunks': chunks}, ensure_ascii=False, separators=(',', ':')))
+(D / 'head.json').write_text(json.dumps(head, ensure_ascii=False, separators=(',', ':')))
+removed = [c for c in old if c not in chunks]
+for c in removed:
+    (D / c).unlink()
+
+# verify what was just written, not what was in memory
+written = list(json.loads((D / 'head.json').read_text())['items'])
+for c in json.loads((D / 'index.json').read_text())['chunks']:
+    written += json.loads((D / c).read_text())['items']
+w_urls = [r['url'] for r in written]
+w_ids = [r['id'] for r in written]
+bad = [u for u in set(w_urls) if w_urls.count(u) > 1]
+if bad or len(set(w_ids)) != len(w_ids) or len(written) != len(uniq):
+    sys.exit(f'FAIL written index is wrong: dup urls {bad[:5]} items {len(written)} expected {len(uniq)}')
+
+print('manifest items', len(items), '-> cards', len(uniq), 'dropped', len(dropped))
+if dropped:
+    print('dropped ids', [r['id'] for r in dropped])
+print('chunks', len(chunks), chunks[0], chunks[-1], 'removed stale', removed)
+print('dup urls 0 dup ids 0 | head.count', head['count'], 'index total', len(written))
