@@ -5,6 +5,14 @@
  "type": "shorts",
  "items": [
   {
+   "slug": "short-kz-ep05",
+   "title": "شورت الرَّحمَةُ لا تَضيع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep05.mp4",
+   "duration_s": 36.5,
+   "size_bytes": 2565888,
+   "tag": "cartoon-shorts"
+  },
+  {
    "slug": "short-kz-ep24",
    "title": "شورت وَعدُ سَليم",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep24.mp4",
@@ -434,14 +442,6 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep06.mp4",
    "duration_s": 40.0,
    "size_bytes": 2897012,
-   "tag": "cartoon-shorts"
-  },
-  {
-   "slug": "short-kz-ep05",
-   "title": "شورت الحلقة 05",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep05.mp4",
-   "duration_s": 40.0,
-   "size_bytes": 2857233,
    "tag": "cartoon-shorts"
   },
   {
