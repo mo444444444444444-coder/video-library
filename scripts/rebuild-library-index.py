@@ -137,6 +137,18 @@ bad = [u for u in set(w_urls) if w_urls.count(u) > 1]
 if bad or len(set(w_ids)) != len(w_ids) or len(written) != len(uniq):
     sys.exit(f'FAIL written index is wrong: dup urls {bad[:5]} items {len(written)} expected {len(uniq)}')
 
+# every page counter must equal the number of cards on that page; a hand-written
+# number that drifts from the cards is a build failure, not a warning.
+import re as _re
+_ROOT = Path(__file__).resolve().parents[1]
+for _page in ('religious/index.html',):
+    _t = (_ROOT / _page).read_text()
+    _cards = len(_re.findall(r'<section class="ep"', _t))
+    _m = _re.search(r'id="epcount">(\d+) حلقة', _t)
+    if _m and int(_m.group(1)) != _cards:
+        sys.exit(f'FAIL {_page}: counter {_m.group(1)} != cards {_cards}')
+    print('page counter check', _page, _cards, 'cards OK')
+
 print('manifest items', len(items), '-> cards', len(uniq), 'dropped', len(dropped))
 if dropped:
     print('dropped ids', [r['id'] for r in dropped])
