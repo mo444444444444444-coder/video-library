@@ -498,7 +498,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep29.mp4",
    "duration_s": 36.5,
    "size_bytes": 2508876,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep29-35s"
   },
   {
    "slug": "short-kz-ep28",
@@ -506,7 +508,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep28.mp4",
    "duration_s": 36.5,
    "size_bytes": 2427248,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep28-35s"
   },
   {
    "slug": "short-kz-ep27",
@@ -1708,6 +1712,22 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep27-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 7991572,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep28-35s",
+   "title": "شورت خُبزُ الفَجر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep28-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 8611259,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep29-35s",
+   "title": "شورت الجَرَّةُ وَالعَجَلَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep29-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 8592869,
    "tag": "cartoon-shorts"
   }
  ]
