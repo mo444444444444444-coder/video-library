@@ -1095,6 +1095,22 @@
    "duration_s": 33.0,
    "size_bytes": 7040274,
    "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep87",
+   "title": "كَسْبُ المَالِ — مقطع ٤٢ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep87.mp4",
+   "duration_s": 42.0,
+   "size_bytes": 13056264,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep86",
+   "title": "الْعَمَلُ شَرَفٌ — مقطع ٤٢ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep86.mp4",
+   "duration_s": 42.0,
+   "size_bytes": 12866289,
+   "tag": "cartoon-shorts"
   }
  ]
 }
