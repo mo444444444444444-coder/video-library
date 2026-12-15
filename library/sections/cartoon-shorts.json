@@ -60,7 +60,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep111.mp4",
    "duration_s": 18.0,
    "size_bytes": 1556341,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep111-35s"
   },
   {
    "slug": "short-kz-ep110",
@@ -1160,6 +1162,14 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep112-35s.mp4",
    "duration_s": 33.792,
    "size_bytes": 6713542,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep111-35s",
+   "title": "لا نُسرِفُ في الماء — مقطع ٤١ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep111-35s.mp4",
+   "duration_s": 40.792,
+   "size_bytes": 5399373,
    "tag": "cartoon-shorts"
   }
  ]
