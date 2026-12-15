@@ -506,7 +506,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep13.mp4",
    "duration_s": 36.5,
    "size_bytes": 2498789,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep13-35s"
   },
   {
    "slug": "short-kz-ep10",
@@ -514,7 +516,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep10.mp4",
    "duration_s": 36.5,
    "size_bytes": 2485214,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep10-35s"
   },
   {
    "slug": "short-kz-ep06",
@@ -658,7 +662,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep12.mp4",
    "duration_s": 36.5,
    "size_bytes": 2491981,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep12-35s"
   },
   {
    "slug": "short-kz-ep11",
@@ -666,7 +672,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep11.mp4",
    "duration_s": 36.5,
    "size_bytes": 2489122,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep11-35s"
   },
   {
    "slug": "short-kz-ep09",
@@ -674,7 +682,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep09.mp4",
    "duration_s": 36.5,
    "size_bytes": 2443687,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep09-35s"
   },
   {
    "slug": "short-kz-ep08",
