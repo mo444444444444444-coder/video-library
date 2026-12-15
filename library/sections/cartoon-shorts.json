@@ -1237,6 +1237,30 @@
    "duration_s": 30.25,
    "size_bytes": null,
    "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep66",
+   "title": "الكَرَمُ بابُ الخَير — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep66.mp4",
+   "duration_s": 30.25,
+   "size_bytes": 13232975,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep65",
+   "title": "الإنصاتُ نِصفُ الفَهم — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep65.mp4",
+   "duration_s": 30.25,
+   "size_bytes": null,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep64",
+   "title": "مَن أَنصَتَ فَهِم — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep64.mp4",
+   "duration_s": 30.25,
+   "size_bytes": null,
+   "tag": "cartoon-shorts"
   }
  ]
 }
