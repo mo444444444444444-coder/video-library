@@ -30,7 +30,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep114.mp4",
    "duration_s": 18.0,
    "size_bytes": 1293151,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep114-35s"
   },
   {
    "slug": "short-kz-ep113",
@@ -1130,6 +1132,14 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep115-35s.mp4",
    "duration_s": 34.75,
    "size_bytes": 3701725,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep114-35s",
+   "title": "لا أَفتَحِ البابَ لِغَريب — مقطع ٣٨ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep114-35s.mp4",
+   "duration_s": 38.542,
+   "size_bytes": 3766755,
    "tag": "cartoon-shorts"
   }
  ]
