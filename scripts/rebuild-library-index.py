@@ -51,14 +51,17 @@ for f in sorted(D.glob('*.json')):
             prev_titles[r['id']] = t
 
 # one card per URL, then one card per episode
-by_url, order = {}, []
+by_url, order, folded_url = {}, [], []
 for r in items:
     u = r['url']
     if u not in by_url:
         by_url[u] = r
         order.append(u)
     elif score(r) > score(by_url[u]):
+        folded_url.append(by_url[u])
         by_url[u] = r
+    else:
+        folded_url.append(r)
 
 # a revision only folds into its episode when that episode's own card exists;
 # a standalone "v3" with no base card is its own deliverable and stays.
@@ -70,7 +73,7 @@ def episode_key(card):
     return key if key != card['id'] and key in present else card['id']
 
 
-winner, dropped = {}, []
+winner, folded = {}, []
 for u in order:
     r = by_url[u]
     key = episode_key(r)
@@ -78,10 +81,10 @@ for u in order:
     if cur is None:
         winner[key] = r
     elif score(r) > score(cur):
-        dropped.append(cur)
+        folded.append(cur)
         winner[key] = r
     else:
-        dropped.append(r)
+        folded.append(r)
 
 uniq = []
 for u in order:
@@ -94,6 +97,20 @@ for u in order:
         elif was and not (title or '').strip():
             title = was
         uniq.append({**r, 't': title})
+
+# ADD-ONLY (Main, 15 Dec): this script never removes a row from the manifest.
+# A revision that loses to its own episode is FOLDED out of the index cards, not
+# deleted: the row stays in the manifest, and the winning card must be present.
+# Anything that would make a manifest row vanish is a build failure, loudly.
+_kept = {r['id'] for r in uniq}
+_folded = {r['id'] for r in folded} | {r['id'] for r in folded_url}
+_winner_ids = {winner[episode_key(r)]['id'] for r in folded}
+_lost_winner = sorted(_winner_ids - _kept)
+if _lost_winner:
+    sys.exit(f'FAIL folded revisions with no surviving card: {_lost_winner}')
+_vanished = [r['id'] for r in items if r['id'] not in _kept and r['id'] not in _folded]
+if _vanished:
+    sys.exit(f'FAIL rows would vanish from the index without a recorded fold: {_vanished}')
 
 # fail closed before touching a single file
 ids = [r['id'] for r in uniq]
@@ -151,14 +168,17 @@ for _page in ('religious/index.html',):
     if _page == 'religious/index.html':
         _rel = _cards
 # keep the manifest counters honest on every build
+_before = {r['id'] for r in M['items']}
 M['count'] = len(items)
 M['episodes_total'] = sum(1 for r in items if not r.get('legacy'))
 M['episodes_religious'] = _rel
 Path('library/manifest.json').write_text(json.dumps(M, ensure_ascii=False))
 print('counters', M['count'], M['episodes_total'], M['episodes_religious'])
 
-print('manifest items', len(items), '-> cards', len(uniq), 'dropped', len(dropped))
-if dropped:
-    print('dropped ids', [r['id'] for r in dropped])
+print('manifest rows', len(items), '(unchanged, add-only) | index cards', len(uniq),
+      '| folded revisions', len(folded) + len(folded_url))
+if folded or folded_url:
+    print('folded into their episode card (rows kept in the manifest):',
+          [r['id'] for r in folded + folded_url])
 print('chunks', len(chunks), chunks[0], chunks[-1], 'removed stale', removed)
 print('dup urls 0 dup ids 0 | head.count', head['count'], 'index total', len(written))
