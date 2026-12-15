@@ -86,7 +86,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep108.mp4",
    "duration_s": 18.0,
    "size_bytes": 2158268,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep108-35s"
   },
   {
    "slug": "short-kz-ep107",
@@ -94,7 +96,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep107.mp4",
    "duration_s": 18.0,
    "size_bytes": 1592786,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep107-35s"
   },
   {
    "slug": "short-kz-ep106",
@@ -102,7 +106,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep106.mp4",
    "duration_s": 18.0,
    "size_bytes": 2161075,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep106-35s"
   },
   {
    "slug": "short-kz-ep105",
@@ -1170,6 +1176,30 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep111-35s.mp4",
    "duration_s": 40.792,
    "size_bytes": 5399373,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep108-35s",
+   "title": "لا نُضيِّعُ الخُبز — مقطع ٣٩ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep108-35s.mp4",
+   "duration_s": 39.042,
+   "size_bytes": 5062162,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep107-35s",
+   "title": "أُحافِظُ عَلى أَسْناني — مقطع ٣٢ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep107-35s.mp4",
+   "duration_s": 32.042,
+   "size_bytes": 4934194,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep106-35s",
+   "title": "الحَصادُ مَعًا — مقطع ٣٤ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep106-35s.mp4",
+   "duration_s": 34.0,
+   "size_bytes": 5548366,
    "tag": "cartoon-shorts"
   }
  ]
