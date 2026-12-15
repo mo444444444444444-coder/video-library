@@ -288,7 +288,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep84.mp4",
    "duration_s": 18.0,
    "size_bytes": 2169228,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep84-35s"
   },
   {
    "slug": "short-kz-ep83",
@@ -1438,6 +1440,14 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep45.mp4",
    "duration_s": 37.0,
    "size_bytes": 8076854,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep84-35s",
+   "title": "شورت الأَمانَةُ في الوَديعَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep84-35s.mp4",
+   "duration_s": 33.99,
+   "size_bytes": 6599492,
    "tag": "cartoon-shorts"
   }
  ]
