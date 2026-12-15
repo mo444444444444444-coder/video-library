@@ -1309,6 +1309,30 @@
    "duration_s": 30.25,
    "size_bytes": 10618122,
    "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep30-r2",
+   "title": "الكِتابُ صَديقٌ لا يَمَلّ — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep30-r2.mp4",
+   "duration_s": 32.75,
+   "size_bytes": 8102692,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep34-r2",
+   "title": "مَن حاوَلَ وَصَل — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep34-r2.mp4",
+   "duration_s": 32.75,
+   "size_bytes": 10673247,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep35-r2",
+   "title": "الجارُ قِبلَ الدار — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep35-r2.mp4",
+   "duration_s": 33.0,
+   "size_bytes": 10909970,
+   "tag": "cartoon-shorts"
   }
  ]
 }
