@@ -891,6 +891,46 @@
    "duration_s": 36.0,
    "size_bytes": 2512889,
    "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep117",
+   "title": "أَسْقِي الْكَلْبَ الْعَطْشَانَ — مقطع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep117.mp4",
+   "duration_s": 41.417,
+   "size_bytes": 10828824,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep98",
+   "title": "الشَّجَاجَةُ — مقطع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep98.mp4",
+   "duration_s": 34.425,
+   "size_bytes": 10064890,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep96",
+   "title": "الْجَارُ — مقطع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep96.mp4",
+   "duration_s": 44.417,
+   "size_bytes": 14965127,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep97",
+   "title": "التَّعَاوُنُ — مقطع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep97.mp4",
+   "duration_s": 44.458,
+   "size_bytes": 14749583,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep99",
+   "title": "الصِّحَّةُ — مقطع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep99.mp4",
+   "duration_s": 44.423,
+   "size_bytes": 14797449,
+   "tag": "cartoon-shorts"
   }
  ]
 }
