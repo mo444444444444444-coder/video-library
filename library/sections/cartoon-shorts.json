@@ -1407,6 +1407,30 @@
    "tag": "cartoon-shorts",
    "status": "hold",
    "hold_reason": "caption in master truncated: «كُلَّ» بلا «يَوْمٍ» — الحلقة نفسها محتاجة إعادة رندر"
+  },
+  {
+   "slug": "short-hikayat-ep48",
+   "title": "السِّرُّ أَمَانَةٌ فِي يَدِ مَنْ يَسْمَعُهُ — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep48.mp4",
+   "duration_s": 32.792,
+   "size_bytes": 10746220,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep47",
+   "title": "السُّخْرِيَةُ تَجْرَحُ وَلَا تُصْلِحُ — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep47.mp4",
+   "duration_s": 32.792,
+   "size_bytes": 11132365,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep46",
+   "title": "الشَّجَاعَةُ أَنْ تَقُولَ الْحَقَّ — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep46.mp4",
+   "duration_s": 32.709,
+   "size_bytes": 11153569,
+   "tag": "cartoon-shorts"
   }
  ]
 }
