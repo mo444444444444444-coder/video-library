@@ -69,7 +69,7 @@
     var poster = b.getAttribute('data-poster') || '';
     if (!src) return;
     var v = document.createElement('video');
-    v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'metadata';
+    v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'none';
     if (poster) v.poster = poster;
     v.src = src;
     var box = b.parentNode;
