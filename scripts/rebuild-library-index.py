@@ -148,6 +148,14 @@ for _page in ('religious/index.html',):
     if _m and int(_m.group(1)) != _cards:
         sys.exit(f'FAIL {_page}: counter {_m.group(1)} != cards {_cards}')
     print('page counter check', _page, _cards, 'cards OK')
+    if _page == 'religious/index.html':
+        _rel = _cards
+# keep the manifest counters honest on every build
+M['count'] = len(items)
+M['episodes_total'] = sum(1 for r in items if not r.get('legacy'))
+M['episodes_religious'] = _rel
+Path('library/manifest.json').write_text(json.dumps(M, ensure_ascii=False))
+print('counters', M['count'], M['episodes_total'], M['episodes_religious'])
 
 print('manifest items', len(items), '-> cards', len(uniq), 'dropped', len(dropped))
 if dropped:
