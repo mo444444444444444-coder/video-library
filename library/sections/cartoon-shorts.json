@@ -78,7 +78,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep109.mp4",
    "duration_s": 18.0,
    "size_bytes": 2317174,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep109-35s"
   },
   {
    "slug": "short-kz-ep108",
@@ -116,7 +118,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep105.mp4",
    "duration_s": 18.0,
    "size_bytes": 2222423,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep105-35s"
   },
   {
    "slug": "short-kz-ep104",
@@ -1200,6 +1204,22 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep106-35s.mp4",
    "duration_s": 34.0,
    "size_bytes": 5548366,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep109-35s",
+   "title": "السِّكّينُ لِلكِبار — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep109-35s.mp4",
+   "duration_s": 32.917,
+   "size_bytes": 6180592,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep105-35s",
+   "title": "عَينايَ كَنزي — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep105-35s.mp4",
+   "duration_s": 33.417,
+   "size_bytes": 5085976,
    "tag": "cartoon-shorts"
   }
  ]
