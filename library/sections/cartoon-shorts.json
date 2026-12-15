@@ -1221,6 +1221,22 @@
    "duration_s": 33.417,
    "size_bytes": 5085976,
    "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep68",
+   "title": "اللِّسانُ أمانة — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep68.mp4",
+   "duration_s": 30.25,
+   "size_bytes": null,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep67",
+   "title": "مَن يَشكُرِ النّاس — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep67.mp4",
+   "duration_s": 30.25,
+   "size_bytes": null,
+   "tag": "cartoon-shorts"
   }
  ]
 }
