@@ -1227,7 +1227,7 @@
    "title": "اللِّسانُ أمانة — مقطع ٣٠ث",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep68.mp4",
    "duration_s": 30.25,
-   "size_bytes": null,
+   "size_bytes": 10923918,
    "tag": "cartoon-shorts"
   },
   {
@@ -1235,7 +1235,7 @@
    "title": "مَن يَشكُرِ النّاس — مقطع ٣٠ث",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep67.mp4",
    "duration_s": 30.25,
-   "size_bytes": null,
+   "size_bytes": 10948839,
    "tag": "cartoon-shorts"
   },
   {
@@ -1243,7 +1243,7 @@
    "title": "الكَرَمُ بابُ الخَير — مقطع ٣٠ث",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep66.mp4",
    "duration_s": 30.25,
-   "size_bytes": 13232975,
+   "size_bytes": 9195738,
    "tag": "cartoon-shorts"
   },
   {
@@ -1251,7 +1251,7 @@
    "title": "الإنصاتُ نِصفُ الفَهم — مقطع ٣٠ث",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep65.mp4",
    "duration_s": 30.25,
-   "size_bytes": null,
+   "size_bytes": 11117125,
    "tag": "cartoon-shorts"
   },
   {
@@ -1259,7 +1259,31 @@
    "title": "مَن أَنصَتَ فَهِم — مقطع ٣٠ث",
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep64.mp4",
    "duration_s": 30.25,
-   "size_bytes": null,
+   "size_bytes": 10956358,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep63",
+   "title": "العَفوُ عِندَ المَقدِرَة — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep63.mp4",
+   "duration_s": 30.25,
+   "size_bytes": 10886056,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep62",
+   "title": "مَن أتقَنَ عَمَلَه أُحِبّ — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep62.mp4",
+   "duration_s": 30.25,
+   "size_bytes": 10880074,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep61",
+   "title": "القَناعةُ كَنزٌ لا يَفنى — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep61.mp4",
+   "duration_s": 30.25,
+   "size_bytes": 10319132,
    "tag": "cartoon-shorts"
   }
  ]
