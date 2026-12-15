@@ -1357,6 +1357,30 @@
    "duration_s": 30.25,
    "size_bytes": 10495347,
    "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep54",
+   "title": "الرَّحمَةُ تُكفِّمُ الذِّئاب — مقطع ٣٠ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep54.mp4",
+   "duration_s": 30.289,
+   "size_bytes": 10747542,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep53",
+   "title": "الكَذِبُ الصَّغيرُ يَكبُر — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep53.mp4",
+   "duration_s": 32.792,
+   "size_bytes": 10989132,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep52",
+   "title": "إماطةُ الأَذى صَدَقة — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep52.mp4",
+   "duration_s": 32.708,
+   "size_bytes": 11280259,
+   "tag": "cartoon-shorts"
   }
  ]
 }
