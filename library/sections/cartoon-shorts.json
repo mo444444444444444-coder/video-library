@@ -608,7 +608,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep32.mp4",
    "duration_s": 36.5,
    "size_bytes": 2564102,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep32-35s"
   },
   {
    "slug": "short-kz-ep31",
@@ -616,7 +618,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep31.mp4",
    "duration_s": 36.5,
    "size_bytes": 2593331,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep31-35s"
   },
   {
    "slug": "short-kz-ep30",
@@ -624,7 +628,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep30.mp4",
    "duration_s": 36.5,
    "size_bytes": 2563910,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep30-35s"
   },
   {
    "slug": "short-kz-ep23",
@@ -1736,6 +1742,30 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep49-r2.mp4",
    "duration_s": 32.708,
    "size_bytes": 11116047,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep30-35s",
+   "title": "شورت الميزانُ العَدل",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep30-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 8340939,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep31-35s",
+   "title": "شورت الظُّهرُ الَّذي اِستَرَحنا فيه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep31-35s.mp4",
+   "duration_s": 35.5,
+   "size_bytes": 8763255,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep32-35s",
+   "title": "شورت الشَّمعَةُ الَّتي شارَكناها",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep32-35s.mp4",
+   "duration_s": 35.542,
+   "size_bytes": 7576771,
    "tag": "cartoon-shorts"
   }
  ]
