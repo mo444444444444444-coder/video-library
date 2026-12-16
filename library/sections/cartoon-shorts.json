@@ -184,7 +184,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep97.mp4",
    "duration_s": 18.0,
    "size_bytes": 2019618,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep97-35s"
   },
   {
    "slug": "short-kz-ep96",
@@ -192,7 +194,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep96.mp4",
    "duration_s": 18.0,
    "size_bytes": 2186190,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep96-35s"
   },
   {
    "slug": "short-kz-ep95",
@@ -200,7 +204,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep95.mp4",
    "duration_s": 18.0,
    "size_bytes": 2696565,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep95-35s"
   },
   {
    "slug": "short-kz-ep94",
@@ -2236,6 +2242,30 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep94-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 7940797,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep95-35s",
+   "title": "شورت نَحنُ مَعًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep95-35s.mp4",
+   "duration_s": 32.75,
+   "size_bytes": 7997486,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep96-35s",
+   "title": "شورت سَطحُ جارِنا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep96-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7420921,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep97-35s",
+   "title": "شورت أَلَمُ السِّنِّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep97-35s.mp4",
+   "duration_s": 32.75,
+   "size_bytes": 7905518,
    "tag": "cartoon-shorts"
   }
  ]
