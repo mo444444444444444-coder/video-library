@@ -82,12 +82,25 @@
   /* ---------- عدّاد الأقسام في الصفحة الرئيسية ---------- */
   var secRows = Array.prototype.slice.call(document.querySelectorAll('.sec[data-count-from]'));
   if (secRows.length) {
-    function fill(row, n, unit) {
+    function stamp(row, date) {
+      var note = row.querySelector('.cntdate');
+      if (!date) { if (note) note.remove(); return; }
+      if (!note) {
+        note = document.createElement('span');
+        note.className = 'cntdate';
+        note.style.cssText = 'display:block;font-size:11px;line-height:1.4;opacity:.65;margin-top:2px';
+        var badge = row.querySelector('.cnt');
+        (badge ? badge.parentNode : row).appendChild(note);
+      }
+      note.textContent = 'آخر تحديث ' + toAr(date);
+    }
+    function fill(row, n, unit, date) {
       var badge = row.querySelector('.cnt');
       if (!badge) return;
-      if (!n) { badge.hidden = true; return; }
+      if (!n) { badge.hidden = true; stamp(row, null); return; }
       badge.textContent = toAr(n) + ' ' + (unit || row.getAttribute('data-unit') || '');
       badge.hidden = false;
+      stamp(row, date || null);
     }
     function slowFill(row) {
       var url = row.getAttribute('data-count-from');
@@ -98,7 +111,7 @@
       }).then(function (text) {
         var doc = new DOMParser().parseFromString(text, 'text/html');
         fill(row, doc.querySelectorAll(sel).length, row.getAttribute('data-unit'));
-      }).catch(function () { fill(row, 0); });
+      }).catch(function () { fill(row, 0, null, null); });
     }
     fetch('/video-library/counts.json', { credentials: 'same-origin' }).then(function (r) {
       if (!r.ok) throw new Error('no counts');
@@ -107,7 +120,7 @@
       secRows.forEach(function (row) {
         var path = row.getAttribute('data-count-from').split('/video-library/')[1] || '';
         var c = counts[path];
-        if (c && c.n) fill(row, c.n, c.unit);
+        if (c && c.n) fill(row, c.n, c.unit, (counts._generated || '').slice(0, 10));
         else slowFill(row);
       });
     }).catch(function () {
