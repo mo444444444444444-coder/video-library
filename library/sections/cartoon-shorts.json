@@ -574,7 +574,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep06.mp4",
    "duration_s": 36.5,
    "size_bytes": 2607217,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep06-35s"
   },
   {
    "slug": "short-kz-ep05",
@@ -582,7 +584,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep05.mp4",
    "duration_s": 36.5,
    "size_bytes": 2565888,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep05-35s"
   },
   {
    "slug": "short-kz-ep24",
@@ -1946,6 +1950,22 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep63-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 8422865,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep05-35s",
+   "title": "شورت الرَّحمَةُ لا تَضيع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep05-35s.mp4",
+   "duration_s": 35.292,
+   "size_bytes": 7863756,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep06-35s",
+   "title": "شورت الوَقتُ لا يَعود",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep06-35s.mp4",
+   "duration_s": 35.5,
+   "size_bytes": 7990547,
    "tag": "cartoon-shorts"
   }
  ]
