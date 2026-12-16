@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep104",
+  "slug": "huduu-allayl",
+  "title": "هُدوءُ اللَّيل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن راحَةِ الجار",
+  "moral": "راحَةُ الجارِ أَدَبٌ في اللَّيلِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 110
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.94,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "لَعِبَ عادِلٌ بِالكُرَةِ في الطَّريقِ لَيلًا.",
+   "caption": "لَعِبَ عادِلٌ بِالكُرَةِ\\Nفي الطَّريقِ لَيلًا."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.67,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "صاحَ وَضَرَبَتِ الكُرَةُ بابَ الجارِ.",
+   "caption": "صاحَ وَضَرَبَتِ\\Nالكُرَةُ بابَ الجارِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.27,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَضاءَت نافِذَةُ الجارِ في الحالِ.",
+   "caption": "أَضاءَت نافِذَةُ\\Nالجارِ في الحالِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.75,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نادَتهُ أُمُّهُ: اُدخُل يا عادِل.",
+   "caption": "نادَتهُ أُمُّهُ: اُدخُل\\Nيا عادِل."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.89,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: الجيرانُ نائِمونَ الآنَ.",
+   "caption": "قالَت: الجيرانُ\\Nنائِمونَ الآنَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.36,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: كُنتُ أَلعَبُ فَقَط.",
+   "caption": "قالَ: كُنتُ\\Nأَلعَبُ فَقَط."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.23,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: صَباحُهُم يَبدَأُ قَبلَ صَباحِنا.",
+   "caption": "قالَت: صَباحُهُم\\Nيَبدَأُ قَبلَ صَباحِنا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.19,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ رَأى الجارَ مُتْعَبًا.",
+   "caption": "في الصَّباحِ رَأى\\Nالجارَ مُتْعَبًا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: مَن يَقرَعُ بابي طُولَ اللَّيلِ؟",
+   "caption": "قالَ الجارُ: مَن يَقرَعُ\\Nبابي طُولَ اللَّيلِ؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 6.93,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَرضِ.",
+   "caption": "نَظَرَ عادِلٌ\\Nإِلى الأَرضِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.03,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: الكُرَةُ كانَت مَعي يا عَمّي.",
+   "caption": "قالَ: الكُرَةُ كانَت\\Nمَعي يا عَمّي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.99,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُ: بِنتي بَكَت مِنَ الصَّوتِ.",
+   "caption": "قالَ الجارُ: بِنتي\\Nبَكَت مِنَ الصَّوتِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.72,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَعتَذِرُ يا عَمّي.",
+   "caption": "قالَ عادِلٌ: أَعتَذِرُ\\Nيا عَمّي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.41,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ وَضَعَ الكُرَةَ في البَيتِ.",
+   "caption": "في المَغرِبِ وَضَعَ\\Nالكُرَةَ في البَيتِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.6,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صارَ يَلعَبُ في السّاحَةِ نَهارًا.",
+   "caption": "صارَ يَلعَبُ\\Nفي السّاحَةِ نَهارًا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.72,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُختُهُ رَفَعَت صَوتَ المُذياعِ لَيلًا.",
+   "caption": "أُختُهُ رَفَعَت صَوتَ\\Nالمُذياعِ لَيلًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.03,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ لَها: اِخفِضي الصَّوتَ لِلجيرانِ.",
+   "caption": "قالَ لَها: اِخفِضي\\Nالصَّوتَ لِلجيرانِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "خَفَضَتِ الصَّوتَ في الحالِ.",
+   "caption": "خَفَضَتِ الصَّوتَ\\Nفي الحالِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.7,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ ضَيفٌ إِلى البَيتِ مُتَأَخِّرًا.",
+   "caption": "جاءَ ضَيفٌ إِلى\\Nالبَيتِ مُتَأَخِّرًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.29,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "تَكَلَّمَ عادِلٌ بِصَوتٍ هادِئٍ.",
+   "caption": "تَكَلَّمَ عادِلٌ\\Nبِصَوتٍ هادِئٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.84,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَفَعَ الضَّيفُ صَوتَهُ فَأَشارَ عادِلٌ.",
+   "caption": "رَفَعَ الضَّيفُ صَوتَهُ\\Nفَأَشارَ عادِلٌ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.29,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الضَّيفُ وَخَفَضَ صَوتَهُ.",
+   "caption": "ضَحِكَ الضَّيفُ\\Nوَخَفَضَ صَوتَهُ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.58,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ جاءَ الجارُ بِطَبَقِ تَمرٍ.",
+   "caption": "في الغَدِ جاءَ\\Nالجارُ بِطَبَقِ تَمرٍ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.37,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: كانَتِ اللَّيلَةُ هادِئَةً، شُكرًا.",
+   "caption": "قالَ: كانَتِ اللَّيلَةُ\\Nهادِئَةً، شُكرًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 6.83,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "اِبتَسَمَت أُمُّ عادِلٍ.",
+   "caption": "اِبتَسَمَت\\Nأُمُّ عادِلٍ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.65,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: الهُدوءُ نِعمَةٌ.",
+   "caption": "قالَ عادِلٌ: الهُدوءُ\\Nنِعمَةٌ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.19,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في اللَّيلِ نامَ الحَيُّ بِسَلامٍ.",
+   "caption": "في اللَّيلِ نامَ\\Nالحَيُّ بِسَلامٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep104_s01.mp3",
+   "audio/ep104_s02.mp3",
+   "audio/ep104_s03.mp3",
+   "audio/ep104_s04.mp3",
+   "audio/ep104_s05.mp3",
+   "audio/ep104_s06.mp3",
+   "audio/ep104_s07.mp3",
+   "audio/ep104_s08.mp3",
+   "audio/ep104_s09.mp3",
+   "audio/ep104_s10.mp3",
+   "audio/ep104_s11.mp3",
+   "audio/ep104_s12.mp3",
+   "audio/ep104_s13.mp3",
+   "audio/ep104_s14.mp3",
+   "audio/ep104_s15.mp3",
+   "audio/ep104_s16.mp3",
+   "audio/ep104_s17.mp3",
+   "audio/ep104_s18.mp3",
+   "audio/ep104_s19.mp3",
+   "audio/ep104_s20.mp3",
+   "audio/ep104_s21.mp3",
+   "audio/ep104_s22.mp3",
+   "audio/ep104_s23.mp3",
+   "audio/ep104_s24.mp3",
+   "audio/ep104_s25.mp3",
+   "audio/ep104_s26.mp3",
+   "audio/ep104_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

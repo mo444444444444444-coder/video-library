@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep14",
+  "slug": "alkis_alwajadtuh",
+  "title": "الكيسُ الَّذي وَجَدتُه",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانَة",
+  "moral": "الأَمانَةُ راحَةُ القَلب",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في صَباحٍ مُشرِق، خَرَجَ سَليمٌ إِلى حَقلِ جارِهِ لِيُساعِدَه.",
+   "caption": "في صَباحٍ مُشرِق،\\Nخَرَجَ سَليمٌ إِلى حَقلِ جارِهِ لِيُساعِدَه."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي الطَّريق، وَجَدَ كيسًا جِلدِيًّا صَغيرًا عَلى الأَرض.",
+   "caption": "وَفي الطَّريق،\\Nوَجَدَ كيسًا جِلدِيًّا صَغيرًا عَلى الأَرض."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفَتَحَ الكيسَ، فَوَجَدَ فيهِ نُقودًا كَثِيرَةً.",
+   "caption": "فَفَتَحَ الكيسَ،\\Nفَوَجَدَ فيهِ نُقودًا كَثيرَة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم في نَفسِه: مَن يَجِدُ كيسًا فَهُوَ لَه.",
+   "caption": "فَقالَ سَليم في نَفسِه: مَن يَجِدُ كيسًا فَهُوَ لَه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ نَظَرَ حَولَه، فَلَم يَجِد أَحَدًا يَراه.",
+   "caption": "ثُمَّ نَظَرَ حَولَه،\\Nفَلَم يَجِد أَحَدًا يَراه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَوَضَعَ الكيسَ في جَيبِه، وَمَشى إِلى الحَقل.",
+   "caption": "فَوَضَعَ الكيسَ في جَيبِه،\\Nوَمَشى إِلى الحَقل."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَكِنَّ قَلبَه بَدَأَ يَخفِقُ، وَيَداهُ ارتَعَشَتا.",
+   "caption": "لَكِنَّ قَلبَه بَدَأَ يَخفِقُ،\\Nوَيَداهُ ارتَعَشَتا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت لَه ابْنَةُ الجار: لِماذا وَجهُكَ حَزين يا سَليم؟",
+   "caption": "فَقالَت لَه ابْنَةُ الجار: لِماذا وَجهُكَ حَزين يا سَليم؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَأَخفى الكيسَ، وَقالَ: لا شَيء، أَنا بِخَير.",
+   "caption": "فَأَخفى الكيسَ،\\Nوَقالَ: لا شَيء، أَنا بِخَير."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي المَغرب، ذَهَبَ سَليمٌ إِلى دُكّانِ العَمِّ حَسَن.",
+   "caption": "وَفي المَغرب،\\Nذَهَبَ سَليمٌ إِلى دُكّانِ العَمِّ حَسَن."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرَأى العَمَّ حَسَن يَبحَثُ تَحتَ الصُّناديقِ بِقَلَق.",
+   "caption": "فَرَأى العَمَّ حَسَن يَبحَثُ تَحتَ الصُّناديقِ بِقَلَق."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ العَمُّ: ضاعَ كيسي، فيهِ نُقودُ أَولادي.",
+   "caption": "فَقالَ العَمُّ: ضاعَ كيسي،\\Nفيهِ نُقودُ أَولادي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَقَفَ سَليمٌ ساكِنًا، وَيَدُه عَلى جَيبِه.",
+   "caption": "فَوَقَفَ سَليمٌ ساكِنًا،\\Nوَيَدُه عَلى جَيبِه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ العَمُّ: لَعَلَّ أَحَدًا وَجَدَه، وَسَيُرَدُّه إِن شاءَ الله.",
+   "caption": "فَقالَ العَمُّ: لَعَلَّ أَحَدًا وَجَدَه،\\Nوَسَيُرَدُّه إِن شاءَ الله."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَذَكَّرَ سَليمٌ كَلامَ أُمِّه: الأَمانَةُ راحَةُ القَلب.",
+   "caption": "فَتَذَكَّرَ سَليمٌ كَلامَ أُمِّه: الأَمانَةُ راحَةُ القَلب."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَأَخرَجَ الكيسَ، وَقالَ: وَجَدتُه يا عَمّي في الطَّريق.",
+   "caption": "فَأَخرَجَ الكيسَ،\\Nوَقالَ: وَجَدتُه يا عَمّي في الطَّريق."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفَرِحَ العَمُّ فَرَحًا كَبيرًا، وَشَكَرَ سَليمًا.",
+   "caption": "فَفَرِحَ العَمُّ فَرَحًا كَبيرًا،\\Nوَشَكَرَ سَليمًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: سامِحني، تَأَخَّرتُ عَلَيكَ.",
+   "caption": "فَقالَ سَليم: سامِحني،\\Nتَأَخَّرتُ عَلى قَلبي."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ رَجَعَ سَليمٌ إِلى البَيتِ مَعَ غُروبِ الشَّمس.",
+   "caption": "ثُمَّ رَجَعَ سَليمٌ إِلى البَيتِ مَعَ غُروبِ الشَّمس."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَأَت أُمُّه وَجهَه، فَقالَت: وَجهُكَ مُستَريحٌ اليَوم.",
+   "caption": "فَرَأَت أُمُّه وَجهَه،\\Nفَقالَت: وَجهُكَ مُستَريحٌ اليَوم."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَكى لَها الحِكايَةَ كُلَّها، مِنَ الكيسِ إِلى الرَّدّ.",
+   "caption": "فَحَكى لَها الحِكايَةَ كُلَّها،\\Nمِنَ الكيسِ إِلى الرَّدّ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت أُمُّه: الأَمانَةُ كَنزٌ لا يَسرِقُه أَحَد.",
+   "caption": "فَقالَت أُمُّه: الأَمانَةُ كَنزٌ لا يَسرِقُه أَحَد."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي الصَّباح، جاءَ العَمُّ حَسَن إِلى بابِ البَيت.",
+   "caption": "وَفي الصَّباح،\\Nجاءَ العَمُّ حَسَن إِلى بابِ البَيت."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَمَعَه سَلَّةُ تَمرٍ وَرَغيفانِ ساخِنان.",
+   "caption": "وَمَعَه سَلَّةُ تَمرٍ وَرَغيفانِ ساخِنان."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ: هَذَا هَدِيَّةٌ لِوَلَدٍ أَمين.",
+   "caption": "فَقالَ: هَذَا هَدِيَّةٌ لِوَلَدٍ أَمين."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: أَخَذتُ التَّمرَ، لكِنَّ الأَجرَ الحَقيقيَّ في قَلبي.",
+   "caption": "فَقالَ سَليم: أَخَذتُ الأَجرَ في قَلبي،\\Nلا في يَدي."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَمِن يَومِها، صارَ سَليمٌ أَمينًا عَلى كُلِّ شَيء.",
+   "caption": "وَمِن يَومِها،\\Nصارَ سَليمٌ أَمينًا عَلى كُلِّ شَيء."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep14_s01.mp3",
+   "audio/ep14_s02.mp3",
+   "audio/ep14_s03.mp3",
+   "audio/ep14_s04.mp3",
+   "audio/ep14_s05.mp3",
+   "audio/ep14_s06.mp3",
+   "audio/ep14_s07.mp3",
+   "audio/ep14_s08.mp3",
+   "audio/ep14_s09.mp3",
+   "audio/ep14_s10.mp3",
+   "audio/ep14_s11.mp3",
+   "audio/ep14_s12.mp3",
+   "audio/ep14_s13.mp3",
+   "audio/ep14_s14.mp3",
+   "audio/ep14_s15.mp3",
+   "audio/ep14_s16.mp3",
+   "audio/ep14_s17.mp3",
+   "audio/ep14_s18.mp3",
+   "audio/ep14_s19.mp3",
+   "audio/ep14_s20.mp3",
+   "audio/ep14_s21.mp3",
+   "audio/ep14_s22.mp3",
+   "audio/ep14_s23.mp3",
+   "audio/ep14_s24.mp3",
+   "audio/ep14_s25.mp3",
+   "audio/ep14_s26.mp3",
+   "audio/ep14_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

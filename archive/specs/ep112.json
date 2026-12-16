@@ -1,0 +1,309 @@
+{
+ "episode": {
+  "id": "ep112",
+  "slug": "awaffir-min-masroofi",
+  "title": "أُوَفِّرُ مِن مَصروفي",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن تَوفيرِ النُّقود",
+  "moral": "القَليلُ مَعَ الصَّبرِ يَصيرُ كَثيرًا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 89
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.41,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ عادِلٌ يَذهَبُ كُلَّ صَباحٍ إِلى دُكّانِ عَمِّ سَليم.",
+   "caption": "كانَ عادِلٌ يَذهَبُ كُلَّ صَباحٍ إِلى دُكّانِ عَمِّ سَليم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.49,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَعطاهُ أَبوهُ قِرشًا كُلَّ يَومٍ لِلمَدرَسَة.",
+   "caption": "أَعطاهُ أَبوهُ قِرشًا كُلَّ يَومٍ لِلمَدرَسَة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عادِلٌ يَشتَري بِالقِرشِ حَلوى كُلَّ يَومٍ.",
+   "caption": "عادِلٌ يَشتَري بِالقِرشِ حَلوى كُلَّ يَومٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.16,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَأى في الدُّكّانِ كُرَةً حَمراءَ جَميلَةً.",
+   "caption": "رَأى في الدُّكّانِ كُرَةً حَمراءَ جَميلَةً."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 6.58,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: كَم ثَمَنُ هَذِهِ الكُرَة؟",
+   "caption": "قالَ: كَم ثَمَنُ هَذِهِ الكُرَة؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ سَليم: عِشرونَ قِرشًا يا عادِل.",
+   "caption": "قالَ عَمُّ سَليم: عِشرونَ قِرشًا يا عادِل."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.21,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "حَزِنَ عادِلٌ لِأَنَّهُ لا يَملِكُ إِلّا قِرشًا واحِدًا.",
+   "caption": "حَزِنَ عادِلٌ لِأَنَّهُ لا يَملِكُ إِلّا قِرشًا واحِدًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ سَليم: اِجمَع قِرشًا كُلَّ يَومٍ يا بُنَيّ.",
+   "caption": "قالَ عَمُّ سَليم: اِجمَع قِرشًا كُلَّ يَومٍ يا بُنَيّ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.21,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادَ عادِلٌ إِلى البَيتِ وَهوَ يُفَكِّرُ.",
+   "caption": "عادَ عادِلٌ إِلى البَيتِ وَهوَ يُفَكِّرُ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.73,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: لِماذا لا تَشتَري الحَلوى اليَوم؟",
+   "caption": "قالَت أُمُّهُ: لِماذا لا تَشتَري الحَلوى اليَوم؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: أُريدُ الكُرَةَ، سَأُوَفِّرُ قُروشي.",
+   "caption": "قالَ: أُريدُ الكُرَةَ،\\Nسَأُوَفِّرُ قُروشي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.81,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَحضَرَت لَهُ أُمُّهُ صُندوقًا خَشَبِيًّا صَغيرًا.",
+   "caption": "أَحضَرَت لَهُ أُمُّهُ صُندوقًا خَشَبِيًّا صَغيرًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.3,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَضَعَ عادِلٌ القِرشَ الأَوَّلَ في الصُّندوق.",
+   "caption": "وَضَعَ عادِلٌ القِرشَ الأَوَّلَ في الصُّندوق."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.17,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في اليَومِ الثّاني وَجَدَ صَديقَهُ يَأكُلُ المِثلَجات.",
+   "caption": "في اليَومِ الثّاني وَجَدَ صَديقَهُ يَأكُلُ المِثلَجات."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ صَديقُهُ: خُذ قِرشي وَاشتَرِ مِثلَجات.",
+   "caption": "قالَ صَديقُهُ: خُذ قِرشي وَاشتَرِ مِثلَجات."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.4,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِل: لا، أَجمَعُ لِلكُرَة.",
+   "caption": "قالَ عادِل: لا،\\Nأَجمَعُ لِلكُرَة."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.49,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كُلَّ يَومٍ يَضَعُ قِرشًا في الصُّندوقِ بِفَرَح.",
+   "caption": "كُلَّ يَومٍ يَضَعُ قِرشًا في الصُّندوقِ بِفَرَح."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.38,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: الصَّبرُ يا عادِل، وَبَعدَهُ الفَرَح.",
+   "caption": "قالَت أُمُّهُ: الصَّبرُ يا عادِل،\\Nوَبَعدَهُ الفَرَح."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.54,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "بَعدَ عِشرينَ يَومًا فَتَحَ الصُّندوقَ وَعَدَّ.",
+   "caption": "بَعدَ عِشرينَ يَومًا فَتَحَ الصُّندوقَ وَعَدَّ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 6.73,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَجَدَ عِشرينَ قِرشًا كامِلَةً.",
+   "caption": "وَجَدَ عِشرينَ قِرشًا كامِلَةً."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.16,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَكَضَ إِلى الدُّكّانِ وَقَلبُهُ يَفرَح.",
+   "caption": "رَكَضَ إِلى الدُّكّانِ وَقَلبُهُ يَفرَح."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.59,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: هَذِهِ قُروشي، أُريدُ الكُرَة.",
+   "caption": "قالَ: هَذِهِ قُروشي،\\Nأُريدُ الكُرَة."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 6.82,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ الكُرَةَ وَشَكَرَ عَمَّ سَليم.",
+   "caption": "أَخَذَ الكُرَةَ وَشَكَرَ عَمَّ سَليم."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.16,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "لَعِبَ بِالكُرَةِ مَعَ أَصدِقائِهِ في السّاحَة.",
+   "caption": "لَعِبَ بِالكُرَةِ مَعَ أَصدِقائِهِ في السّاحَة."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.85,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ لِصَديقِهِ: التَّوفيرُ أَحسَنُ مِنَ الحَلوى.",
+   "caption": "قالَ لِصَديقِهِ: التَّوفيرُ أَحسَنُ مِنَ الحَلوى."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.69,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ عَدَّ عادِلٌ قُروشَهُ مَرَّةً أُخرى.",
+   "caption": "في المَساءِ عَدَّ عادِلٌ قُروشَهُ مِن جَديد."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ضَحِكَ وَقالَ: القَليلُ مَعَ الصَّبرِ يَصيرُ كَثيرًا.",
+   "caption": "ضَحِكَ وَقالَ: القَليلُ مَعَ الصَّبرِ يَصيرُ كَثيرًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep112_s01.mp3",
+   "audio/ep112_s02.mp3",
+   "audio/ep112_s03.mp3",
+   "audio/ep112_s04.mp3",
+   "audio/ep112_s05.mp3",
+   "audio/ep112_s06.mp3",
+   "audio/ep112_s07.mp3",
+   "audio/ep112_s08.mp3",
+   "audio/ep112_s09.mp3",
+   "audio/ep112_s10.mp3",
+   "audio/ep112_s11.mp3",
+   "audio/ep112_s12.mp3",
+   "audio/ep112_s13.mp3",
+   "audio/ep112_s14.mp3",
+   "audio/ep112_s15.mp3",
+   "audio/ep112_s16.mp3",
+   "audio/ep112_s17.mp3",
+   "audio/ep112_s18.mp3",
+   "audio/ep112_s19.mp3",
+   "audio/ep112_s20.mp3",
+   "audio/ep112_s21.mp3",
+   "audio/ep112_s22.mp3",
+   "audio/ep112_s23.mp3",
+   "audio/ep112_s24.mp3",
+   "audio/ep112_s25.mp3",
+   "audio/ep112_s26.mp3",
+   "audio/ep112_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "title_fs": 89,
+ "duration_range": [
+  195,
+  235
+ ]
+}

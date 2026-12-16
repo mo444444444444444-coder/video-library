@@ -1,0 +1,299 @@
+{
+ "episode": {
+  "id": "ep11",
+  "slug": "alsidq_raha",
+  "title": "الوَلَدُ الَّذي قالَ الحَقيقَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصِّدق",
+  "moral": "الصِّدقُ راحَةٌ لِلقَلب",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في سَاحةِ الكُتّابِ، لَعِبَ سَليمٌ بِالكُرَةِ مَعَ الأَولاد.",
+   "caption": "في سَاحةِ الكُتّابِ،\\Nلَعِبَ سَليمٌ بِالكُرَةِ مَعَ الأَولاد."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَرَبَ الكُرَةَ بِقُوَّةٍ نَحوَ شُبّاكِ الكُتّاب.",
+   "caption": "فَضَرَبَ الكُرَةَ بِقُوَّةٍ نَحوَ شُبّاكِ الكُتّاب."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَكَسَّرَ الشُّبّاكُ، وَتَناثَرَ الزُّجاجُ عَلى الأَرض.",
+   "caption": "فَتَكَسَّرَ الشُّبّاكُ،\\Nوَتَناثَرَ الزُّجاجُ عَلى الأَرض."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَخافَ سَليمٌ، وَنَظَرَ حَولَهُ هَل رَآهُ أَحَد.",
+   "caption": "فَخافَ سَليمٌ،\\Nوَنَظَرَ حَولَهُ هَل رَآهُ أَحَد."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ المُعَلِّم: مَن كَسَرَ الشُّبّاكَ يا أَولاد؟",
+   "caption": "فَقالَ المُعَلِّم: مَن كَسَرَ الشُّبّاكَ يا أَولاد؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسَكَتَ الجَميعُ، وَلَم يَقُل أَحَدٌ شَيئًا.",
+   "caption": "فَسَكَتَ الجَميعُ،\\Nوَلَم يَقُل أَحَدٌ شَيئًا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليمٌ بِصَوتٍ خَفيف: أَنا لا أَعرِفُ يا أُستاذ.",
+   "caption": "فَقالَ سَليمٌ بِصَوتٍ خَفيف: أَنا لا أَعرِفُ يا أُستاذ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَظَرَ المُعَلِّمُ إِلى الوَلَدِ الصَّغيرِ عُمَر، وَقال: أَنتَ؟",
+   "caption": "فَنَظَرَ المُعَلِّمُ إِلى الوَلَدِ الصَّغيرِ عُمَر،\\Nوَقال: أَنتَ؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبَكى عُمَرٌ وَقال: وَاللهِ ما كَسَرتُهُ يا أُستاذ.",
+   "caption": "فَبَكى عُمَرٌ وَقال: وَاللهِ ما كَسَرتُهُ يا أُستاذ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي اللَّيلِ، لَم يَنَم سَليمٌ، وَقَلبُهُ ثَقيلٌ جِدًّا.",
+   "caption": "فَفي اللَّيلِ، لَم يَنَم سَليمٌ،\\Nوَقَلبُهُ ثَقيلٌ جِدًّا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَدَخَلَتِ الجَدَّةُ وَقالَت: ما بِكَ يا حَبيبي؟",
+   "caption": "فَدَخَلَتِ الجَدَّةُ وَقالَت: ما بِكَ يا حَبيبي؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: كَسَرتُ الشُّبّاكَ، وَاتَّهَمتُ عُمَرًا بَدَلي.",
+   "caption": "فَقالَ سَليم: كَسَرتُ الشُّبّاكَ،\\Nوَاتَّهَمتُ عُمَرًا بَدَلي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: الكَذِبُ يَثقُلُ القَلبَ، وَالصِّدقُ يُريحُه.",
+   "caption": "فَقالَتِ الجَدَّة: الكَذِبُ يَثقُلُ القَلبَ،\\Nوَالصِّدقُ يُريحُه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: أَخافُ أَن يَغضَبَ المُعَلِّمُ مِنّي.",
+   "caption": "فَقالَ سَليم: أَخافُ أَن يَغضَبَ المُعَلِّمُ مِنّي."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: الغَضَبُ يَومٌ، وَالكَذِبُ أَيّامٌ كَثيرَة.",
+   "caption": "فَقالَتِ الجَدَّة: الغَضَبُ يَومٌ،\\Nوَالكَذِبُ أَيّامٌ كَثيرَة."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَصَمَتَ سَليمٌ، ثُمَّ قال: سَأَقولُ الحَقيقَةَ في الصَّباح.",
+   "caption": "فَصَمَتَ سَليمٌ،\\Nثُمَّ قال: سَأَقولُ الحَقيقَةَ في الصَّباح."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي الصَّباحِ، وَقَفَ سَليمٌ أَمامَ المُعَلِّمِ وَالأَولاد.",
+   "caption": "فَفي الصَّباحِ،\\Nوَقَفَ سَليمٌ أَمامَ المُعَلِّمِ وَالأَولاد."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: أَنا الَّذي كَسَرتُ الشُّبّاكَ يا أُستاذ، وَأَنا آسِف.",
+   "caption": "فَقالَ: أَنا الَّذي كَسَرتُ الشُّبّاكَ يا أُستاذ،\\Nوَأَنا آسِف."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَكَتَ المُعَلِّمُ قَليلًا، ثُمَّ قالَ: الصِّدقُ أَجمَلُ مِن نَظَرِ سَليم.",
+   "caption": "فَسَكَتَ المُعَلِّمُ قَليلًا،\\Nثُمَّ قالَ: الصِّدقُ أَجمَلُ مِن نَظَرِ سَليم."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: سَنُصلِحُ الشُّبّاكَ مَعًا بَعدَ الدَّرس.",
+   "caption": "فَقالَ: سَنُصلِحُ الشُّبّاكَ مَعًا بَعدَ الدَّرس."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجاءَ عُمَرٌ وَقال: وَأَنا أُساعِدُك يا سَليم.",
+   "caption": "فَجاءَ عُمَرٌ وَقال: وَأَنا أُساعِدُك يا سَليم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَصلَحا الشُّبّاكَ بِالخَشَبِ وَالمِسمارِ، وَضَحِكا.",
+   "caption": "فَأَصلَحا الشُّبّاكَ بِالخَشَبِ وَالمِسمارِ،\\Nوَضَحِكا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ المُعَلِّم: مَن قالَ الحَقيقَةَ، رَبِحَ صَديقًا وَراحَة.",
+   "caption": "فَقالَ المُعَلِّم: مَن قالَ الحَقيقَةَ،\\Nرَبِحَ صَديقًا وَراحَة."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَجَعَ سَليمٌ إِلى الجَدَّةِ وَقَلبُهُ خَفيفٌ جِدًّا.",
+   "caption": "فَرَجَعَ سَليمٌ إِلى الجَدَّةِ وَقَلبُهُ خَفيفٌ جِدًّا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: أَرَأَيتَ؟ الصِّدقُ يُنجي صاحِبَه.",
+   "caption": "فَقالَتِ الجَدَّة: أَرَأَيتَ؟\\Nالصِّدقُ يُنجي صاحِبَه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: نَعَم يا جَدَّتي، سَأَقولُ الحَقيقَةَ دائِمًا.",
+   "caption": "فَقالَ سَليم: نَعَم يا جَدَّتي،\\Nسَأَقولُ الحَقيقَةَ دائِمًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَنامَ سَليمٌ في اللَّيلِ نَومًا هادِئًا، وَقَلبُهُ مُرتاح.",
+   "caption": "فَنامَ سَليمٌ في اللَّيلِ نَومًا هادِئًا،\\Nوَقَلبُهُ مُرتاح."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep11_s01.mp3",
+   "audio/ep11_s02.mp3",
+   "audio/ep11_s03.mp3",
+   "audio/ep11_s04.mp3",
+   "audio/ep11_s05.mp3",
+   "audio/ep11_s06.mp3",
+   "audio/ep11_s07.mp3",
+   "audio/ep11_s08.mp3",
+   "audio/ep11_s09.mp3",
+   "audio/ep11_s10.mp3",
+   "audio/ep11_s11.mp3",
+   "audio/ep11_s12.mp3",
+   "audio/ep11_s13.mp3",
+   "audio/ep11_s14.mp3",
+   "audio/ep11_s15.mp3",
+   "audio/ep11_s16.mp3",
+   "audio/ep11_s17.mp3",
+   "audio/ep11_s18.mp3",
+   "audio/ep11_s19.mp3",
+   "audio/ep11_s20.mp3",
+   "audio/ep11_s21.mp3",
+   "audio/ep11_s22.mp3",
+   "audio/ep11_s23.mp3",
+   "audio/ep11_s24.mp3",
+   "audio/ep11_s25.mp3",
+   "audio/ep11_s26.mp3",
+   "audio/ep11_s27.mp3"
+  ]
+ }
+}

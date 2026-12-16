@@ -1,0 +1,312 @@
+{
+  "episode": {
+    "id": "ep116",
+    "slug": "usharik-luabi",
+    "title": "أُشارِكُ لُعَبي",
+    "series": "حكايات القرية",
+    "subtitle": "حكاية عن الشَّراكَةِ في اللَّعِبِ",
+    "moral": "مَن شارَكَ كَسِبَ الأَصحاب",
+    "moral_note": "حكايات القرية",
+    "channel_mark": "الكرتون زمان",
+    "title_fs": 100,
+    "title_transition": "cut",
+    "moral_transition": "cut"
+  },
+  "look": "sun_warm",
+  "title_card": {
+    "image": "images/title.png",
+    "sec": 4.6,
+    "motion": "in"
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "image": "images/s01.png",
+      "sec": 7.25,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "عادَ الأَبُ وَمَعَهُ كُرَةٌ جَديدَةٌ لِعادِلٍ.",
+      "caption": "عادَ الأَبُ وَمَعَهُ كُرَةٌ جَديدَةٌ لِعادِلٍ."
+    },
+    {
+      "n": 2,
+      "image": "images/s02.png",
+      "sec": 6.79,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "جَرى عادِلٌ إِلى الحَوشِ وَلَعِبَ وَحدَهُ.",
+      "caption": "جَرى عادِلٌ إِلى الحَوشِ وَلَعِبَ وَحدَهُ."
+    },
+    {
+      "n": 3,
+      "image": "images/s03.png",
+      "sec": 7.13,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "جاءَ أَخوهُ الصَّغيرُ وَقالَ: أَلعَبُ مَعَكَ؟",
+      "caption": "جاءَ أَخوهُ الصَّغيرُ وَقالَ: أَلعَبُ مَعَكَ؟"
+    },
+    {
+      "n": 4,
+      "image": "images/s04.png",
+      "sec": 7.01,
+      "motion": "out",
+      "transition": "cut",
+      "narration": "قالَ عادِلٌ: الكُرَةُ لِي وَأَنا أَلعَبُ.",
+      "caption": "قالَ عادِلٌ: الكُرَةُ لِي وَأَنا أَلعَبُ."
+    },
+    {
+      "n": 5,
+      "image": "images/s05.png",
+      "sec": 6.6,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "جاءَ أَولادُ الجيرانِ وَطَلَبوا اللَّعِبَ.",
+      "caption": "جاءَ أَولادُ الجيرانِ وَطَلَبوا اللَّعِبَ."
+    },
+    {
+      "n": 6,
+      "image": "images/s06.png",
+      "sec": 6.96,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "رَفَضَ عادِلٌ وَضَمَّ الكُرَةَ إِلى صَدرِهِ.",
+      "caption": "رَفَضَ عادِلٌ وَضَمَّ الكُرَةَ إِلى صَدرِهِ."
+    },
+    {
+      "n": 7,
+      "image": "images/s07.png",
+      "sec": 7.18,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "رَفَسَ الكُرَةَ بِقُوَّةٍ فَوَقَعَت خَلفَ السّورِ.",
+      "caption": "رَفَسَ الكُرَةَ بِقُوَّةٍ فَوَقَعَت خَلفَ السّورِ."
+    },
+    {
+      "n": 8,
+      "image": "images/s08.png",
+      "sec": 7.03,
+      "motion": "out",
+      "transition": "cut",
+      "narration": "نَظَرَ عادِلٌ خَلفَ السّورِ فَما وَجَدَ الكُرَةَ.",
+      "caption": "نَظَرَ عادِلٌ خَلفَ السّورِ فَما وَجَدَ الكُرَةَ."
+    },
+    {
+      "n": 9,
+      "image": "images/s09.png",
+      "sec": 7.25,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "جَلَسَ عادِلٌ عَلى المَقعَدِ وَحدَهُ حَزينًا.",
+      "caption": "جَلَسَ عادِلٌ عَلى المَقعَدِ وَحدَهُ حَزينًا."
+    },
+    {
+      "n": 10,
+      "image": "images/s10.png",
+      "sec": 6.55,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "جاءَ أَخوهُ الصَّغيرُ بِكُرَةٍ قَديمَةٍ.",
+      "caption": "جاءَ أَخوهُ الصَّغيرُ بِكُرَةٍ قَديمَةٍ."
+    },
+    {
+      "n": 11,
+      "image": "images/s11.png",
+      "sec": 6.63,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "قالَ الصَّغيرُ: هَيّا نَلعَبُ مَعًا.",
+      "caption": "قالَ الصَّغيرُ: هَيّا نَلعَبُ مَعًا."
+    },
+    {
+      "n": 12,
+      "image": "images/s12.png",
+      "sec": 6.43,
+      "motion": "out",
+      "transition": "cut",
+      "narration": "تَرَدَّدَ عادِلٌ قَليلًا ثُمَّ قَبِلَ.",
+      "caption": "تَرَدَّدَ عادِلٌ قَليلًا ثُمَّ قَبِلَ."
+    },
+    {
+      "n": 13,
+      "image": "images/s13.png",
+      "sec": 6.34,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "أَخَذَ الكُرَةَ وَضَحِكَ مَعَ أَخيهِ.",
+      "caption": "أَخَذَ الكُرَةَ وَضَحِكَ مَعَ أَخيهِ."
+    },
+    {
+      "n": 14,
+      "image": "images/s14.png",
+      "sec": 6.87,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "جاءَ أَولادُ الجيرانِ فَلَعِبوا جَميعًا.",
+      "caption": "جاءَ أَولادُ الجيرانِ فَلَعِبوا جَميعًا."
+    },
+    {
+      "n": 15,
+      "image": "images/s15.png",
+      "sec": 7.08,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "ضَحِكَ الأَولادُ وَالكُرَةُ تَنتَقِلُ بَينَهُم.",
+      "caption": "ضَحِكَ الأَولادُ وَالكُرَةُ تَنتَقِلُ بَينَهُم."
+    },
+    {
+      "n": 16,
+      "image": "images/s16.png",
+      "sec": 7.23,
+      "motion": "out",
+      "transition": "cut",
+      "narration": "رَمَت جارَتُنا الكُرَةَ الجَديدَةَ مِن فَوقِ السّورِ.",
+      "caption": "رَمَت جارَتُنا الكُرَةَ الجَديدَةَ مِن فَوقِ السّورِ."
+    },
+    {
+      "n": 17,
+      "image": "images/s17.png",
+      "sec": 7.18,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "أَمسَكَ عادِلٌ كُرَتَهُ الجَديدَةَ بَينَ يَدَيهِ.",
+      "caption": "أَمسَكَ عادِلٌ كُرَتَهُ الجَديدَةَ بَينَ يَدَيهِ."
+    },
+    {
+      "n": 18,
+      "image": "images/s18.png",
+      "sec": 7.06,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "نَظَرَ إِلى الكُرَةِ ثُمَّ نَظَرَ إِلى أَصحابِهِ.",
+      "caption": "نَظَرَ إِلى الكُرَةِ ثُمَّ نَظَرَ إِلى أَصحابِهِ."
+    },
+    {
+      "n": 19,
+      "image": "images/s19.png",
+      "sec": 7.42,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "قالَ عادِلٌ: هَيّا نَلعَبُ بِالكُرَتَينِ مَعًا.",
+      "caption": "قالَ عادِلٌ: هَيّا نَلعَبُ بِالكُرَتَينِ مَعًا."
+    },
+    {
+      "n": 20,
+      "image": "images/s20.png",
+      "sec": 7.03,
+      "motion": "out",
+      "transition": "cut",
+      "narration": "قَسَّمَ الأَولادَ فَريقَينِ وَوَزَّعَ الكُرَتَينِ.",
+      "caption": "قَسَّمَ الأَولادَ فَريقَينِ وَوَزَّعَ الكُرَتَينِ."
+    },
+    {
+      "n": 21,
+      "image": "images/s21.png",
+      "sec": 7.03,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "جاءَت الكُرَةُ إِلى أَخيهِ الصَّغيرِ فَرَفَسَها.",
+      "caption": "جاءَت الكُرَةُ إِلى أَخيهِ الصَّغيرِ فَرَفَسَها."
+    },
+    {
+      "n": 22,
+      "image": "images/s22.png",
+      "sec": 6.58,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "صَفَّقَ الأَولادُ لِلصَّغيرِ وَشَجَّعوهُ.",
+      "caption": "صَفَّقَ الأَولادُ لِلصَّغيرِ وَشَجَّعوهُ."
+    },
+    {
+      "n": 23,
+      "image": "images/s23.png",
+      "sec": 6.24,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "نادى الأَبُ عادِلًا عِندَ المَغرِبِ.",
+      "caption": "نادى الأَبُ عادِلًا عِندَ المَغرِبِ."
+    },
+    {
+      "n": 24,
+      "image": "images/s24.png",
+      "sec": 7.06,
+      "motion": "out",
+      "transition": "cut",
+      "narration": "حَمَلَ عادِلٌ الكُرَةَ وَأَمسَكَ يَدَ أَخيهِ.",
+      "caption": "حَمَلَ عادِلٌ الكُرَةَ وَأَمسَكَ يَدَ أَخيهِ."
+    },
+    {
+      "n": 25,
+      "image": "images/s25.png",
+      "sec": 7.85,
+      "motion": "in",
+      "transition": "cut",
+      "narration": "قالَت أُمُّهُ: الكُرَةُ المَشروكَةُ أَحلى مِنَ المَحفوظَةِ.",
+      "caption": "قالَت أُمُّهُ: الكُرَةُ المَشروكَةُ أَحلى مِنَ المَحفوظَةِ."
+    },
+    {
+      "n": 26,
+      "image": "images/s26.png",
+      "sec": 7.44,
+      "motion": "right",
+      "transition": "cut",
+      "narration": "في الغَدِ طَرَقَ أَولادُ الجيرانِ البابَ مُبَكِّرًا.",
+      "caption": "في الغَدِ طَرَقَ أَولادُ الجيرانِ البابَ مُبَكِّرًا."
+    },
+    {
+      "n": 27,
+      "image": "images/s27.png",
+      "sec": 7.83333,
+      "motion": "left",
+      "transition": "cut",
+      "narration": "خَرَجَ عادِلٌ بِالكُرَةِ وَقالَ: خُذوها وَالعَبوا.",
+      "caption": "خَرَجَ عادِلٌ بِالكُرَةِ وَقالَ: خُذوها وَالعَبوا."
+    }
+  ],
+  "moral_card": {
+    "image": "images/moral.png",
+    "sec": 6.4,
+    "motion": "out"
+  },
+  "audio": {
+    "scene_files": [
+      "audio/ep116_s01.mp3",
+      "audio/ep116_s02.mp3",
+      "audio/ep116_s03.mp3",
+      "audio/ep116_s04.mp3",
+      "audio/ep116_s05.mp3",
+      "audio/ep116_s06.mp3",
+      "audio/ep116_s07.mp3",
+      "audio/ep116_s08.mp3",
+      "audio/ep116_s09.mp3",
+      "audio/ep116_s10.mp3",
+      "audio/ep116_s11.mp3",
+      "audio/ep116_s12.mp3",
+      "audio/ep116_s13.mp3",
+      "audio/ep116_s14.mp3",
+      "audio/ep116_s15.mp3",
+      "audio/ep116_s16.mp3",
+      "audio/ep116_s17.mp3",
+      "audio/ep116_s18.mp3",
+      "audio/ep116_s19.mp3",
+      "audio/ep116_s20.mp3",
+      "audio/ep116_s21.mp3",
+      "audio/ep116_s22.mp3",
+      "audio/ep116_s23.mp3",
+      "audio/ep116_s24.mp3",
+      "audio/ep116_s25.mp3",
+      "audio/ep116_s26.mp3",
+      "audio/ep116_s27.mp3"
+    ],
+    "tts": {
+      "engine": "edge-tts",
+      "default_voice": "ar-EG-SalmaNeural"
+    },
+    "speech_total": 107.93,
+    "pad": 3.0027
+  },
+  "duration_range": [
+    195,
+    235
+  ]
+}

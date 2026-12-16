@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep100",
+  "slug": "aabur-alsharee-biaman",
+  "title": "أَعبُرُ الشّارِعَ بِأَمان",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَمانِ الطَّريق",
+  "moral": "قِف وَانظُر قَبلَ أَن تَعبُرَ الطَّريقَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 97
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.61,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَرادَ عادِلٌ أَن يَعبُرَ الشّارِعَ.",
+   "caption": "أَرادَ عادِلٌ\\Nأَن يَعبُرَ الشّارِعَ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.22,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَضَعَ قَدَمَهُ عَلى الطَّريقِ.",
+   "caption": "وَضَعَ قَدَمَهُ\\Nعَلى الطَّريقِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.49,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَمسَكَت أُمُّهُ يَدَهُ بِقُوَّةٍ.",
+   "caption": "أَمسَكَت أُمُّهُ\\Nيَدَهُ بِقُوَّةٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.11,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: قِف وَانظُر قَبلَ أَن تَعبُرَ.",
+   "caption": "قالَت: قِف وَانظُر\\Nقَبلَ أَن تَعبُرَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.85,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ يَمينًا ثُمَّ نَظَرَ شِمالًا.",
+   "caption": "نَظَرَ يَمينًا\\Nثُمَّ نَظَرَ شِمالًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.73,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَرَّت سَيّارَةٌ سَريعَةٌ أَمامَهُ.",
+   "caption": "مَرَّت سَيّارَةٌ\\Nسَريعَةٌ أَمامَهُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.87,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَجَعَ عادِلٌ خُطوَةً إِلى الوَراءِ.",
+   "caption": "رَجَعَ عادِلٌ خُطوَةً\\Nإِلى الوَراءِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.13,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "اِنتَظَرَ حَتّى خَلا الطَّريقُ.",
+   "caption": "اِنتَظَرَ حَتّى\\Nخَلا الطَّريقُ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.49,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَأى رَجُلًا كَبيرًا بِعَصًا.",
+   "caption": "رَأى رَجُلًا\\Nكَبيرًا بِعَصًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَدَّ يَدَهُ وَقالَ: أُساعِدُكَ.",
+   "caption": "مَدَّ يَدَهُ\\Nوَقالَ: أُساعِدُكَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.42,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَبَرا الطَّريقَ بِهُدوءٍ مَعًا.",
+   "caption": "عَبَرا الطَّريقَ\\Nبِهُدوءٍ مَعًا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.75,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُلُ: بارَكَ اللهُ فيكَ.",
+   "caption": "قالَ الرَّجُلُ: بارَكَ\\Nاللهُ فيكَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.73,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَدرَسَةِ جَرى الأَولادُ لِلشّارِعِ.",
+   "caption": "في المَدرَسَةِ جَرى\\Nالأَولادُ لِلشّارِعِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.03,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَرى وَلَدٌ إِلى الطَّريقِ.",
+   "caption": "جَرى وَلَدٌ\\Nإِلى الطَّريقِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.61,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ناداهُ عادِلٌ: قِف وَانظُر!",
+   "caption": "ناداهُ عادِلٌ: قِف\\Nوَانظُر!"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.25,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "تَوَقَّفَ الوَلَدُ عِندَ الرَّصيفِ.",
+   "caption": "تَوَقَّفَ الوَلَدُ\\Nعِندَ الرَّصيفِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.35,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: اُنظُر يَمينًا وَشِمالًا.",
+   "caption": "قالَ عادِلٌ: اُنظُر\\Nيَمينًا وَشِمالًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.73,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَبَرا مَعًا وَالأَولادُ خَلفَهُما.",
+   "caption": "عَبَرا مَعًا\\Nوَالأَولادُ خَلفَهُما."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.46,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَأَتهُما المُعَلِّمَةُ مِنَ البابِ.",
+   "caption": "رَأَتهُما المُعَلِّمَةُ\\Nمِنَ البابِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.02,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: الشّارِعُ لَيسَ مَلعَبًا.",
+   "caption": "قالَت: الشّارِعُ\\Nلَيسَ مَلعَبًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.61,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في البَيتِ سَأَلَتهُ أُمُّهُ عَن يَومِهِ.",
+   "caption": "في البَيتِ سَأَلَتهُ\\Nأُمُّهُ عَن يَومِهِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.37,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَكى لَها عَنِ الرَّجُلِ وَالوَلَدِ.",
+   "caption": "حَكى لَها عَنِ\\Nالرَّجُلِ وَالوَلَدِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.9,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: قَلبي مُطمَئِنٌّ عَلَيكَ.",
+   "caption": "قالَت: قَلبي\\Nمُطمَئِنٌّ عَلَيكَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.3,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ عَبَرَ الشّارِعَ وَحدَهُ.",
+   "caption": "في الصَّباحِ عَبَرَ\\Nالشّارِعَ وَحدَهُ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.22,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقَفَ وَنَظَرَ ثُمَّ عَبَرَ.",
+   "caption": "وَقَفَ وَنَظَرَ\\Nثُمَّ عَبَرَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.66,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَآهُ أَخوهُ الصَّغيرُ فَقَلَّدَهُ.",
+   "caption": "رَآهُ أَخوهُ\\Nالصَّغيرُ فَقَلَّدَهُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.06,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لَهُ: قِف وَانظُر ثُمَّ اعبُر.",
+   "caption": "قالَ لَهُ: قِف\\Nوَانظُر ثُمَّ اعبُر."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep100_s01.mp3",
+   "audio/ep100_s02.mp3",
+   "audio/ep100_s03.mp3",
+   "audio/ep100_s04.mp3",
+   "audio/ep100_s05.mp3",
+   "audio/ep100_s06.mp3",
+   "audio/ep100_s07.mp3",
+   "audio/ep100_s08.mp3",
+   "audio/ep100_s09.mp3",
+   "audio/ep100_s10.mp3",
+   "audio/ep100_s11.mp3",
+   "audio/ep100_s12.mp3",
+   "audio/ep100_s13.mp3",
+   "audio/ep100_s14.mp3",
+   "audio/ep100_s15.mp3",
+   "audio/ep100_s16.mp3",
+   "audio/ep100_s17.mp3",
+   "audio/ep100_s18.mp3",
+   "audio/ep100_s19.mp3",
+   "audio/ep100_s20.mp3",
+   "audio/ep100_s21.mp3",
+   "audio/ep100_s22.mp3",
+   "audio/ep100_s23.mp3",
+   "audio/ep100_s24.mp3",
+   "audio/ep100_s25.mp3",
+   "audio/ep100_s26.mp3",
+   "audio/ep100_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

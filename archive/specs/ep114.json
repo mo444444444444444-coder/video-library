@@ -1,0 +1,310 @@
+{
+ "episode": {
+  "id": "ep114",
+  "slug": "la-aftah-albab-lighareeb",
+  "title": "لا أَفتَحِ البابَ لِغَريب",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانِ في البَيت",
+  "moral": "لا تَفتَحِ البابَ لِمَن لا تَعرِف",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 100,
+  "title_transition": "cut",
+  "moral_transition": "cut"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "كانَ عادِلٌ في البَيتِ وَحدَهُ مَعَ أُختِهِ الصَّغيرَة.",
+   "caption": "كانَ عادِلٌ في البَيتِ وَحدَهُ مَعَ أُختِهِ الصَّغيرَة."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.16,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "أُمُّهُما في السّاحَةِ تَنشُرُ الغَسيل.",
+   "caption": "أُمُّهُما في السّاحَةِ تَنشُرُ الغَسيل."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 6.92,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "طَرَقَ أَحَدٌ بابَ البَيتِ بِقُوَّةٍ.",
+   "caption": "طَرَقَ أَحَدٌ بابَ البَيتِ بِقُوَّة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 6.77,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "قالَ عادِلٌ: مَن عَلى الباب؟",
+   "caption": "قالَ عادِلٌ: مَن عَلى الباب؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.05,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَ الرَّجُل: أَنا مِن شَرِكَةِ الغاز، اِفتَح.",
+   "caption": "قالَ الرَّجُل: أَنا مِن شَرِكَةِ الغاز،\\Nاِفتَح."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.45,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "نَظَرَ عادِلٌ مِن نافِذَةِ البابِ الصَّغيرَة.",
+   "caption": "نَظَرَ عادِلٌ مِن نافِذَةِ البابِ الصَّغيرَة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.07,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "رَأى رَجُلًا لا يَعرِفُهُ يَحمِلُ حَقيبَةً كَبيرَةً.",
+   "caption": "رَأى رَجُلًا لا يَعرِفُهُ يَحمِلُ حَقيبَةً كَبيرَة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.61,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "تَذَكَّرَ عادِلٌ كَلامَ أُمِّهِ.",
+   "caption": "تَذَكَّرَ عادِلٌ كَلامَ أُمِّهِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.54,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَت لَهُ: لا تَفتَحِ البابَ لِغَريب.",
+   "caption": "قالَت لَهُ: لا تَفتَحِ البابَ لِغَريب."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.93,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "وَقالَت: لا تَقُل لِلغَريبِ إِنَّكَ وَحدَك.",
+   "caption": "وَقالَت: لا تَقُل لِلغَريبِ إِنَّكَ وَحدَك."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.81,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "قالَ الرَّجُل: اِفتَح يا وَلَد، أُمُّكَ طَلَبَت مِنّي.",
+   "caption": "قالَ الرَّجُل: اِفتَح يا وَلَد،\\Nأُمُّكَ طَلَبَت مِنّي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.73,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "سَكَتَ عادِلٌ وَلَم يَفتَح.",
+   "caption": "سَكَتَ عادِلٌ وَلَم يَفتَح."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.73,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَ: أُمّي في السّاحَةِ، سَأُناديها.",
+   "caption": "قالَ: أُمّي في السّاحَةِ،\\Nسَأُناديها."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.71,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "نادى عادِلٌ بِصَوتٍ عالٍ: يا أُمّي!",
+   "caption": "نادى عادِلٌ بِصَوتٍ عالٍ: يا أُمّي!"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.42,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "سَمِعَت أُمُّهُ الصَّوتَ وَجاءَت بِسُرعَةٍ.",
+   "caption": "سَمِعَت أُمُّهُ الصَّوتَ وَجاءَت بِسُرعَةٍ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.58,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "سَأَلَت: مَن عَلى الباب؟",
+   "caption": "سَأَلَت: مَن عَلى الباب؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.57,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "نَظَرَت مِنَ النّافِذَةِ فَلَم تَجِد أَحَدًا.",
+   "caption": "نَظَرَت مِنَ النّافِذَةِ فَلَم تَجِد أَحَدًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.88,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "قالَت: الرَّجُلُ ذَهَبَ لَمّا سَمِعَ صَوتي.",
+   "caption": "قالَت: الرَّجُلُ ذَهَبَ لَمّا سَمِعَ صَوتي."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.43,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "حَضَنَت عادِلًا وَقالَت: أَنتَ بَطَلٌ يا عادِل.",
+   "caption": "حَضَنَت عادِلًا وَقالَت: أَنتَ بَطَلٌ يا عادِل."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.71,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "قالَ عادِل: لَم أَفتَحِ البابَ كَما قُلتِ.",
+   "caption": "قالَ عادِل: لَم أَفتَحِ البابَ كَما قُلتِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.4,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَت: الأَمانُ أَوَّلًا يا بُنَيّ.",
+   "caption": "قالَت: الأَمانُ أَوَّلًا يا بُنَيّ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.4,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "في المَساءِ حَكى عادِلٌ لِأَبيهِ ما حَدَث.",
+   "caption": "في المَساءِ حَكى عادِلٌ لِأَبيهِ ما حَدَث."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.88,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "قالَ الأَب: أَحسَنتَ، هَذَا هُوَ الصَّواب.",
+   "caption": "قالَ الأَب: أَحسَنتَ،\\Nهَذَا هُوَ الصَّواب."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.45,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "وَقالَ: إِذا طَرَقَ غَريبٌ فَنادِ أُمَّكَ فَورًا.",
+   "caption": "وَقالَ: إِذا طَرَقَ غَريبٌ فَنادِ أُمَّكَ فَورًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.54,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "في الغَدِ طَرَقَ جارُنا العَجوزُ بابَنا.",
+   "caption": "في الغَدِ طَرَقَ جارُنا العَجوزُ بابَنا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.07,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "نَظَرَ عادِلٌ مِنَ النّافِذَةِ وَعَرَفَهُ ثُمَّ فَتَح.",
+   "caption": "نَظَرَ عادِلٌ مِنَ النّافِذَةِ وَعَرَفَهُ ثُمَّ فَتَح."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.02,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "قالَ لِأُمِّهِ: أَعرِفُهُ، هَذَا جارُنا.",
+   "caption": "قالَ لِأُمِّهِ: أَعرِفُهُ،\\Nهَذَا جارُنا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep114_s01.mp3",
+   "audio/ep114_s02.mp3",
+   "audio/ep114_s03.mp3",
+   "audio/ep114_s04.mp3",
+   "audio/ep114_s05.mp3",
+   "audio/ep114_s06.mp3",
+   "audio/ep114_s07.mp3",
+   "audio/ep114_s08.mp3",
+   "audio/ep114_s09.mp3",
+   "audio/ep114_s10.mp3",
+   "audio/ep114_s11.mp3",
+   "audio/ep114_s12.mp3",
+   "audio/ep114_s13.mp3",
+   "audio/ep114_s14.mp3",
+   "audio/ep114_s15.mp3",
+   "audio/ep114_s16.mp3",
+   "audio/ep114_s17.mp3",
+   "audio/ep114_s18.mp3",
+   "audio/ep114_s19.mp3",
+   "audio/ep114_s20.mp3",
+   "audio/ep114_s21.mp3",
+   "audio/ep114_s22.mp3",
+   "audio/ep114_s23.mp3",
+   "audio/ep114_s24.mp3",
+   "audio/ep114_s25.mp3",
+   "audio/ep114_s26.mp3",
+   "audio/ep114_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "episode": {
+  "id": "ep08",
+  "slug": "alqanaz_almsi",
+  "title": "الكَنزُ الَّذي نَسِيتُه",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الشُّكْر",
+  "moral": "الشُّكْرُ كَنزٌ لا يَفنى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في غُروبِ يَومٍ جَميل، جَلَسَ سَليمٌ عَلى شاطِئِ النيلِ حَزينًا.",
+   "caption": "في غُروبِ يَومٍ جَميل،\\Nجَلَسَ سَليمٌ عَلى شاطِئِ النيلِ حَزينًا."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ في نَفسِه: أَصدِقائي عِندَهُم دَرّاجات، وأَنا لا شَيءَ عِندي.",
+   "caption": "قالَ في نَفسِه: أَصدِقائي عِندَهُم دَرّاجات،\\Nوأَنا لا شَيءَ عِندي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَتِ الجَدَّةُ وقالَت: تَعالَ يا سَليم، أُريكَ شَيئًا جَميلًا.",
+   "caption": "فَجاءَتِ الجَدَّةُ وقالَت: تَعالَ يا سَليم،\\Nأُريكَ شَيئًا جَميلًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَمَشَيا بَينَ النَّخيل، والشَّمسُ تُغَيِّبُ وَراءَ الماء.",
+   "caption": "فَمَشَيا بَينَ النَّخيل،\\Nوالشَّمسُ تُغَيِّبُ وَراءَ الماء."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: اِنظُر إِلى المَراكِبِ الرّاجِعَةِ بِالسَّمَك.",
+   "caption": "فَقالَت: اِنظُر إِلى المَراكِبِ الرّاجِعَةِ بِالسَّمَك."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَليم: صَيّادٌ فَقير، ما عِندَهُ شَيءٌ يُفرِح.",
+   "caption": "قالَ سَليم: صَيّادٌ فَقير،\\Nما عِندَهُ شَيءٌ يُفرِح."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: اِنتَظِر، وَاِسمَع ما يَقولُ الرَّجُل.",
+   "caption": "فَقالَتِ الجَدَّة: اِنتَظِر،\\Nوَاِسمَع ما يَقولُ الرَّجُل."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسَمِعَ الصَّيّادَ يَقول: الحَمدُ لِله، رِزقٌ وَصَلَ قَبلَ الغُروب.",
+   "caption": "فَسَمِعَ الصَّيّادَ يَقول: الحَمدُ لِله،\\Nرِزقٌ وَصَلَ قَبلَ الغُروب."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسَكَتَ سَليمٌ، وَنَظَرَ إِلى يَدَيهِ ثُمَّ إِلى قَلبِه.",
+   "caption": "فَسَكَتَ سَليمٌ،\\Nوَنَظَرَ إِلى يَدَيهِ ثُمَّ إِلى قَلبِه."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ مَشَيا إِلى السوق، والبَضاعَةُ تُنادي مِن كُلِّ كُشك.",
+   "caption": "ثُمَّ مَشَيا إِلى السوق،\\Nوالبَضاعَةُ تُنادي مِن كُلِّ كُشك."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرَأى سَليمٌ وَلَدًا يَحمِلُ سَلَّةً ثَقيلَة، وَيَبتَسِم.",
+   "caption": "فَرَأى سَليمٌ وَلَدًا يَحمِلُ سَلَّةً ثَقيلَة،\\Nوَيَبتَسِم."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: لِماذا تَبتَسِم، وَالعَمَلُ شاقٌّ هَكَذا؟",
+   "caption": "فَقالَ: لِماذا تَبتَسِم،\\Nوَالعَمَلُ شاقٌّ هَكَذا؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الوَلَد: أَحمِلُ لِأُمّي، وَهَذَا يُفرِحُني.",
+   "caption": "قالَ الوَلَد: أَحمِلُ لِأُمّي،\\Nوَهَذَا يُفرِحُني."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَأى خَبّازًا يُعطي فَقيرًا خُبزَةً وَلا يَأخُذُ فِلوسًا.",
+   "caption": "فَرَأى خَبّازًا يُعطي فَقيرًا خُبزَةً وَلا يَأخُذُ فِلوسًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: أَنتَ تُعطي بِلا فِلوسٍ يا عَمّ؟",
+   "caption": "فَقالَ سَليم: أَنتَ تُعطي بِلا فِلوسٍ يا عَمّ؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ الخَبّاز: مَن يُعطي، يَأتيهِ الخَيرُ أَضعافًا.",
+   "caption": "فَقالَ الخَبّاز: مَن يُعطي،\\Nيَأتيهِ الخَيرُ أَضعافًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَنَظَرَ سَليمٌ إِلى كَفِّهِ، ثُمَّ إِلى السوقِ كُلِّه.",
+   "caption": "فَنَظَرَ سَليمٌ إِلى كَفِّهِ،\\Nثُمَّ إِلى السوقِ كُلِّه."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: كُلُّ واحِدٍ هُنا يَشكُرُ شَيئًا صَغيرًا.",
+   "caption": "فَقالَتِ الجَدَّة: كُلُّ واحِدٍ هُنا يَشكُرُ شَيئًا صَغيرًا."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرَجَعا إِلى البَيت، وَصَعِدا إِلى السَّطحِ تَحتَ النُّجوم.",
+   "caption": "فَرَجَعا إِلى البَيت،\\Nوَصَعِدا إِلى السَّطحِ تَحتَ النُّجوم."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: قُل لي يا سَليم، ما رَأَيتَ اليَوم؟",
+   "caption": "فَقالَتِ الجَدَّة: قُل لي يا سَليم،\\Nما رَأَيتَ اليَوم؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَليم: رَأَيتُ صَيّادًا يَشكُرُ رِزقًا قَليلًا.",
+   "caption": "قالَ سَليم: رَأَيتُ صَيّادًا يَشكُرُ رِزقًا قَليلًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَوَلَدًا يَشكُرُ أُمَّه، وَخَبّازًا يَشكُرُ يَدَيه.",
+   "caption": "وَوَلَدًا يَشكُرُ أُمَّه،\\Nوَخَبّازًا يَشكُرُ يَدَيه."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَت: وَأَنتَ، ما الَّذي تَشكُرُ عَلَيه؟",
+   "caption": "فَقالَت: وَأَنتَ،\\Nما الَّذي تَشكُرُ عَلَيه؟"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَظَرَ سَليمٌ إِلى النُّجومِ، ثُمَّ قالَ بِصَوتٍ هادِئ.",
+   "caption": "فَنَظَرَ سَليمٌ إِلى النُّجومِ،\\Nثُمَّ قالَ بِصَوتٍ هادِئ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: عِندي بَيتٌ دافِئ، وَجَدَّةٌ تُحِبُّني كَثيرًا.",
+   "caption": "قالَ: عِندي بَيتٌ دافِئ،\\Nوَجَدَّةٌ تُحِبُّني كَثيرًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: هَذَا الكَنزُ الَّذي نَسيتَه يا حَبيبي.",
+   "caption": "فَقالَتِ الجَدَّة: هَذَا الكَنزُ الَّذي نَسيتَه يا حَبيبي."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَ سَليمٌ وقال: الحَمدُ لِله عَلى كُلِّ شَيء، حَتّى الصَّغير.",
+   "caption": "فَضَحِكَ سَليمٌ وقال: الحَمدُ لِله عَلى كُلِّ شَيء،\\Nحَتّى الصَّغير."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep08_s01.mp3",
+   "audio/ep08_s02.mp3",
+   "audio/ep08_s03.mp3",
+   "audio/ep08_s04.mp3",
+   "audio/ep08_s05.mp3",
+   "audio/ep08_s06.mp3",
+   "audio/ep08_s07.mp3",
+   "audio/ep08_s08.mp3",
+   "audio/ep08_s09.mp3",
+   "audio/ep08_s10.mp3",
+   "audio/ep08_s11.mp3",
+   "audio/ep08_s12.mp3",
+   "audio/ep08_s13.mp3",
+   "audio/ep08_s14.mp3",
+   "audio/ep08_s15.mp3",
+   "audio/ep08_s16.mp3",
+   "audio/ep08_s17.mp3",
+   "audio/ep08_s18.mp3",
+   "audio/ep08_s19.mp3",
+   "audio/ep08_s20.mp3",
+   "audio/ep08_s21.mp3",
+   "audio/ep08_s22.mp3",
+   "audio/ep08_s23.mp3",
+   "audio/ep08_s24.mp3",
+   "audio/ep08_s25.mp3",
+   "audio/ep08_s26.mp3",
+   "audio/ep08_s27.mp3"
+  ]
+ }
+}

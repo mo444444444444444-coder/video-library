@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep103",
+  "slug": "nazafat-alhayy",
+  "title": "نَظافَةُ الحَيِّ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن نَظافَةِ الطَّريق",
+  "moral": "نَظافَةُ الحَيِّ نَظافَةُ بَيتِنا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 102
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.36,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَكَلَ عادِلٌ تَمرَةً في الطَّريقِ.",
+   "caption": "أَكَلَ عادِلٌ تَمرَةً\\Nفي الطَّريقِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.12,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَمى النَّوى عَلى الأَرضِ وَمَشى.",
+   "caption": "رَمى النَّوى\\Nعَلى الأَرضِ وَمَشى."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.24,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "كانَتِ النَّوى أَمامَ بابِ الفُرنِ.",
+   "caption": "كانَتِ النَّوى\\Nأَمامَ بابِ الفُرنِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.51,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "كَنَسَ الخَبّازُ بابَهُ فَوَجَدَها.",
+   "caption": "كَنَسَ الخَبّازُ\\Nبابَهُ فَوَجَدَها."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.87,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: مَن رَمى هَذَا في طَريقِ النّاسِ؟",
+   "caption": "قالَ: مَن رَمى هَذَا\\Nفي طَريقِ النّاسِ؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.01,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَرضِ وَلَم يَتَكَلَّم.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nالأَرضِ وَلَم يَتَكَلَّم."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.17,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَأى جَدُّهُ النَّوى فَسَأَلَهُ.",
+   "caption": "رَأى جَدُّهُ\\Nالنَّوى فَسَأَلَهُ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.06,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا رَمَيتُها يا جَدّي.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nرَمَيتُها يا جَدّي."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.96,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الحَيُّ بَيتُنا كُلُّنا.",
+   "caption": "قالَ الجَدُّ: الحَيُّ\\Nبَيتُنا كُلُّنا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.91,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَفَعَ عادِلٌ النَّوى وَوَضَعَها في السَّلَّةِ.",
+   "caption": "رَفَعَ عادِلٌ النَّوى\\Nوَوَضَعَها في السَّلَّةِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.1,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَأى وَرَقَةً عَلى الرَّصيفِ.",
+   "caption": "رَأى وَرَقَةً\\Nعَلى الرَّصيفِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.86,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَفَعَ الوَرَقَةَ أَيضًا.",
+   "caption": "رَفَعَ الوَرَقَةَ\\Nأَيضًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.46,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَمى وَلَدٌ قارورَةً في الطَّريقِ.",
+   "caption": "رَمى وَلَدٌ قارورَةً\\Nفي الطَّريقِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.6,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ لَهُ عادِلٌ: ضَعها في السَّلَّةِ.",
+   "caption": "قالَ لَهُ عادِلٌ: ضَعها\\Nفي السَّلَّةِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.87,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الوَلَدُ: غَيري يُنَظِّفُ الشّارِعَ.",
+   "caption": "قالَ الوَلَدُ: غَيري\\Nيُنَظِّفُ الشّارِعَ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.27,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: نُنَظِّفُ حَيَّنا بِأَيدينا.",
+   "caption": "قالَ عادِلٌ: نُنَظِّفُ\\Nحَيَّنا بِأَيدينا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.17,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَمَعا الوَرَقَ مَعًا في كيسٍ.",
+   "caption": "جَمَعا الوَرَقَ\\Nمَعًا في كيسٍ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.63,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَحضَرَ الخَبّازُ سَلَّةً إِلى الزّاوِيَةِ.",
+   "caption": "أَحضَرَ الخَبّازُ\\Nسَلَّةً إِلى الزّاوِيَةِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.31,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَحضَرَ الجيرانُ سَلَّةً ثانِيَةً.",
+   "caption": "أَحضَرَ الجيرانُ\\Nسَلَّةً ثانِيَةً."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.63,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "صارَ الطَّريقُ نَظيفًا عِندَ المَغرِبِ.",
+   "caption": "صارَ الطَّريقُ نَظيفًا\\Nعِندَ المَغرِبِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.39,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَشَت عَجوزٌ في الطَّريقِ بِراحَةٍ.",
+   "caption": "مَشَت عَجوزٌ\\Nفي الطَّريقِ بِراحَةٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.25,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: صارَ الحَيُّ واسِعًا وَنَظيفًا.",
+   "caption": "قالَت: صارَ الحَيُّ\\Nواسِعًا وَنَظيفًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.82,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَعطى الخَبّازُ الأَولادَ خُبزًا ساخِنًا.",
+   "caption": "أَعطى الخَبّازُ\\Nالأَولادَ خُبزًا ساخِنًا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.89,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَأَت أُمُّ عادِلٍ يَدَيهِ المُتَّسِخَتَينِ.",
+   "caption": "رَأَت أُمُّ عادِلٍ\\Nيَدَيهِ المُتَّسِخَتَينِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.55,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: نَظَّفنا الحَيَّ يا أُمّي.",
+   "caption": "قالَ: نَظَّفنا\\Nالحَيَّ يا أُمّي."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.32,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: يَدانِ نَظيفَتانِ وَحَيٌّ نَظيفٌ.",
+   "caption": "قالَت: يَدانِ نَظيفَتانِ\\Nوَحَيٌّ نَظيفٌ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.58,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ رَمى النَّوى في السَّلَّةِ وَحدَهُ.",
+   "caption": "في الغَدِ رَمى النَّوى\\Nفي السَّلَّةِ وَحدَهُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep103_s01.mp3",
+   "audio/ep103_s02.mp3",
+   "audio/ep103_s03.mp3",
+   "audio/ep103_s04.mp3",
+   "audio/ep103_s05.mp3",
+   "audio/ep103_s06.mp3",
+   "audio/ep103_s07.mp3",
+   "audio/ep103_s08.mp3",
+   "audio/ep103_s09.mp3",
+   "audio/ep103_s10.mp3",
+   "audio/ep103_s11.mp3",
+   "audio/ep103_s12.mp3",
+   "audio/ep103_s13.mp3",
+   "audio/ep103_s14.mp3",
+   "audio/ep103_s15.mp3",
+   "audio/ep103_s16.mp3",
+   "audio/ep103_s17.mp3",
+   "audio/ep103_s18.mp3",
+   "audio/ep103_s19.mp3",
+   "audio/ep103_s20.mp3",
+   "audio/ep103_s21.mp3",
+   "audio/ep103_s22.mp3",
+   "audio/ep103_s23.mp3",
+   "audio/ep103_s24.mp3",
+   "audio/ep103_s25.mp3",
+   "audio/ep103_s26.mp3",
+   "audio/ep103_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

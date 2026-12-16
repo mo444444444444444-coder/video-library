@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep113",
+  "slug": "la-atakallam-an-ahad-bisoo",
+  "title": "لا أَتَكَلَّمُ عَن أَحَدٍ بِسوء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن حِفظِ اللِّسان",
+  "moral": "الكَلِمَةُ تَجرَحُ أَكثَرَ مِنَ العَصا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 106
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.45,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ عادِلٌ يَلعَبُ في الحَيِّ مَعَ أَصدِقائِهِ.",
+   "caption": "كانَ عادِلٌ يَلعَبُ في الحَيِّ مَعَ أَصدِقائِهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.07,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ ثَلاثَةُ صِبيانٍ عَلى المَصدَبَةِ تَحتَ الحائِط.",
+   "caption": "جَلَسَ ثَلاثَةُ صِبيانٍ عَلى المَصدَبَةِ تَحتَ الحائِط."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.41,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ أَحَدُهُم: رَأَيتُ سَليمًا يَتَعَثَّرُ في الطَّريق.",
+   "caption": "قالَ أَحَدُهُم: رَأَيتُ سَليمًا يَتَعَثَّرُ في الطَّريق."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الصِّبيانُ وَتَكَلَّموا عَنهُ بِسوءٍ.",
+   "caption": "ضَحِكَ الصِّبيانُ وَتَكَلَّموا عَنهُ بِسوء."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.16,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ضَحِكَ عادِلٌ مَعَهُم وَقالَ كَلِمَةً.",
+   "caption": "ضَحِكَ عادِلٌ مَعَهُم وَقالَ كَلِمَةً."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَرَّ سَليمٌ مِن بَعيدٍ وَرَأى ضَحِكَهُم.",
+   "caption": "مَرَّ سَليمٌ مِن بَعيدٍ وَرَأى ضَحِكَهُم."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "حَزِنَ سَليمٌ وَدَخَلَ بَيتَهُ بِهُدوء.",
+   "caption": "حَزِنَ سَليمٌ وَدَخَلَ بَيتَهُ بِهُدوء."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.94,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ عادِلٌ وَنَظَرَ إِلى الأَرض.",
+   "caption": "سَكَتَ عادِلٌ وَنَظَرَ إِلى الأَرض."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.02,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ في نَفسِهِ: لِماذا ضَحِكتُ؟",
+   "caption": "قالَ في نَفسِهِ: لِماذا ضَحِكتُ؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.88,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ جَلَسَ عادِلٌ مَعَ جَدِّهِ عَلى المَصدَبَة.",
+   "caption": "في المَساءِ جَلَسَ عادِلٌ مَعَ جَدِّهِ عَلى المَصدَبَة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لَهُ جَدُّهُ: ماذا فَعَلتَ اليَوم؟",
+   "caption": "قالَ لَهُ جَدُّهُ: ماذا فَعَلتَ اليَوم؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.75,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَكى عادِلٌ ما حَدَثَ في الحَيِّ.",
+   "caption": "حَكى عادِلٌ ما حَدَثَ في الحَيِّ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.48,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: مَن ذَكَرَ أَخاهُ بِما يَكرَهُ فَقَد أَذاه.",
+   "caption": "قالَ الجَدُّ: مَن ذَكَرَ أَخاهُ بِما يَكرَهُ فَقَد أَذاه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.98,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِل: كُنتُ أَظُنُّها ضَحِكَةً صَغيرَةً.",
+   "caption": "قالَ عادِل: كُنتُ أَظُنُّها ضَحِكَةً صَغيرَة."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.17,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الكَلِمَةُ تَجرَحُ أَكثَرَ مِنَ العَصا.",
+   "caption": "قالَ الجَدُّ: الكَلِمَةُ تَجرَحُ أَكثَرَ مِنَ العَصا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.87,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى يَدِهِ وَسَكَت.",
+   "caption": "نَظَرَ عادِلٌ إِلى يَدِهِ وَسَكَت."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.38,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: سَأَذهَبُ إِلى سَليمٍ الآن.",
+   "caption": "قالَ: سَأَذهَبُ إِلى سَليمٍ الآن."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.14,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "طَرَقَ عادِلٌ بابَ سَليمٍ في الصَّباح.",
+   "caption": "طَرَقَ عادِلٌ بابَ سَليمٍ في الصَّباح."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.17,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: أَنا آسِفٌ، تَكَلَّمتُ عَنكَ بِسوءٍ.",
+   "caption": "قالَ: أَنا آسِفٌ،\\Nتَكَلَّمتُ عَنكَ بِسوء."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ سَليمٌ إِلَيهِ وَسَكَت قَليلاً.",
+   "caption": "نَظَرَ سَليمٌ إِلَيهِ وَسَكَت قَليلاً."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.29,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ قالَ: أَنتَ صَديقي، وَأَنا سامِحُك.",
+   "caption": "ثُمَّ قالَ: أَنتَ صَديقي،\\Nوَأَنا سامِحُك."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.04,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عادَ عادِلٌ إِلى أَصدِقائِهِ في الحَيِّ.",
+   "caption": "عادَ عادِلٌ إِلى أَصدِقائِهِ في الحَيِّ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.86,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لَهُم: لا نَتَكَلَّمُ عَن أَحَدٍ بِسوءٍ.",
+   "caption": "قالَ لَهُم: لا نَتَكَلَّمُ عَن أَحَدٍ بِسوء."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.6,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ الصِّبيانُ ثُمَّ قالوا: صَح، لا نَفعَل.",
+   "caption": "سَكَتَ الصِّبيانُ ثُمَّ قالوا: صَح،\\Nلا نَفعَل."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.28,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ سَليمٌ وَلَعِبَ مَعَهُم في السّاحَة.",
+   "caption": "جاءَ سَليمٌ وَلَعِبَ مَعَهُم في السّاحَة."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.42,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ حَكى عادِلٌ لِجَدِّهِ ما فَعَل.",
+   "caption": "في المَساءِ حَكى عادِلٌ لِجَدِّهِ ما فَعَل."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.24,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الآنَ صارَ الكَلامُ حُلْوًا بَينَكُم.",
+   "caption": "قالَ الجَدُّ: الآنَ صارَ الكَلامُ حُلْوًا بَينَكُم."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep113_s01.mp3",
+   "audio/ep113_s02.mp3",
+   "audio/ep113_s03.mp3",
+   "audio/ep113_s04.mp3",
+   "audio/ep113_s05.mp3",
+   "audio/ep113_s06.mp3",
+   "audio/ep113_s07.mp3",
+   "audio/ep113_s08.mp3",
+   "audio/ep113_s09.mp3",
+   "audio/ep113_s10.mp3",
+   "audio/ep113_s11.mp3",
+   "audio/ep113_s12.mp3",
+   "audio/ep113_s13.mp3",
+   "audio/ep113_s14.mp3",
+   "audio/ep113_s15.mp3",
+   "audio/ep113_s16.mp3",
+   "audio/ep113_s17.mp3",
+   "audio/ep113_s18.mp3",
+   "audio/ep113_s19.mp3",
+   "audio/ep113_s20.mp3",
+   "audio/ep113_s21.mp3",
+   "audio/ep113_s22.mp3",
+   "audio/ep113_s23.mp3",
+   "audio/ep113_s24.mp3",
+   "audio/ep113_s25.mp3",
+   "audio/ep113_s26.mp3",
+   "audio/ep113_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

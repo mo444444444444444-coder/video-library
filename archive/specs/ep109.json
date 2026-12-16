@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep109",
+  "slug": "usa3id-filmatbakh",
+  "title": "أُساعِدُ في المَطبَخ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَمَلِ مَعَ أُمّي",
+  "moral": "مَن ساعَدَ في المَطبَخِ ذاقَ طَعْمَ العَمَلِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 89
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.64,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَت أُمُّ عادِلٍ تَطبُخُ لِلضُّيوفِ.",
+   "caption": "كانَت أُمُّ عادِلٍ\\Nتَطبُخُ لِلضُّيوفِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.85,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أُريدُ أَن أُساعِدَكِ.",
+   "caption": "قالَ عادِلٌ: أُريدُ\\Nأَن أُساعِدَكِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.33,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: خُذِ الخُضارَ وَاِغسِلها جَيِّدًا.",
+   "caption": "قالَت: خُذِ الخُضارَ\\Nوَاِغسِلها جَيِّدًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.19,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "غَسَلَ عادِلٌ الخُضارَ وَوَضَعَها في الصَّحنِ.",
+   "caption": "غَسَلَ عادِلٌ الخُضارَ\\Nوَوَضَعَها في الصَّحنِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.4,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: أَقْطَعُها بِالسِّكّينِ؟",
+   "caption": "قالَ: أَقْطَعُها\\Nبِالسِّكّينِ؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.09,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: السِّكّينُ لِلكِبارِ يا حَبيبي.",
+   "caption": "قالَت: السِّكّينُ\\Nلِلكِبارِ يا حَبيبي."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.97,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "شاهَدَ كَيفَ تَقطَعُ بِهُدوءٍ وَحَذَرٍ.",
+   "caption": "شاهَدَ كَيفَ تَقطَعُ\\Nبِهُدوءٍ وَحَذَرٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.44,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَرَّكَ القِدرَ بِخِرْقَةٍ عَلى يَدِهِ.",
+   "caption": "حَرَّكَ القِدرَ\\Nبِخِرْقَةٍ عَلى يَدِهِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.12,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ذاقَ الطَّعامَ وَقالَ: يَحتاجُ مِلحًا.",
+   "caption": "ذاقَ الطَّعامَ\\Nوَقالَ: يَحتاجُ مِلحًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.32,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَمَحَت لَهُ أَن يُضيفَ قَليلًا.",
+   "caption": "سَمَحَت لَهُ\\Nأَن يُضيفَ قَليلًا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 6.96,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَضَعَ الأَطباقَ عَلى السُّفرَةِ.",
+   "caption": "وَضَعَ الأَطباقَ\\Nعَلى السُّفرَةِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.23,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَت أُختُهُ بِإِبريقِ الماءِ.",
+   "caption": "جاءَت أُختُهُ\\Nبِإِبريقِ الماءِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.87,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَصَلَ الضُّيوفُ إِلى البابِ.",
+   "caption": "وَصَلَ الضُّيوفُ\\Nإِلى البابِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.73,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَمَلَ عادِلٌ الصَّحنَ الكَبيرَ بِحَذَرٍ.",
+   "caption": "حَمَلَ عادِلٌ الصَّحنَ\\Nالكَبيرَ بِحَذَرٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.16,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَضَعَ القِدرَ في وَسَطِ السُّفرَةِ.",
+   "caption": "وَضَعَ القِدرَ\\Nفي وَسَطِ السُّفرَةِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.26,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الضَّيفُ: الرّائِحَةُ جَميلَةٌ جِدًّا.",
+   "caption": "قالَ الضَّيفُ: الرّائِحَةُ\\Nجَميلَةٌ جِدًّا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.07,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: عادِلٌ ساعَدَني اليَومَ.",
+   "caption": "قالَت أُمُّهُ: عادِلٌ\\Nساعَدَني اليَومَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.83,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الضَّيفُ: بارَكَ اللهُ في يَدَيكَ.",
+   "caption": "قالَ الضَّيفُ: بارَكَ\\Nاللهُ في يَدَيكَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.01,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "بَعدَ الطَّعامِ جَمَعَ الأَطباقَ.",
+   "caption": "بَعدَ الطَّعامِ\\Nجَمَعَ الأَطباقَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.56,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "غَسَلَ مَعَ أُختِهِ وَجَفَّفَ هُوَ.",
+   "caption": "غَسَلَ مَعَ أُختِهِ\\Nوَجَفَّفَ هُوَ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَسَحَ السُّفرَةَ حَتّى نَظُفَت.",
+   "caption": "مَسَحَ السُّفرَةَ\\Nحَتّى نَظُفَت."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.59,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَت أُمُّهُ وَشَرِبَت شايًا.",
+   "caption": "جَلَسَت أُمُّهُ\\Nوَشَرِبَت شايًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: اِستَراحَ ظَهري اليَومَ.",
+   "caption": "قالَت: اِستَراحَ\\Nظَهري اليَومَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.24,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أُحِبُّ المُساعَدَةَ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: أُحِبُّ\\Nالمُساعَدَةَ يا أُمّي."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الغَدِ سَأَلَ قَبلَ أَن تُطلُبَ مِنهُ.",
+   "caption": "في الغَدِ سَأَلَ قَبلَ\\Nأَن تُطلُبَ مِنهُ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.42,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَسَلَ الخُضارَ وَحدَهُ بِسُرعَةٍ.",
+   "caption": "غَسَلَ الخُضارَ\\Nوَحدَهُ بِسُرعَةٍ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.23,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "تَعَلَّمَ طَبَقًا جَديدًا مَعَها.",
+   "caption": "تَعَلَّمَ طَبَقًا\\Nجَديدًا مَعَها."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep109_s01.mp3",
+   "audio/ep109_s02.mp3",
+   "audio/ep109_s03.mp3",
+   "audio/ep109_s04.mp3",
+   "audio/ep109_s05.mp3",
+   "audio/ep109_s06.mp3",
+   "audio/ep109_s07.mp3",
+   "audio/ep109_s08.mp3",
+   "audio/ep109_s09.mp3",
+   "audio/ep109_s10.mp3",
+   "audio/ep109_s11.mp3",
+   "audio/ep109_s12.mp3",
+   "audio/ep109_s13.mp3",
+   "audio/ep109_s14.mp3",
+   "audio/ep109_s15.mp3",
+   "audio/ep109_s16.mp3",
+   "audio/ep109_s17.mp3",
+   "audio/ep109_s18.mp3",
+   "audio/ep109_s19.mp3",
+   "audio/ep109_s20.mp3",
+   "audio/ep109_s21.mp3",
+   "audio/ep109_s22.mp3",
+   "audio/ep109_s23.mp3",
+   "audio/ep109_s24.mp3",
+   "audio/ep109_s25.mp3",
+   "audio/ep109_s26.mp3",
+   "audio/ep109_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

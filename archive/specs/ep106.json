@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep106",
+  "slug": "alhasad-ma3an",
+  "title": "الحَصادُ مَعًا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَمَلِ مَعَ الجَدِّ",
+  "moral": "اليَدُ مَعَ اليَدِ تَحمِلُ الحَصادَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 178
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.02,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "خَرَجَ عادِلٌ مَعَ جَدِّهِ إِلى الحَقلِ فَجرًا.",
+   "caption": "خَرَجَ عادِلٌ مَعَ جَدِّهِ\\Nإِلى الحَقلِ فَجرًا."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.42,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "القَمحُ طَويلٌ وَلَونُهُ ذَهَبيٌّ.",
+   "caption": "القَمحُ طَويلٌ\\Nوَلَونُهُ ذَهَبيٌّ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قَطَعَ الجَدُّ وَجَمَعَ عادِلٌ الحُزَمَ.",
+   "caption": "قَطَعَ الجَدُّ وَجَمَعَ\\Nعادِلٌ الحُزَمَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.56,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "عَمِلَ عادِلٌ بِسُرعَةٍ ثُمَّ تَعِبَ.",
+   "caption": "عَمِلَ عادِلٌ\\Nبِسُرعَةٍ ثُمَّ تَعِبَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.16,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الظُّهرِ اِشتَدَّت حَرارَةُ الشَّمسِ.",
+   "caption": "في الظُّهرِ اِشتَدَّت\\Nحَرارَةُ الشَّمسِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.83,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ في الظِّلِّ وَقالَ: تَعِبتُ.",
+   "caption": "جَلَسَ عادِلٌ في الظِّلِّ\\Nوَقالَ: تَعِبتُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.04,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: اِستَرِح قَليلًا ثُمَّ نُكمِل.",
+   "caption": "قالَ الجَدُّ: اِستَرِح\\Nقَليلًا ثُمَّ نُكمِل."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.04,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "شَرِبَ عادِلٌ ماءً باردًا.",
+   "caption": "شَرِبَ عادِلٌ\\Nماءً باردًا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.02,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ إِلى الحَقلِ فَوَجَدَ نِصفَهُ باقِيًا.",
+   "caption": "نَظَرَ إِلى الحَقلِ\\Nفَوَجَدَ نِصفَهُ باقِيًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.4,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: لَن نُنهيَ اليَومَ يا جَدّي.",
+   "caption": "قالَ: لَن نُنهيَ\\Nاليَومَ يا جَدّي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.67,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الحَقلُ لا يَستَعجِلُ وَلا نَستَعجِلُ.",
+   "caption": "قالَ الجَدُّ: الحَقلُ لا\\Nيَستَعجِلُ وَلا نَستَعجِلُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.49,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَرَّ جارٌ فَحَمَلَ حُزمَةً مَعَهُم.",
+   "caption": "مَرَّ جارٌ فَحَمَلَ\\Nحُزمَةً مَعَهُم."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.59,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَأى عادِلٌ الجارَ يُساعِدُ فَوَقَفَ.",
+   "caption": "رَأى عادِلٌ الجارَ\\Nيُساعِدُ فَوَقَفَ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.06,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عادَ يَجمَعُ الحُزَمَ مِن جَديدٍ.",
+   "caption": "عادَ يَجمَعُ الحُزَمَ\\Nمِن جَديدٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.42,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ وَلَدانِ مِنَ الحَيِّ لِيُساعِدا.",
+   "caption": "جاءَ وَلَدانِ مِنَ\\Nالحَيِّ لِيُساعِدا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ الأَولادُ الحُزَمَ إِلى العَرَبَةِ.",
+   "caption": "حَمَلَ الأَولادُ\\Nالحُزَمَ إِلى العَرَبَةِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 6.96,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "اِمتَلَأَتِ العَرَبَةُ بِالقَمحِ.",
+   "caption": "اِمتَلَأَتِ\\Nالعَرَبَةُ بِالقَمحِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.55,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الأَيادي الكَثيرَةُ تُخَفِّفُ العَمَلَ.",
+   "caption": "قالَ الجَدُّ: الأَيادي\\Nالكَثيرَةُ تُخَفِّفُ العَمَلَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.08,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في المَغرِبِ خَلا الحَقلُ تَمامًا.",
+   "caption": "في المَغرِبِ خَلا\\Nالحَقلُ تَمامًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ عَلى آخِرِ حُزمَةٍ.",
+   "caption": "جَلَسَ عادِلٌ\\Nعَلى آخِرِ حُزمَةٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.09,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: ظَهري يُؤلِمُني وَلٰكِنّي فَرحانُ.",
+   "caption": "قالَ: ظَهري يُؤلِمُني\\Nوَلٰكِنّي فَرحانُ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.28,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الجَدُّ وَرَبَتَ عَلى كَتِفِهِ.",
+   "caption": "ضَحِكَ الجَدُّ\\Nوَرَبَتَ عَلى كَتِفِهِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.54,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سارا إِلى البَيتِ وَالعَرَبَةُ مَملوءَةٌ.",
+   "caption": "سارا إِلى البَيتِ\\Nوَالعَرَبَةُ مَملوءَةٌ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.02,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَأَت أُمُّهُ القَمحَ فَقالَت: ما أَجمَلَهُ.",
+   "caption": "رَأَت أُمُّهُ القَمحَ\\Nفَقالَت: ما أَجمَلَهُ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.78,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: هَذَا عَمَلُ يَدَيكَ يا عادِلُ.",
+   "caption": "قالَت: هَذَا عَمَلُ\\Nيَدَيكَ يا عادِلُ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: وَعَمَلُ أَيادي جيرانِنا أَيضًا.",
+   "caption": "قالَ: وَعَمَلُ أَيادي\\Nجيرانِنا أَيضًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.76,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في اللَّيلِ نامَ عادِلٌ مُتْعَبًا وَسَعيدًا.",
+   "caption": "في اللَّيلِ نامَ عادِلٌ\\Nمُتْعَبًا وَسَعيدًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep106_s01.mp3",
+   "audio/ep106_s02.mp3",
+   "audio/ep106_s03.mp3",
+   "audio/ep106_s04.mp3",
+   "audio/ep106_s05.mp3",
+   "audio/ep106_s06.mp3",
+   "audio/ep106_s07.mp3",
+   "audio/ep106_s08.mp3",
+   "audio/ep106_s09.mp3",
+   "audio/ep106_s10.mp3",
+   "audio/ep106_s11.mp3",
+   "audio/ep106_s12.mp3",
+   "audio/ep106_s13.mp3",
+   "audio/ep106_s14.mp3",
+   "audio/ep106_s15.mp3",
+   "audio/ep106_s16.mp3",
+   "audio/ep106_s17.mp3",
+   "audio/ep106_s18.mp3",
+   "audio/ep106_s19.mp3",
+   "audio/ep106_s20.mp3",
+   "audio/ep106_s21.mp3",
+   "audio/ep106_s22.mp3",
+   "audio/ep106_s23.mp3",
+   "audio/ep106_s24.mp3",
+   "audio/ep106_s25.mp3",
+   "audio/ep106_s26.mp3",
+   "audio/ep106_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "episode": {
+  "id": "ep09",
+  "slug": "alyadan_alnazifatan",
+  "title": "اليَدانِ النَّظيفَتان",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن النَّظافَة",
+  "moral": "النَّظافَةُ تَحمي الصِّحَّة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في صَباحٍ جَميل، لَعِبَ سَليمٌ في الفِناءِ بِالطّينِ وَالماء.",
+   "caption": "في صَباحٍ جَميل،\\Nلَعِبَ سَليمٌ في الفِناءِ بِالطّينِ وَالماء."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَصَنَعَ بَيتًا صَغيرًا مِن طين، وضَحِكَ مِن قَلبِه.",
+   "caption": "فَصَنَعَ بَيتًا صَغيرًا مِن طين،\\Nوضَحِكَ مِن قَلبِه."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَنادَتِ الجَدَّة: تَعالَ يا سَليم، الغَداءُ جاهِز.",
+   "caption": "فَنادَتِ الجَدَّة: تَعالَ يا سَليم،\\Nالغَداءُ جاهِز."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَدَخَلَ سَليمٌ وَيَداهُ مُلَطَّخَتانِ بِالطّين.",
+   "caption": "فَدَخَلَ سَليمٌ وَيَداهُ مُلَطَّخَتانِ بِالطّين."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: اِغسِل يَدَيكَ قَبلَ الطَّعام.",
+   "caption": "فَقالَتِ الجَدَّة: اِغسِل يَدَيكَ قَبلَ الطَّعام."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: يَدايَ نَظيفَتان، وَجَلَسَ عَلى الطّاوِلَة.",
+   "caption": "فَقالَ سَليم: يَدايَ نَظيفَتان،\\Nوَجَلَسَ عَلى الطّاوِلَة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَأَكَلَ بِسُرعَةٍ، وَلَم يَغسِل يَدَيهِ أَبَدًا.",
+   "caption": "فَأَكَلَ بِسُرعَةٍ،\\Nوَلَم يَغسِل يَدَيهِ أَبَدًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَظَرَتِ الجَدَّةُ إِلَيهِ، وَلَم تُخاصِم، بَل سَكَتَت.",
+   "caption": "فَنَظَرَتِ الجَدَّةُ إِلَيهِ،\\Nوَلَم تُخاصِم، بَل سَكَتَت."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَنامَ سَليمٌ بَعدَ الغَداء، وَمَعِدَتُهُ تَتَوجَّع.",
+   "caption": "فَنامَ سَليمٌ بَعدَ الغَداء،\\Nوَمَعِدَتُهُ تَتَوجَّع."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي اللَّيلِ اِستَيقَظَ سَليمٌ وَقال: بَطني يُؤلِمُني.",
+   "caption": "فَفي اللَّيلِ اِستَيقَظَ سَليمٌ وَقال: بَطني يُؤلِمُني."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَتِ الجَدَّةُ بِكوبِ أَعشابٍ دافِئٍ وَحَنون.",
+   "caption": "فَجاءَتِ الجَدَّةُ بِكوبِ أَعشابٍ دافِئٍ وَحَنون."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ الحَكيمُ: يَداهُ لَم تَكن نَظيفَةً يا جَدَّة.",
+   "caption": "فَقالَ الحَكيمُ: يَداهُ لَم تَكن نَظيفَةً يا جَدَّة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَخَجِلَ سَليمٌ، وَنَظَرَ إِلى يَدَيهِ الصَّغيرَتَين.",
+   "caption": "فَخَجِلَ سَليمٌ،\\Nوَنَظَرَ إِلى يَدَيهِ الصَّغيرَتَين."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: النَّظافَةُ تَحمي الصِّحَّة يا حَبيبي.",
+   "caption": "فَقالَتِ الجَدَّة: النَّظافَةُ تَحمي الصِّحَّة يا حَبيبي."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَأَلَ سَليم: وَكَيفَ أَغسِلُ يَدَيَّ جَيِّدًا؟",
+   "caption": "فَسَأَلَ سَليم: وَكَيفَ أَغسِلُ يَدَيَّ جَيِّدًا؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَعَلَّمَتهُ الجَدَّة: بِالماءِ وَالصّابونِ، عِشرينَ ثانِيَة.",
+   "caption": "فَعَلَّمَتهُ الجَدَّة: بِالماءِ وَالصّابونِ،\\Nعِشرينَ ثانِيَة."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَغَسَلَ سَليمٌ يَدَيهِ، وضَحِكَ مِن نَفسِه.",
+   "caption": "فَغَسَلَ سَليمٌ يَدَيهِ،\\Nوضَحِكَ مِن نَفسِه."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ غَسَلَ وَجهَهُ، وَنَظَّفَ الطّاوِلَةَ بَعدَ الطَّعام.",
+   "caption": "ثُمَّ غَسَلَ وَجهَهُ،\\Nوَنَظَّفَ الطّاوِلَةَ بَعدَ الطَّعام."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي الصَّباحِ، عادَ سَليمٌ إِلى الفِناءِ لِيَلعَب.",
+   "caption": "فَفي الصَّباحِ،\\Nعادَ سَليمٌ إِلى الفِناءِ لِيَلعَب."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَلَعِبَ بِالطّينِ مَرَّةً أُخرى، وَلكِنَّهُ تَعَلَّم.",
+   "caption": "فَلَعِبَ بِالطّينِ مَرَّةً أُخرى،\\Nوَلكِنَّهُ تَعَلَّم."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَذَهَبَ إِلى الجَرَّةِ وَغَسَلَ يَدَيهِ بِالصّابون.",
+   "caption": "فَذَهَبَ إِلى الجَرَّةِ وَغَسَلَ يَدَيهِ بِالصّابون."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَأتْهُ الجَدَّةُ وَقالَت: ما أَجمَلَ يَدَيكَ النَّظيفَتَين.",
+   "caption": "فَرَأتْهُ الجَدَّةُ وَقالَت: ما أَجمَلَ يَدَيكَ النَّظيفَتَين."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَ صَديقُهُ كَريمٌ وَيَداهُ مُلَطَّخَتانِ بِالطّين.",
+   "caption": "فَجاءَ صَديقُهُ كَريمٌ وَيَداهُ مُلَطَّخَتانِ بِالطّين."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ لَهُ سَليم: تَعالَ يا كَريم، أُريكَ الطَّريقَة.",
+   "caption": "فَقالَ لَهُ سَليم: تَعالَ يا كَريم،\\Nأُريكَ الطَّريقَة."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَغَسَلا مَعًا وَضَحِكا، وَصارَت يَداهُما نَظيفَتَين.",
+   "caption": "فَغَسَلا مَعًا وَضَحِكا،\\Nوَصارَت يَداهُما نَظيفَتَين."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: النَّظافَةُ عادَةٌ جَميلَة، وَالصِّحَّةُ تاج.",
+   "caption": "فَقالَتِ الجَدَّة: النَّظافَةُ عادَةٌ جَميلَة،\\Nوَالصِّحَّةُ تاج."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَصَفَّقَ الصَّغيرانِ، وَدَخَلا إِلى الطَّعامِ بِأَيدٍ نَظيفَة.",
+   "caption": "فَصَفَّقَ الصَّغيرانِ،\\Nوَدَخَلا إِلى الطَّعامِ بِأَيدٍ نَظيفَة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep09_s01.mp3",
+   "audio/ep09_s02.mp3",
+   "audio/ep09_s03.mp3",
+   "audio/ep09_s04.mp3",
+   "audio/ep09_s05.mp3",
+   "audio/ep09_s06.mp3",
+   "audio/ep09_s07.mp3",
+   "audio/ep09_s08.mp3",
+   "audio/ep09_s09.mp3",
+   "audio/ep09_s10.mp3",
+   "audio/ep09_s11.mp3",
+   "audio/ep09_s12.mp3",
+   "audio/ep09_s13.mp3",
+   "audio/ep09_s14.mp3",
+   "audio/ep09_s15.mp3",
+   "audio/ep09_s16.mp3",
+   "audio/ep09_s17.mp3",
+   "audio/ep09_s18.mp3",
+   "audio/ep09_s19.mp3",
+   "audio/ep09_s20.mp3",
+   "audio/ep09_s21.mp3",
+   "audio/ep09_s22.mp3",
+   "audio/ep09_s23.mp3",
+   "audio/ep09_s24.mp3",
+   "audio/ep09_s25.mp3",
+   "audio/ep09_s26.mp3",
+   "audio/ep09_s27.mp3"
+  ]
+ }
+}

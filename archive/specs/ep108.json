@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep108",
+  "slug": "la-nudee-alkhubz",
+  "title": "لا نُضيِّعُ الخُبز",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن نِعمَةِ الخُبز",
+  "moral": "الخُبزُ نِعمَةٌ لا تُرمى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ عادِلٌ رَغيفًا كَبيرًا مِنَ المَطبَخِ.",
+   "caption": "أَخَذَ عادِلٌ رَغيفًا\\Nكَبيرًا مِنَ المَطبَخِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَكَلَ نِصفَهُ وَتَرَكَ النِّصفَ عَلى الطَّبَقِ.",
+   "caption": "أَكَلَ نِصفَهُ وَتَرَكَ\\Nالنِّصفَ عَلى الطَّبَقِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.51,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَت أُمُّهُ فَرَأَتِ الخُبزَ في السَّلَّةِ.",
+   "caption": "جاءَت أُمُّهُ فَرَأَتِ\\Nالخُبزَ في السَّلَّةِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: مَن رَمى هَذَا الخُبزَ؟",
+   "caption": "قالَت: مَن رَمى\\Nهَذَا الخُبزَ؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.61,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: كانَ قَديمًا يا أُمّي.",
+   "caption": "قالَ عادِلٌ: كانَ\\Nقَديمًا يا أُمّي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.4,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: الخُبزُ يَصيرُ قَديمًا إِذا نَسِيناهُ.",
+   "caption": "قالَت: الخُبزُ يَصيرُ\\Nقَديمًا إِذا نَسِيناهُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 6.98,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَتهُ وَغَسَلَتِ الطَّبَقَ.",
+   "caption": "أَخَذَتهُ وَغَسَلَتِ\\Nالطَّبَقَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.3,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ ذَهَبا إِلى الفُرنِ مَعًا.",
+   "caption": "في الصَّباحِ ذَهَبا\\Nإِلى الفُرنِ مَعًا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.8,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَأى عادِلٌ الخَبّازَ يَعمَلُ مُنذُ الفَجرِ.",
+   "caption": "رَأى عادِلٌ الخَبّازَ\\Nيَعمَلُ مُنذُ الفَجرِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.16,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الخَبّازُ: العَجينُ يَنتَظِرُ الصَّبرَ.",
+   "caption": "قالَ الخَبّازُ: العَجينُ\\Nيَنتَظِرُ الصَّبرَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.3,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: كُلُّ رَغيفٍ فيهِ تَعَبٌ كَبيرٌ.",
+   "caption": "قالَت أُمُّهُ: كُلُّ رَغيفٍ\\Nفيهِ تَعَبٌ كَبيرٌ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.51,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في البَيتِ جَمَعَتِ الأُمُّ الخُبزَ الجافَّ.",
+   "caption": "في البَيتِ جَمَعَتِ\\Nالأُمُّ الخُبزَ الجافَّ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.97,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: نُحَوِّلُهُ إِلى طَبَقٍ آخَرَ.",
+   "caption": "قالَت: نُحَوِّلُهُ\\Nإِلى طَبَقٍ آخَرَ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.56,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَتَتَتِ الخُبزَ وَبَلَّلَتهُ بِالحَليبِ.",
+   "caption": "فَتَتَتِ الخُبزَ\\Nوَبَلَّلَتهُ بِالحَليبِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.22,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَضَعَ عادِلٌ الخُبزَ في الصَّحنِ.",
+   "caption": "وَضَعَ عادِلٌ الخُبزَ\\Nفي الصَّحنِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَدخَلَتهُ أُمُّهُ الفُرنَ قَليلًا.",
+   "caption": "أَدخَلَتهُ أُمُّهُ\\Nالفُرنَ قَليلًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.16,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "خَرَجَ الطَّبَقُ ساخِنًا وَرائِحَتُهُ جَميلَةٌ.",
+   "caption": "خَرَجَ الطَّبَقُ ساخِنًا\\Nوَرائِحَتُهُ جَميلَةٌ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.8,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: هَذَا أَطيَبُ مِنَ الأَوَّلِ.",
+   "caption": "قالَ عادِلٌ: هَذَا\\Nأَطيَبُ مِنَ الأَوَّلِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.22,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ طَبَقًا إِلى الجارِ العَجوزِ.",
+   "caption": "أَخَذَ طَبَقًا إِلى\\Nالجارِ العَجوزِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.62,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُ: شُكرًا، رائِحَتُهُ جَميلَةٌ.",
+   "caption": "قالَ الجارُ:\\Nشُكرًا، رائِحَتُهُ جَميلَةٌ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.06,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الغَدِ أَخَذَ عادِلٌ قَدرَ حاجَتِهِ فَقَط.",
+   "caption": "في الغَدِ أَخَذَ عادِلٌ\\Nقَدرَ حاجَتِهِ فَقَط."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.7,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَم يَرْمِ شَيئًا في السَّلَّةِ.",
+   "caption": "لَم يَرْمِ شَيئًا\\Nفي السَّلَّةِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 6.89,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَأَت أُمُّهُ الطَّبَقَ النَّظيفَ.",
+   "caption": "رَأَت أُمُّهُ\\Nالطَّبَقَ النَّظيفَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.61,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: هَذَا خُبزُ بَيتٍ مُبارَكٌ.",
+   "caption": "قالَت: هَذَا خُبزُ\\Nبَيتٍ مُبارَكٌ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.66,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صَنَعا مَعًا خُبزًا صَغيرًا لِلعَشاءِ.",
+   "caption": "صَنَعا مَعًا خُبزًا\\Nصَغيرًا لِلعَشاءِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.13,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَكَلَ عادِلٌ كُلَّ ما في صَحنِهِ.",
+   "caption": "أَكَلَ عادِلٌ كُلَّ\\Nما في صَحنِهِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: لَن أَرمِيَ الخُبزَ بَعدَ اليَومِ.",
+   "caption": "قالَ: لَن أَرمِيَ\\Nالخُبزَ بَعدَ اليَومِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep108_s01.mp3",
+   "audio/ep108_s02.mp3",
+   "audio/ep108_s03.mp3",
+   "audio/ep108_s04.mp3",
+   "audio/ep108_s05.mp3",
+   "audio/ep108_s06.mp3",
+   "audio/ep108_s07.mp3",
+   "audio/ep108_s08.mp3",
+   "audio/ep108_s09.mp3",
+   "audio/ep108_s10.mp3",
+   "audio/ep108_s11.mp3",
+   "audio/ep108_s12.mp3",
+   "audio/ep108_s13.mp3",
+   "audio/ep108_s14.mp3",
+   "audio/ep108_s15.mp3",
+   "audio/ep108_s16.mp3",
+   "audio/ep108_s17.mp3",
+   "audio/ep108_s18.mp3",
+   "audio/ep108_s19.mp3",
+   "audio/ep108_s20.mp3",
+   "audio/ep108_s21.mp3",
+   "audio/ep108_s22.mp3",
+   "audio/ep108_s23.mp3",
+   "audio/ep108_s24.mp3",
+   "audio/ep108_s25.mp3",
+   "audio/ep108_s26.mp3",
+   "audio/ep108_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

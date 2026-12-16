@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep110",
+  "slug": "adab-ziyarat-almareed",
+  "title": "أَزورُ جاري المَريض",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن زِيارَةِ المَريض",
+  "moral": "زِيارَةُ المَريضِ تُخَفِّفُ عَنهُ وَتُفرِحُ قَلبَهُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 102,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.29,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ عادِلٌ يَلعَبُ في السّاحَةِ عِندَما نادَتهُ أُمُّهُ.",
+   "caption": "كانَ عادِلٌ يَلعَبُ في السّاحَةِ عِندَما نادَتهُ أُمُّهُ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.9,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: جارُنا العَجوزُ مَريضٌ اليَومَ.",
+   "caption": "قالَت: جارُنا العَجوزُ مَريضٌ اليَومَ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.25,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَزورُهُ يا أُمّي؟",
+   "caption": "قالَ عادِلٌ: أَزورُهُ يا أُمّي؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.33,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: نَعَم، وَلَكِن بِأَدَبٍ وَهُدوءٍ.",
+   "caption": "قالَت: نَعَم،\\Nوَلَكِن بِأَدَبٍ وَهُدوءٍ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.73,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَت أُمُّهُ طَبَقًا صَغيرًا فيهِ فاكِهَةٌ.",
+   "caption": "أَخَذَت أُمُّهُ طَبَقًا صَغيرًا فيهِ فاكِهَةٌ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.3,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَشى عادِلٌ إِلى بابِ الجارِ بِهُدوءٍ.",
+   "caption": "مَشى عادِلٌ إِلى بابِ الجارِ بِهُدوءٍ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 6.8,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "طَرَقَ البابَ طَرْقَةً خَفيفَةً.",
+   "caption": "طَرَقَ البابَ طَرْقَةً خَفيفَةً."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَتَحَت زَوجَةُ الجارِ البابَ وَرَحَّبَت بِهِ.",
+   "caption": "فَتَحَت زَوجَةُ الجارِ البابَ وَرَحَّبَت بِهِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.61,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "دَخَلَ الغُرفَةَ وَسَلَّمَ بِصَوتٍ خَفيفٍ.",
+   "caption": "دَخَلَ الغُرفَةَ وَسَلَّمَ بِصَوتٍ خَفيفٍ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.18,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ الجَدُّ نائِمًا تَحت البَطّانِيَّةِ.",
+   "caption": "كانَ الجَدُّ نائِمًا تَحت البَطّانِيَّةِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.78,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ عَلى الكُرسِيِّ بِجانِبِ السَّريرِ.",
+   "caption": "جَلَسَ عادِلٌ عَلى الكُرسِيِّ بِجانِبِ السَّريرِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.78,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: شُكرًا لِزِيارَتِكَ يا بُنَيَّ.",
+   "caption": "قالَ الجَدُّ: شُكرًا لِزِيارَتِكَ يا بُنَيَّ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.47,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَأَلَهُ عادِلٌ: كَيفَ حالُكَ اليَومَ؟",
+   "caption": "سَأَلَهُ عادِلٌ: كَيفَ حالُكَ اليَومَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.07,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَفضَلُ قَليلًا، الحَمدُ لِلَّهِ.",
+   "caption": "قالَ: أَفضَلُ قَليلًا،\\Nالحَمدُ لِلَّهِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.09,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَم يَرفَع عادِلٌ صَوتَهُ أَبدًا.",
+   "caption": "لَم يَرفَع عادِلٌ صَوتَهُ أَبدًا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.01,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ الكُوبَ عَلى الطّاوِلَةِ بِرِفقٍ.",
+   "caption": "وَضَعَ الكُوبَ عَلى الطّاوِلَةِ بِرِفقٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.76,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الماءُ قَريبٌ مِنّي الآن.",
+   "caption": "قالَ الجَدُّ: الماءُ قَريبٌ مِنّي الآن."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.25,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَت أُمُّ عادِلٍ وَسَأَلَت عَن حالِهِ.",
+   "caption": "جاءَت أُمُّ عادِلٍ وَسَأَلَت عَن حالِهِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.9,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: لا نُطيلُ الجُلوسَ حَتّى يَستَريح.",
+   "caption": "قالَت: لا نُطيلُ الجُلوسَ حَتّى يَستَريح."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.57,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَدَّعَ عادِلٌ الجَدَّ وَتَمَنّى لَهُ الشِّفاءَ.",
+   "caption": "وَدَّعَ عادِلٌ الجَدَّ وَتَمَنّى لَهُ الشِّفاءَ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.97,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الطَّريقِ قالَ عادِلٌ: زِيارَتُهُ فَرَّحَتهُ.",
+   "caption": "في الطَّريقِ قالَ عادِلٌ: زِيارَتُهُ فَرَّحَتهُ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.97,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: وَأَنتَ فَرَّحتَ قَلبَكَ أَيضًا.",
+   "caption": "قالَت أُمُّهُ: وَأَنتَ فَرَّحتَ قَلبَكَ أَيضًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.28,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ سَأَلَ عادِلٌ عَنهُ مِن بَعيدٍ.",
+   "caption": "في الغَدِ سَأَلَ عادِلٌ عَنهُ مِن بَعيدٍ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 6.82,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "عَلِمَ أَنَّهُ قامَ مِنَ السَّريرِ.",
+   "caption": "عَلِمَ أَنَّهُ قامَ مِنَ السَّريرِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.29,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرِحَ عادِلٌ وَقالَ: سَأَزورُهُ مَرَّةً أُخرى.",
+   "caption": "فَرِحَ عادِلٌ وَقالَ: سَأَزورُهُ مَرَّةً أُخرى."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.3,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَخَذَ طَبَقَ فاكِهَةٍ صَغيرًا مَعَهُ.",
+   "caption": "أَخَذَ طَبَقَ فاكِهَةٍ صَغيرًا مَعَهُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقَفَ عَلى البابِ وَقالَ: أَنا بِانتِظارِكَ يا جاري.",
+   "caption": "وَقَفَ عَلى البابِ وَقالَ: أَنا بِانتِظارِكَ يا جاري."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep110_s01.mp3",
+   "audio/ep110_s02.mp3",
+   "audio/ep110_s03.mp3",
+   "audio/ep110_s04.mp3",
+   "audio/ep110_s05.mp3",
+   "audio/ep110_s06.mp3",
+   "audio/ep110_s07.mp3",
+   "audio/ep110_s08.mp3",
+   "audio/ep110_s09.mp3",
+   "audio/ep110_s10.mp3",
+   "audio/ep110_s11.mp3",
+   "audio/ep110_s12.mp3",
+   "audio/ep110_s13.mp3",
+   "audio/ep110_s14.mp3",
+   "audio/ep110_s15.mp3",
+   "audio/ep110_s16.mp3",
+   "audio/ep110_s17.mp3",
+   "audio/ep110_s18.mp3",
+   "audio/ep110_s19.mp3",
+   "audio/ep110_s20.mp3",
+   "audio/ep110_s21.mp3",
+   "audio/ep110_s22.mp3",
+   "audio/ep110_s23.mp3",
+   "audio/ep110_s24.mp3",
+   "audio/ep110_s25.mp3",
+   "audio/ep110_s26.mp3",
+   "audio/ep110_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

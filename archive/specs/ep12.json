@@ -1,0 +1,299 @@
+{
+ "episode": {
+  "id": "ep12",
+  "slug": "haql_salim",
+  "title": "حَقلُ سَليم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الاجتِهاد",
+  "moral": "مَن يَعمَل بِجِدٍّ يَفرَح بِالحَصاد",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ، ذَهَبَ سَليمٌ مَعَ جَدَّتِه إِلى الحَقل.",
+   "caption": "في الصَّباحِ،\\Nذَهَبَ سَليمٌ مَعَ جَدَّتِه إِلى الحَقل."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: سَنَزرَعُ القَمحَ اليَومَ يا سَليم.",
+   "caption": "فَقالَتِ الجَدَّة: سَنَزرَعُ القَمحَ اليَومَ يا سَليم."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَفَرَ سَليمٌ حُفرَةً صَغيرَةً وَوَضَعَ بَذرَة.",
+   "caption": "فَحَفَرَ سَليمٌ حُفرَةً صَغيرَةً وَوَضَعَ بَذرَة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَمَلَأَ الحُفرَةَ بِالتُّرابِ، وَسَقاها بِالماء.",
+   "caption": "فَمَلَأَ الحُفرَةَ بِالتُّرابِ،\\Nوَسَقاها بِالماء."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ: هَل تَنمو في الغَد يا جَدَّتي؟",
+   "caption": "فَقالَ: هَل تَنمو في الغَد يا جَدَّتي؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَتِ الجَدَّةُ وَقالَت: بِالصَّبرِ يا حَبيبي.",
+   "caption": "فَضَحِكَتِ الجَدَّةُ وَقالَت: بِالصَّبرِ يا حَبيبي."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي كُلِّ يَومٍ، كانَ سَليمٌ يَسقي وَيُزيلُ الحَشيش.",
+   "caption": "فَفي كُلِّ يَومٍ،\\Nكانَ سَليمٌ يَسقي وَيُزيلُ الحَشيش."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَبَتَت البَذرَةُ، وَصَبَغَ الحَقلُ بِاللَّونِ الأَخضَر.",
+   "caption": "فَنَبَتَت البَذرَةُ،\\Nوَصَبَغَ الحَقلُ بِاللَّونِ الأَخضَر."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفَرِحَ سَليمٌ وَقال: أَنا زَرَعتُ هَذَا بِيَدي.",
+   "caption": "فَفَرِحَ سَليمٌ وَقال: أَنا زَرَعتُ هَذَا بِيَدي."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ جاءَ يَومٌ حارٌّ جِدًّا، وَسَليمٌ يَلعَبُ مَعَ الأَصدِقاء.",
+   "caption": "ثُمَّ جاءَ يَومٌ حارٌّ جِدًّا،\\Nوَسَليمٌ يَلعَبُ مَعَ الأَصدِقاء."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ في نَفسِه: أَسقي الحَقلَ غَدًا، اليَومَ أَلعَب.",
+   "caption": "فَقالَ في نَفسِه: أَسقي الحَقلَ غَدًا،\\Nاليَومَ أَلعَب."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَمَرَّت ثَلاثَةُ أَيّامٍ، وَالحَقلُ عَطشان.",
+   "caption": "فَمَرَّت ثَلاثَةُ أَيّامٍ،\\Nوَالحَقلُ عَطشان."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَنَبَتَ الحَشيشُ بَينَ القَمحِ، وَصَفَّرَ الوَرَق.",
+   "caption": "فَنَبَتَ الحَشيشُ بَينَ القَمحِ،\\Nوَصَفَّرَ الوَرَق."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجاءَتِ الجَدَّةُ وَقالَت: اُنْظُر يا سَليم، الحَقلُ يَشتَكي.",
+   "caption": "فَجاءَتِ الجَدَّةُ وَقالَت: اُنْظُر يا سَليم،\\Nالحَقلُ يَشتَكي."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَزِنَ سَليمٌ، وَقال: أَنا أَهمَلتُ الحَقلَ يا جَدَّتي.",
+   "caption": "فَحَزِنَ سَليمٌ،\\Nوَقال: أَنا أَهمَلتُ الحَقلَ يا جَدَّتي."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت: لا تَحزَن، وَلَكِن اِعمَل بِجِدٍّ مِنَ الآن.",
+   "caption": "فَقالَت: لا تَحزَن،\\Nوَلَكِن اِعمَل بِجِدٍّ مِنَ الآن."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقامَ سَليمٌ قَبلَ الشَّمس، وَسَقى الحَقلَ كُلَّه.",
+   "caption": "فَقامَ سَليمٌ قَبلَ الشَّمس،\\Nوَسَقى الحَقلَ كُلَّه."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَنَزَعَ الحَشيشَ بِيَدَيهِ، وَلَم يَتَعَب مِنَ العَمَل.",
+   "caption": "فَنَزَعَ الحَشيشَ بِيَدَيهِ،\\Nوَلَم يَتَعَب مِنَ العَمَل."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي كُلِّ يَومٍ كانَ يَأتيهِ بَعدَ الدَّرسِ لِيَسقي.",
+   "caption": "فَفي كُلِّ يَومٍ كانَ يَأتيهِ بَعدَ الدَّرسِ لِيَسقي."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَصارَ الحَقلُ أَخضَرَ، وَسَنابِلُهُ عالِيَةٌ كَالنَّخيل.",
+   "caption": "فَصارَ الحَقلُ أَخضَرَ،\\Nوَسَنابِلُهُ عالِيَةٌ كَالنَّخيل."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ جاءَ يَومُ الحَصاد، وَجاءَ النّاسُ لِيُساعِدوا.",
+   "caption": "ثُمَّ جاءَ يَومُ الحَصاد،\\Nوَجاءَ النّاسُ لِيُساعِدوا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَحَصَدَ سَليمٌ بِيَدِه أَوَّلَ سُنبُلَةٍ، وَشَمَّ رِيحَها.",
+   "caption": "فَحَصَدَ سَليمٌ بِيَدِه أَوَّلَ سُنبُلَةٍ،\\Nوَشَمَّ رِيحَها."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ: ما أَحلى هَذَا التَّعَب يا جَدَّتي.",
+   "caption": "فَقالَ: ما أَحلى هَذَا التَّعَب يا جَدَّتي."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: مَن يَعمَل بِجِدٍّ، يَفرَح بِالحَصاد.",
+   "caption": "فَقالَتِ الجَدَّة: مَن يَعمَل بِجِدٍّ،\\Nيَفرَح بِالحَصاد."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَصَنَعَت الجَدَّةُ خُبزًا مِن دَقيقِ الحَقل، وَأَكَلا مَعًا.",
+   "caption": "فَصَنَعَت الجَدَّةُ خُبزًا مِن دَقيقِ الحَقل،\\Nوَأَكَلا مَعًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: هَذَا أَطيبُ خُبزٍ أَكَلتُه في حَياتي.",
+   "caption": "فَقالَ سَليم: هَذَا أَطيبُ خُبزٍ أَكَلتُه في حَياتي."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَتِ الجَدَّةُ، وَقالَت: كُلُّ تَعَبٍ لَهُ نَتيجَةٌ حُلوَة.",
+   "caption": "فَضَحِكَتِ الجَدَّةُ،\\Nوَقالَت: كُلُّ تَعَبٍ لَهُ نَتيجَةٌ حُلوَة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep12_s01.mp3",
+   "audio/ep12_s02.mp3",
+   "audio/ep12_s03.mp3",
+   "audio/ep12_s04.mp3",
+   "audio/ep12_s05.mp3",
+   "audio/ep12_s06.mp3",
+   "audio/ep12_s07.mp3",
+   "audio/ep12_s08.mp3",
+   "audio/ep12_s09.mp3",
+   "audio/ep12_s10.mp3",
+   "audio/ep12_s11.mp3",
+   "audio/ep12_s12.mp3",
+   "audio/ep12_s13.mp3",
+   "audio/ep12_s14.mp3",
+   "audio/ep12_s15.mp3",
+   "audio/ep12_s16.mp3",
+   "audio/ep12_s17.mp3",
+   "audio/ep12_s18.mp3",
+   "audio/ep12_s19.mp3",
+   "audio/ep12_s20.mp3",
+   "audio/ep12_s21.mp3",
+   "audio/ep12_s22.mp3",
+   "audio/ep12_s23.mp3",
+   "audio/ep12_s24.mp3",
+   "audio/ep12_s25.mp3",
+   "audio/ep12_s26.mp3",
+   "audio/ep12_s27.mp3"
+  ]
+ }
+}

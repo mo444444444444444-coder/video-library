@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep107",
+  "slug": "uhafiz-ala-asnani",
+  "title": "أُحافِظُ عَلى أَسْناني",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن نَظافَةِ الأَسنان",
+  "moral": "السِّنُّ النَّظيفُ يَبتَسِمُ كُلَّ يَومٍ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 89
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.3,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَكَلَ عادِلٌ حَلوًى قَبلَ النَّومِ.",
+   "caption": "أَكَلَ عادِلٌ حَلوًى\\Nقَبلَ النَّومِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.28,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نامَ بِدونِ أَن يُنَظِّفَ أَسنانَهُ.",
+   "caption": "نامَ بِدونِ\\Nأَن يُنَظِّفَ أَسنانَهُ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.81,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الصَّباحِ وَجَدَ طَعمًا غَريبًا في فَمِهِ.",
+   "caption": "في الصَّباحِ وَجَدَ\\Nطَعمًا غَريبًا في فَمِهِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.78,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَأَلَتهُ أُمُّهُ: هَل نَظَّفتَ أَسنانَكَ؟",
+   "caption": "سَأَلَتهُ أُمُّهُ: هَل\\Nنَظَّفتَ أَسنانَكَ؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 6.99,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: نَسيتُ يا أُمّي.",
+   "caption": "قالَ: نَسيتُ\\Nيا أُمّي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.29,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: الفُرشاةُ تَنتَظِرُكَ كُلَّ لَيلَةٍ.",
+   "caption": "قالَت: الفُرشاةُ\\Nتَنتَظِرُكَ كُلَّ لَيلَةٍ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.35,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَحضَرَت لَهُ الفُرشاةَ وَالمَعجونَ.",
+   "caption": "أَحضَرَت لَهُ\\Nالفُرشاةَ وَالمَعجونَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.62,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَشَ قَليلًا ثُمَّ تَوَقَّفَ بِسُرعَةٍ.",
+   "caption": "فَرَشَ قَليلًا\\Nثُمَّ تَوَقَّفَ بِسُرعَةٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.02,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: عُدَّ إِلى عَشَرَةٍ لِكُلِّ جانِبٍ.",
+   "caption": "قالَت: عُدَّ إِلى\\Nعَشَرَةٍ لِكُلِّ جانِبٍ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.74,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَدَّ عادِلٌ: واحِدًا، اِثنانِ، ثَلاثَةً.",
+   "caption": "عَدَّ عادِلٌ: واحِدًا،\\Nاِثنانِ، ثَلاثَةً."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ فَرَشَ الأَسنانَ العُليا وَالسُّفلى.",
+   "caption": "ثُمَّ فَرَشَ الأَسنانَ\\Nالعُليا وَالسُّفلى."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.74,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "تَمَضمَضَ وَنَظَرَ في المِرآةِ فَاِبتَسَمَ.",
+   "caption": "تَمَضمَضَ وَنَظَرَ\\Nفي المِرآةِ فَاِبتَسَمَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.88,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَت أُختُهُ الصَّغيرَةُ لِتُفَرِّشَ مَعَهُ.",
+   "caption": "جاءَت أُختُهُ الصَّغيرَةُ\\Nلِتُفَرِّشَ مَعَهُ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 6.78,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَشا مَعًا وَضَحِكا.",
+   "caption": "فَرَشا مَعًا\\Nوَضَحِكا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.02,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في المَدرَسَةِ كانَ صَديقُهُ يَشكو مِن أَلَمٍ.",
+   "caption": "في المَدرَسَةِ كانَ\\Nصَديقُهُ يَشكو مِن أَلَمٍ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.93,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الصَّديقُ: أَنا لا أُنَظِّفُ أَسناني.",
+   "caption": "قالَ الصَّديقُ: أَنا\\Nلا أُنَظِّفُ أَسناني."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.26,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَظِّفها مَرَّتَينِ كُلَّ يَومٍ.",
+   "caption": "قالَ عادِلٌ: نَظِّفها\\Nمَرَّتَينِ كُلَّ يَومٍ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 6.94,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَعَدَ الصَّديقُ أَن يُنَظِّفَها.",
+   "caption": "وَعَدَ الصَّديقُ\\Nأَن يُنَظِّفَها."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.02,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَكَلَ عادِلٌ حَلوًى ثُمَّ تَمَضمَضَ بِالماءِ.",
+   "caption": "أَكَلَ عادِلٌ حَلوًى\\Nثُمَّ تَمَضمَضَ بِالماءِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.74,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَعادَ الفُرشاةَ إِلى الكوبِ بَعدَ غَسلِها.",
+   "caption": "أَعادَ الفُرشاةَ إِلى\\Nالكوبِ بَعدَ غَسلِها."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.57,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "غَسَلَ الكوبَ وَوَضَعَهُ في مَكانِهِ.",
+   "caption": "غَسَلَ الكوبَ\\Nوَوَضَعَهُ في مَكانِهِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.97,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأَت أُمُّهُ الكوبَ النَّظيفَ.",
+   "caption": "رَأَت أُمُّهُ\\Nالكوبَ النَّظيفَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.88,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: اِبتِسامَتُكَ بَيضاءُ اليَومَ.",
+   "caption": "قالَت: اِبتِسامَتُكَ\\Nبَيضاءُ اليَومَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.21,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "اِبتَسَمَ عادِلٌ أَمامَ المِرآةِ.",
+   "caption": "اِبتَسَمَ عادِلٌ\\Nأَمامَ المِرآةِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.46,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في اللَّيلِ فَرَشَ أَسنانَهُ بِدونِ أَن يُذَكِّرَهُ أَحَدٌ.",
+   "caption": "في اللَّيلِ فَرَشَ أَسنانَهُ\\Nبِدونِ أَن يُذَكِّرَهُ أَحَدٌ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 6.73,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قَلَّدَهُ أَخوهُ الصَّغيرُ.",
+   "caption": "قَلَّدَهُ أَخوهُ\\Nالصَّغيرُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.04,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ناما وَأَسنانُهُما نَظيفَةٌ.",
+   "caption": "ناما وَأَسنانُهُما\\Nنَظيفَةٌ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep107_s01.mp3",
+   "audio/ep107_s02.mp3",
+   "audio/ep107_s03.mp3",
+   "audio/ep107_s04.mp3",
+   "audio/ep107_s05.mp3",
+   "audio/ep107_s06.mp3",
+   "audio/ep107_s07.mp3",
+   "audio/ep107_s08.mp3",
+   "audio/ep107_s09.mp3",
+   "audio/ep107_s10.mp3",
+   "audio/ep107_s11.mp3",
+   "audio/ep107_s12.mp3",
+   "audio/ep107_s13.mp3",
+   "audio/ep107_s14.mp3",
+   "audio/ep107_s15.mp3",
+   "audio/ep107_s16.mp3",
+   "audio/ep107_s17.mp3",
+   "audio/ep107_s18.mp3",
+   "audio/ep107_s19.mp3",
+   "audio/ep107_s20.mp3",
+   "audio/ep107_s21.mp3",
+   "audio/ep107_s22.mp3",
+   "audio/ep107_s23.mp3",
+   "audio/ep107_s24.mp3",
+   "audio/ep107_s25.mp3",
+   "audio/ep107_s26.mp3",
+   "audio/ep107_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep115",
+  "slug": "antazir-dawri",
+  "title": "أَنتَظِرُ دَوري",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَدَبِ في الطّابورِ",
+  "moral": "مَن حَفِظَ الدَّورَ حَفِظَ الحَقّ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 106,
+  "title_transition": "cut",
+  "moral_transition": "cut"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.55,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "حَمَلَ عادِلٌ جَرَّتَينِ فارِغَتَينِ إِلى صُنبورِ الماءِ.",
+   "caption": "حَمَلَ عادِلٌ جَرَّتَينِ فارِغَتَينِ إِلى صُنبورِ الماءِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.22,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "وَجَدَ أَمامَ الصُّنبورِ طابورًا طَويلًا مِن الجيرانِ.",
+   "caption": "وَجَدَ أَمامَ الصُّنبورِ طابورًا طَويلًا مِن الجيرانِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 6.66,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "وَقَفَ عادِلٌ في آخِرِ الطّابورِ بِهُدوءٍ.",
+   "caption": "وَقَفَ عادِلٌ في آخِرِ الطّابورِ بِهُدوءٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.17,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "جاءَ وَلَدٌ كَبيرٌ وَدَفَعَ نَفسَهُ إِلى الأَمامِ.",
+   "caption": "جاءَ وَلَدٌ كَبيرٌ وَدَفَعَ نَفسَهُ إِلى الأَمامِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.74,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَ عادِلٌ بِهُدوءٍ: أَنا واقِفٌ هُنا مِن قَليلٍ.",
+   "caption": "قالَ عادِلٌ بِهُدوءٍ: أَنا واقِفٌ هُنا مِن قَليلٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.17,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "قالَ الوَلَدُ: أَنا مُستَعجِلٌ وَأَنتَ صَغيرٌ.",
+   "caption": "قالَ الوَلَدُ: أَنا مُستَعجِلٌ وَأَنتَ صَغيرٌ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.82,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "قالَت عَجوزٌ في الطّابورِ: الطّابورُ لِلجَميعِ يا بُنيَّ.",
+   "caption": "قالَت عَجوزٌ في الطّابورِ: الطّابورُ لِلجَميعِ يا بُنيَّ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.52,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "خَجِلَ الوَلَدُ وَعادَ إِلى آخِرِ الطّابورِ.",
+   "caption": "خَجِلَ الوَلَدُ وَعادَ إِلى آخِرِ الطّابورِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 6.66,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "مالَ عادِلٌ بِجَرَّتِهِ حَتّى امتَلَأَت.",
+   "caption": "مالَ عادِلٌ بِجَرَّتِهِ حَتّى امتَلَأَت."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.82,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "جاءَت العَجوزُ بِدَلوٍ ثَقيلٍ فَما قَدَرَت أَن تَرفَعَهُ.",
+   "caption": "جاءَت العَجوزُ بِدَلوٍ ثَقيلٍ فَما قَدَرَت أَن تَرفَعَهُ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 6.47,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "رَفَعَ عادِلٌ الدَّلوَ وَسَكَبَ لَها.",
+   "caption": "رَفَعَ عادِلٌ الدَّلوَ وَسَكَبَ لَها."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.71,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "قالَت: بارَكَ اللهُ فيكَ يا وَلَدي.",
+   "caption": "قالَت: بارَكَ اللهُ فيكَ يا وَلَدي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.86,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَت: خُذ دَوري فَأَنتَ أَسرَعُ مِنّي.",
+   "caption": "قالَت: خُذ دَوري فَأَنتَ أَسرَعُ مِنّي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.46,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "قالَ عادِلٌ: لا يا خالَتي، دَورُكِ أَوَّلًا.",
+   "caption": "قالَ عادِلٌ: لا يا خالَتي،\\Nدَورُكِ أَوَّلًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 6.42,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "وَقَفَت العَجوزُ تَنتَظِرُ راضِيَةً.",
+   "caption": "وَقَفَت العَجوزُ\\Nتَنتَظِرُ راضِيَةً."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.71,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "جاءَ أَخوهُ الصَّغيرُ يَجري نَحوَ الصُّنبورِ.",
+   "caption": "جاءَ أَخوهُ الصَّغيرُ يَجري نَحوَ الصُّنبورِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.05,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "أَمسَكَ عادِلٌ يَدَهُ وَقالَ: قِف خَلفي.",
+   "caption": "أَمسَكَ عادِلٌ يَدَهُ وَقالَ: قِف خَلفي."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 6.64,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "وَقَفَ الصَّغيرُ خَلفَهُ يَنتَظِرُ بِصَبرٍ.",
+   "caption": "وَقَفَ الصَّغيرُ خَلفَهُ يَنتَظِرُ بِصَبرٍ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 6.35,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "جاءَ رَجُلٌ بِعَرَبَةِ ماءٍ ثَقيلَةٍ.",
+   "caption": "جاءَ رَجُلٌ بِعَرَبَةِ\\Nماءٍ ثَقيلَةٍ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 5.8,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "أَفسَحَ النّاسُ الطَّريقَ لِلعَرَبَةِ.",
+   "caption": "أَفسَحَ النّاسُ\\Nالطَّريقَ لِلعَرَبَةِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.22,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "قالَ عادِلٌ لِأَخيهِ: لِلحَمّالِ دَورٌ كَمان.",
+   "caption": "قالَ عادِلٌ لِأَخيهِ:\\Nلِلحَمّالِ دَورٌ كَمان."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.83,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "كانَ الماءُ يَجيءُ بَطيئًا وَالنّاسُ صابِرونَ.",
+   "caption": "كانَ الماءُ يَجيءُ بَطيئًا وَالنّاسُ صابِرونَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.19,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "مَلَأَ عادِلٌ جَرَّتَهُ الثّانِيَةَ وَشَكَرَ الجيرانَ.",
+   "caption": "مَلَأَ عادِلٌ جَرَّتَهُ الثّانِيَةَ وَشَكَرَ الجيرانَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 6.45,
+   "motion": "out",
+   "transition": "cut",
+   "narration": "حَمَلَ الجَرَّتَينِ إِلى البَيتِ وَاِبتَسَمَ.",
+   "caption": "حَمَلَ الجَرَّتَينِ إِلى البَيتِ وَاِبتَسَمَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.84,
+   "motion": "in",
+   "transition": "cut",
+   "narration": "رَأَتهُ أُمُّهُ فَقالَت: شُكرًا لِأَنَّكَ حَفِظتَ دَورَكَ.",
+   "caption": "رَأَتهُ أُمُّهُ فَقالَت: شُكرًا لِأَنَّكَ حَفِظتَ دَورَكَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 6.9,
+   "motion": "right",
+   "transition": "cut",
+   "narration": "في الغَدِ وَقَفَ أَخوهُ الصَّغيرُ في الطّابورِ وَحدَهُ.",
+   "caption": "في الغَدِ وَقَفَ أَخوهُ الصَّغيرُ في الطّابورِ وَحدَهُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.22,
+   "motion": "left",
+   "transition": "cut",
+   "narration": "قالَ لِأُمِّهِ: أَنا أَنتَظِرُ دَوري مِثلَ عادِلٍ.",
+   "caption": "قالَ لِأُمِّهِ: أَنا أَنتَظِرُ دَوري مِثلَ عادِلٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep115_s01.mp3",
+   "audio/ep115_s02.mp3",
+   "audio/ep115_s03.mp3",
+   "audio/ep115_s04.mp3",
+   "audio/ep115_s05.mp3",
+   "audio/ep115_s06.mp3",
+   "audio/ep115_s07.mp3",
+   "audio/ep115_s08.mp3",
+   "audio/ep115_s09.mp3",
+   "audio/ep115_s10.mp3",
+   "audio/ep115_s11.mp3",
+   "audio/ep115_s12.mp3",
+   "audio/ep115_s13.mp3",
+   "audio/ep115_s14.mp3",
+   "audio/ep115_s15.mp3",
+   "audio/ep115_s16.mp3",
+   "audio/ep115_s17.mp3",
+   "audio/ep115_s18.mp3",
+   "audio/ep115_s19.mp3",
+   "audio/ep115_s20.mp3",
+   "audio/ep115_s21.mp3",
+   "audio/ep115_s22.mp3",
+   "audio/ep115_s23.mp3",
+   "audio/ep115_s24.mp3",
+   "audio/ep115_s25.mp3",
+   "audio/ep115_s26.mp3",
+   "audio/ep115_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  },
+  "speech_total": 112.2,
+  "pad": 2.8231
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

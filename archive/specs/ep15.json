@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep15",
+  "slug": "nakhlat_aljami",
+  "title": "نَخلَةُ الجَميع",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن التَّعاوُن",
+  "moral": "يَدٌ وَحيدَة لا تَحمِل",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في حَقلٍ صَغيرٍ خارِجَ القَريَة، كانَت نَخلَةٌ واحِدَة تَعطَشُ كُلَّ يَوم.",
+   "caption": "في حَقلٍ صَغيرٍ خارِجَ القَريَة،\\Nكانَت نَخلَةٌ واحِدَة تَعطَشُ كُلَّ يَوم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: أَنا سَأَسقي النَّخلَةَ وَحدي.",
+   "caption": "فَقالَ سَليم: أَنا سَأَسقي النَّخلَةَ وَحدي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَمَلَ الدَّلوَ، وَمَشى إِلى النَّخلَة، لَكِنَّ الدَّلوَ كانَ ثَقيلًا.",
+   "caption": "فَحَمَلَ الدَّلوَ، وَمَشى إِلى النَّخلَة،\\Nلَكِنَّ الدَّلوَ كانَ ثَقيلًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسالَ الماءُ عَلى الأَرض، وَلَم يَصِل إِلى النَّخلَة.",
+   "caption": "فَسالَ الماءُ عَلى الأَرض،\\Nوَلَم يَصِل إِلى النَّخلَة."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَلَسَ سَليمٌ عَلى التُّراب، وَقالَ: أَنا لا أَقدِرُ وَحدي.",
+   "caption": "فَجَلَسَ سَليمٌ عَلى التُّراب،\\Nوَقالَ: أَنا لا أَقدِرُ وَحدي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجاءَ صَديقُه كَريمٌ، وَقالَ: أَنا أُساعِدُك.",
+   "caption": "فَجاءَ صَديقُه كَريمٌ،\\Nوَقالَ: أَنا أُساعِدُك."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَمَلَ كَريمٌ الدَّلوَ مِنَ الجِهَةِ الأُخرى.",
+   "caption": "فَحَمَلَ كَريمٌ الدَّلوَ مِنَ الجِهَةِ الأُخرى."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَوَصَلَ الماءُ إِلى جِذعِ النَّخلَة.",
+   "caption": "فَوَصَلَ الماءُ إِلى جِذعِ النَّخلَة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: يَدٌ واحِدَة لا تَحمِلُ، وَلَكِنَّ يَدَينِ تَحمِلان.",
+   "caption": "فَقالَ سَليم: يَدٌ واحِدَة لا تَحمِلُ،\\Nوَلَكِنَّ يَدَينِ تَحمِلان."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي الصَّباح، رَأَيا الجِدارَ الصَّغيرَ حَولَ النَّخلَة قَد سَقَط.",
+   "caption": "وَفي الصَّباح،\\Nرَأَيا الجِدارَ الصَّغيرَ حَولَ النَّخلَة قَد سَقَط."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: بِدونِ جِدار، يَذهَبُ الماءُ بَعيدًا.",
+   "caption": "فَقالَ كَريم: بِدونِ جِدار،\\Nيَذهَبُ الماءُ بَعيدًا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَمَعا حِجارَةً مِنَ الحَقل، وَوَضَعاها صَفًّا.",
+   "caption": "فَجَمَعا حِجارَةً مِنَ الحَقل،\\Nوَوَضَعاها صَفًّا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: الحَجَرُ ثَقيل، أَنا تَعِبتُ.",
+   "caption": "فَقالَ سَليم: الحَجَرُ ثَقيل،\\Nأَنا تَعِبتُ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ كَريم: خُذ نَفَسًا، وَنَعمَل مَعًا.",
+   "caption": "فَقالَ كَريم: خُذ نَفَسًا،\\Nوَنَعمَل مَعًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَمَلَ الاثنانِ حَجَرًا كَبيرًا، خُطوَةً خُطوَة.",
+   "caption": "فَحَمَلَ الاثنانِ حَجَرًا كَبيرًا،\\Nخُطوَةً خُطوَة."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسَقَطَ الحَجَرُ مَرَّةً، فَضَحِكا، ثُمَّ رَفَعاهُ مَرَّةً أُخرى.",
+   "caption": "فَسَقَطَ الحَجَرُ مَرَّةً، فَضَحِكا،\\Nثُمَّ رَفَعاهُ مَرَّةً أُخرى."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَاكتَمَلَ الجِدارُ قَبلَ الظُّهر.",
+   "caption": "فَاكتَمَلَ الجِدارُ قَبلَ الظُّهر."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجاءَت أُمُّ سَليم وَمَعَها إِبريقُ شايٍ بارِد.",
+   "caption": "فَجاءَت أُمُّ سَليم وَمَعَها إِبريقُ شايٍ بارِد."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَشَرِبا، وَجَلَسا تَحتَ النَّخلَة يَستَريحان.",
+   "caption": "فَشَرِبا،\\Nوَجَلَسا تَحتَ النَّخلَة يَستَريحان."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الأُمُّ: مَن يَعمَل وَحدَه يَتعَب، وَمَن يَعمَل مَعَ أَخيهِ يَفرَح.",
+   "caption": "فَقالَتِ الأُمُّ: مَن يَعمَل وَحدَه يَتعَب،\\Nوَمَن يَعمَل مَعَ أَخيهِ يَفرَح."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَبَعدَ أُسبوع، صارَ الماءُ يَصِلُ إِلى النَّخلَة كُلَّ يَوم.",
+   "caption": "وَبَعدَ أُسبوع،\\Nصارَ الماءُ يَصِلُ إِلى النَّخلَة كُلَّ يَوم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَطَلَعَ عَلى النَّخلَةِ عُنقودٌ صَغيرٌ أَخضَر.",
+   "caption": "فَطَلَعَ عَلى النَّخلَةِ عُنقودٌ صَغيرٌ أَخضَر."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: هَذَا عَمَلُنا، لَيسَ عَمَلَ واحِدٍ مِنّا.",
+   "caption": "فَقالَ كَريم: هَذَا عَمَلُنا،\\Nلَيسَ عَمَلَ واحِدٍ مِنّا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: كُلُّ يَدٍ بَنَت حَجَرًا، وَالحَجَرُ بَنى النَّخلَة.",
+   "caption": "فَقالَ سَليم: كُلُّ يَدٍ بَنَت حَجَرًا،\\Nوَالحَجَرُ بَنى النَّخلَة."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجاءَ أَولادُ الحَيِّ لِيَروا العُنقودَ الصَّغير.",
+   "caption": "فَجاءَ أَولادُ الحَيِّ لِيَروا العُنقودَ الصَّغير."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالوا: نَحنُ أَيضًا نُريدُ أَن نُساعِد.",
+   "caption": "فَقالوا: نَحنُ أَيضًا نُريدُ أَن نُساعِد."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمِن يَومِها، صارَ كُلُّ وَلَدٍ يَسقي نَخلَةً، وَالنَّخلُ كَثُرَ في القَريَة.",
+   "caption": "فَمِن يَومِها، صارَ كُلُّ وَلَدٍ يَسقي نَخلَةً،\\Nوَالنَّخلُ كَثُرَ في القَريَة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep15_s01.mp3",
+   "audio/ep15_s02.mp3",
+   "audio/ep15_s03.mp3",
+   "audio/ep15_s04.mp3",
+   "audio/ep15_s05.mp3",
+   "audio/ep15_s06.mp3",
+   "audio/ep15_s07.mp3",
+   "audio/ep15_s08.mp3",
+   "audio/ep15_s09.mp3",
+   "audio/ep15_s10.mp3",
+   "audio/ep15_s11.mp3",
+   "audio/ep15_s12.mp3",
+   "audio/ep15_s13.mp3",
+   "audio/ep15_s14.mp3",
+   "audio/ep15_s15.mp3",
+   "audio/ep15_s16.mp3",
+   "audio/ep15_s17.mp3",
+   "audio/ep15_s18.mp3",
+   "audio/ep15_s19.mp3",
+   "audio/ep15_s20.mp3",
+   "audio/ep15_s21.mp3",
+   "audio/ep15_s22.mp3",
+   "audio/ep15_s23.mp3",
+   "audio/ep15_s24.mp3",
+   "audio/ep15_s25.mp3",
+   "audio/ep15_s26.mp3",
+   "audio/ep15_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

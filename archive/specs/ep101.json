@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep101",
+  "slug": "uhafiz-ala-kitabi",
+  "title": "أُحافِظُ عَلى كِتابي",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانَةِ في الكِتاب",
+  "moral": "مَن حَفِظَ كِتابَهُ حَفِظَ عِلمَهُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 89
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.28,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَجَعَ عادِلٌ مِنَ المَدرَسَةِ وَالكِتابُ في يَدِهِ.",
+   "caption": "رَجَعَ عادِلٌ مِنَ المَدرَسَةِ\\Nوَالكِتابُ في يَدِهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.53,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَمى الحَقيبَةَ وَالكِتابَ عَلى السَّريرِ.",
+   "caption": "رَمى الحَقيبَةَ\\Nوَالكِتابَ عَلى السَّريرِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.87,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "خَرَجَ يَلعَبُ وَتَرَكَ الكِتابَ مَفتوحًا.",
+   "caption": "خَرَجَ يَلعَبُ وَتَرَكَ\\Nالكِتابَ مَفتوحًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.24,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ أَرادَ أَن يَقرَأَ الدَّرسَ.",
+   "caption": "في المَغرِبِ أَرادَ\\Nأَن يَقرَأَ الدَّرسَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.11,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بَحَثَ عَنِ الكِتابِ فَوَجَدَ صَفحَةً مُمَزَّقَةً.",
+   "caption": "بَحَثَ عَنِ الكِتابِ\\Nفَوَجَدَ صَفحَةً مُمَزَّقَةً."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.1,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأَت أُمُّهُ الصَّفحَةَ المُمَزَّقَةَ.",
+   "caption": "رَأَت أُمُّهُ الصَّفحَةَ\\Nالمُمَزَّقَةَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.84,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: الكِتابُ أَمانَةٌ في يَدِكَ.",
+   "caption": "قالَت: الكِتابُ\\Nأَمانَةٌ في يَدِكَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.51,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَزِنَ عادِلٌ وَنَظَرَ إِلى الصَّفحَةِ.",
+   "caption": "حَزِنَ عادِلٌ وَنَظَرَ\\Nإِلى الصَّفحَةِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.34,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "طَلَبَ مِن أُختِهِ شَريطًا لَاصِقًا.",
+   "caption": "طَلَبَ مِن أُختِهِ\\Nشَريطًا لَاصِقًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.48,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَصَقَ الصَّفحَةَ بِهُدوءٍ وَعِنايَةٍ.",
+   "caption": "لَصَقَ الصَّفحَةَ\\Nبِهُدوءٍ وَعِنايَةٍ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.41,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَغلَقَ الكِتابَ وَوَضَعَهُ عَلى الرَّفِّ.",
+   "caption": "أَغلَقَ الكِتابَ\\Nوَوَضَعَهُ عَلى الرَّفِّ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.39,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ طَلَبَتِ المُعَلِّمَةُ الكِتابَ.",
+   "caption": "في الغَدِ طَلَبَتِ\\Nالمُعَلِّمَةُ الكِتابَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.35,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ناوَلَها عادِلٌ الكِتابَ وَالصَّفحَةُ مَلصوقَةٌ.",
+   "caption": "ناوَلَها عادِلٌ الكِتابَ\\Nوَالصَّفحَةُ مَلصوقَةٌ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.34,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأَتِ المُعَلِّمَةُ الشَّريطَ اللَّاصِقَ.",
+   "caption": "رَأَتِ المُعَلِّمَةُ\\Nالشَّريطَ اللَّاصِقَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.48,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: مَن أَصلَحَ هٰذِهِ الصَّفحَةَ؟",
+   "caption": "قالَت: مَن أَصلَحَ\\Nهٰذِهِ الصَّفحَةَ؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا، وَأَنا الَّذي مَزَّقتُها.",
+   "caption": "قالَ عادِلٌ: أَنا، وَأَنا\\Nالَّذي مَزَّقتُها."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.06,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: الإِصلاحُ أَفضَلُ مِنَ الإِخفاءِ.",
+   "caption": "قالَت: الإِصلاحُ\\Nأَفضَلُ مِنَ الإِخفاءِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.72,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّفِّ كِتابُ وَلَدٍ آخَرُ مُمَزَّقٌ.",
+   "caption": "في الصَّفِّ كِتابُ\\Nوَلَدٍ آخَرُ مُمَزَّقٌ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.56,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَلَّمَهُ عادِلٌ كَيفَ يَلصَقُ الصَّفحَةَ.",
+   "caption": "عَلَّمَهُ عادِلٌ كَيفَ\\Nيَلصَقُ الصَّفحَةَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 6.91,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعا الكِتابَينِ في الخِزانَةِ.",
+   "caption": "وَضَعا الكِتابَينِ\\Nفي الخِزانَةِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.27,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في البَيتِ صَنَعَ غِلافًا مِن وَرَقٍ.",
+   "caption": "في البَيتِ صَنَعَ\\Nغِلافًا مِن وَرَقٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.24,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأَت أُمُّهُ الغِلافَ فَابتَسَمَت.",
+   "caption": "رَأَت أُمُّهُ الغِلافَ\\Nفَابتَسَمَت."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.56,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: كِتابُكَ صارَ كَالجَديدِ.",
+   "caption": "قالَت: كِتابُكَ\\Nصارَ كَالجَديدِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.36,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَهُ عَلى الرَّفِّ بِجانِبِ الكُتُبِ.",
+   "caption": "وَضَعَهُ عَلى الرَّفِّ\\Nبِجانِبِ الكُتُبِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.15,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ أَخوهُ الصَّغيرُ كِتابًا.",
+   "caption": "أَخَذَ أَخوهُ\\Nالصَّغيرُ كِتابًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.6,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ لَهُ عادِلٌ: أَمسِكهُ بِيَدَيكَ.",
+   "caption": "قالَ لَهُ عادِلٌ: أَمسِكهُ\\Nبِيَدَيكَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.56,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في المَساءِ كانَ الرَّفُّ مُرَتَّبًا وَالكُتُبُ سَليمَةً.",
+   "caption": "في المَساءِ كانَ الرَّفُّ\\Nمُرَتَّبًا وَالكُتُبُ سَليمَةً."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep101_s01.mp3",
+   "audio/ep101_s02.mp3",
+   "audio/ep101_s03.mp3",
+   "audio/ep101_s04.mp3",
+   "audio/ep101_s05.mp3",
+   "audio/ep101_s06.mp3",
+   "audio/ep101_s07.mp3",
+   "audio/ep101_s08.mp3",
+   "audio/ep101_s09.mp3",
+   "audio/ep101_s10.mp3",
+   "audio/ep101_s11.mp3",
+   "audio/ep101_s12.mp3",
+   "audio/ep101_s13.mp3",
+   "audio/ep101_s14.mp3",
+   "audio/ep101_s15.mp3",
+   "audio/ep101_s16.mp3",
+   "audio/ep101_s17.mp3",
+   "audio/ep101_s18.mp3",
+   "audio/ep101_s19.mp3",
+   "audio/ep101_s20.mp3",
+   "audio/ep101_s21.mp3",
+   "audio/ep101_s22.mp3",
+   "audio/ep101_s23.mp3",
+   "audio/ep101_s24.mp3",
+   "audio/ep101_s25.mp3",
+   "audio/ep101_s26.mp3",
+   "audio/ep101_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}
