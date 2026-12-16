@@ -189,6 +189,23 @@ for _page in ('religious/index.html',):
     if _page == 'religious/index.html':
         _rel = _cards
 
+# Structure gate: a card whose cover is not wrapped in .shot leaves the play button
+# anchored to the whole figure, so it lands on the download link. Every card must
+# carry exactly one figure, one .shot, one cover image and one play button, and the
+# counter must equal the card count. Any difference fails the build.
+for _page in ('religious/index.html',):
+    _t = (_ROOT / _page).read_text()
+    _cards = len(_re.findall(r'<section class="ep"', _t))
+    _n = {'shot': _t.count('<div class="shot">'),
+          'figure': _t.count('<figure class="epfig">'),
+          'cover': len(_re.findall(r'class="epimg"', _t)),
+          'play': len(_re.findall(r'<button class="play"', _t))}
+    _bad = {k: v for k, v in _n.items() if v != _cards}
+    if _bad:
+        sys.exit('FAIL %s: %d cards but %r - refusing this build' % (_page, _cards, _bad))
+    print('structure check:', _cards, 'cards =', _n['shot'], 'shot =', _n['figure'],
+          'figure =', _n['cover'], 'cover =', _n['play'], 'play', flush=True)
+
 # Gate: read what was just written, byte by byte, and refuse the build if the
 # document is not closed or the player script is not at its end.
 _last = _pg.read_text()[-100:]
