@@ -82,21 +82,36 @@
   /* ---------- عدّاد الأقسام في الصفحة الرئيسية ---------- */
   var secRows = Array.prototype.slice.call(document.querySelectorAll('.sec[data-count-from]'));
   if (secRows.length) {
-    secRows.forEach(function (row) {
+    function fill(row, n, unit) {
+      var badge = row.querySelector('.cnt');
+      if (!badge) return;
+      if (!n) { badge.hidden = true; return; }
+      badge.textContent = toAr(n) + ' ' + (unit || row.getAttribute('data-unit') || '');
+      badge.hidden = false;
+    }
+    function slowFill(row) {
       var url = row.getAttribute('data-count-from');
       var sel = row.getAttribute('data-sel') || 'article.card';
-      var unit = row.getAttribute('data-unit') || '';
-      var badge = row.querySelector('.cnt');
       fetch(url, { credentials: 'same-origin' }).then(function (r) {
         if (!r.ok) throw new Error('bad');
         return r.text();
       }).then(function (text) {
         var doc = new DOMParser().parseFromString(text, 'text/html');
-        var n = doc.querySelectorAll(sel).length;
-        if (!n) return;
-        badge.textContent = toAr(n) + ' ' + unit;
-        badge.hidden = false;
-      }).catch(function () { badge.hidden = true; });
+        fill(row, doc.querySelectorAll(sel).length, row.getAttribute('data-unit'));
+      }).catch(function () { fill(row, 0); });
+    }
+    fetch('/video-library/counts.json', { credentials: 'same-origin' }).then(function (r) {
+      if (!r.ok) throw new Error('no counts');
+      return r.json();
+    }).then(function (counts) {
+      secRows.forEach(function (row) {
+        var path = row.getAttribute('data-count-from').split('/video-library/')[1] || '';
+        var c = counts[path];
+        if (c && c.n) fill(row, c.n, c.unit);
+        else slowFill(row);
+      });
+    }).catch(function () {
+      secRows.forEach(slowFill);
     });
   }
 
