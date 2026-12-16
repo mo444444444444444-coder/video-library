@@ -158,6 +158,27 @@ if bad or len(set(w_ids)) != len(w_ids) or len(written) != len(uniq):
 # number that drifts from the cards is a build failure, not a warning.
 import re as _re
 _ROOT = Path(__file__).resolve().parents[1]
+
+# A page written as head + sections with the tail forgotten loads with a dead
+# play button: the card renders, the download works, and ▶ does nothing. The
+# writer therefore writes the ending itself on every build, then refuses to
+# finish unless the file really ends as a closed document with the player.
+_TAIL = ('</main></body></html>\n'
+         '<script src="/video-library/assets/lib.js" defer></script>\n')
+_pg = _ROOT / 'religious/index.html'
+_t = _pg.read_text()
+_i = _t.find('<main class="list" id="grid">')
+if _i < 0:
+    sys.exit('FAIL religious/index.html has no grid marker: refusing this build')
+_head, _body = _t[:_i], _t[_i:]
+for _frag in ('</main>', '</body>', '</html>',
+              '<script src="/video-library/assets/lib.js" defer></script>'):
+    _body = _body.replace(_frag, '')
+_fixed = _head + _body.rstrip() + '\n' + _TAIL
+if _fixed != _t:
+    _pg.write_text(_fixed)
+    print('page tail restored on religious/index.html', flush=True)
+
 for _page in ('religious/index.html',):
     _t = (_ROOT / _page).read_text()
     _cards = len(_re.findall(r'<section class="ep"', _t))
@@ -167,6 +188,17 @@ for _page in ('religious/index.html',):
     print('page counter check', _page, _cards, 'cards OK')
     if _page == 'religious/index.html':
         _rel = _cards
+
+# Gate: read what was just written, byte by byte, and refuse the build if the
+# document is not closed or the player script is not at its end.
+_last = _pg.read_text()[-100:]
+if '</html>' not in _last:
+    sys.exit('FAIL religious/index.html does not end with </html>; last 100 bytes: %r'
+             ' - refusing this build' % _last)
+if '<script' not in _pg.read_text()[-400:]:
+    sys.exit('FAIL religious/index.html does not load the player script near its end'
+             ' - refusing this build')
+print('page ending check: </html> at the end, player script present', flush=True)
 # keep the manifest counters honest on every build
 _before = {r['id'] for r in M['items']}
 M['count'] = len(items)
