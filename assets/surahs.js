@@ -158,11 +158,14 @@
       } else {
         var list = active === -1 ? unknown : groups[active];
         cards.forEach(function (el) { el.classList.add('hide'); });
-        list.slice().sort(function (a, b) {
+        var sorted = list.slice().sort(function (a, b) {
           var x = a.__a === null ? 1e9 : a.__a, y = b.__a === null ? 1e9 : b.__a;
           return x !== y ? x - y : a.__i - b.__i;
-        }).forEach(function (el) { el.classList.remove('hide'); });
-        shown = list.length;
+        });
+        var frag = document.createDocumentFragment();
+        sorted.forEach(function (el) { el.classList.remove('hide'); frag.appendChild(el); });
+        grid.appendChild(frag);
+        shown = sorted.length;
       }
       var more = document.getElementById('more');
       if (more) more.classList.toggle('hide', active !== null);
