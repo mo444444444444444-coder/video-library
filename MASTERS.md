@@ -1,0 +1,131 @@
+# MASTERS - cartoon-a (kz)
+
+فهرس الماسترات المنشورة. المصدر: `library/sections/cartoon-a.json` (118 صف) + أصول ريل `cartoon-2`.
+قاعدة (main, 16 Dec): **أي ماستر منشور ميتكتبش فوقه** — النسخة القديمة تتحفظ باسم `_OLD_published_...` قبل أي إعادة بناء.
+
+| # | slug | الحجم (بايت) | المدة (ث) | الأصل في الريل |
+|---|---|---|---|---|
+| 1 | `kz-ep05-alrahma-la-tadii-r16` | 32,985,816 | 216.6 | `kz-ep05-alrahma-la-tadii-r16.mp4` |
+| 2 | `kz-ep06-alwaqt-la-yaud-r13` | 33,852,473 | 219.0 | `kz-ep06-alwaqt-la-yaud-r13.mp4` |
+| 3 | `kz-ep08-alkanz-r3` | 32,312,336 | 215.7 | `kz-ep08-alkanz-r3.mp4` |
+| 4 | `kz-ep09-alyadan-alnazifatan-r3` | 32,340,923 | 215.8 | `kz-ep09-alyadan-alnazifatan-r3.mp4` |
+| 5 | `kz-ep10-alkurah-wa-amm-hasan-r7` | 32,534,420 | 215.8 | `kz-ep10-alkurah-wa-amm-hasan-r7.mp4` |
+| 6 | `kz-ep100-aabur-alsharee-biaman_v2` | 32,090,342 | 216.8 | `kz-ep100-aabur-alsharee-biaman_v2.mp4` |
+| 7 | `kz-ep101-uhafiz-ala-kitabi` | 29,977,988 | 200.2 | `kz-ep101-uhafiz-ala-kitabi.mp4` |
+| 8 | `kz-ep102-adab-alta3am` | 29,889,360 | 200.2 | `kz-ep102-adab-alta3am.mp4` |
+| 9 | `kz-ep103-nazafat-alhayy` | 29,969,038 | 200.3 | `kz-ep103-nazafat-alhayy.mp4` |
+| 10 | `kz-ep104-huduu-allayl` | 29,998,958 | 200.0 | `kz-ep104-huduu-allayl.mp4` |
+| 11 | `kz-ep105-ihfaz-aynayk` | 29,720,416 | 200.2 | `kz-ep105-ihfaz-aynayk.mp4` |
+| 12 | `kz-ep106-alhasad-ma3an` | 29,801,255 | 200.1 | `kz-ep106-alhasad-ma3an.mp4` |
+| 13 | `kz-ep107-uhafiz-ala-asnani` | 29,856,056 | 200.2 | `kz-ep107-uhafiz-ala-asnani.mp4` |
+| 14 | `kz-ep108-la-nudee-alkhubz` | 29,386,222 | 200.2 | `kz-ep108-la-nudee-alkhubz.mp4` |
+| 15 | `kz-ep109-usa3id-filmatbakh` | 30,314,082 | 200.2 | `kz-ep109-usa3id-filmatbakh.mp4` |
+| 16 | `kz-ep11-alwalad-allathi-qal-alhaqiqah-r3` | 32,276,564 | 215.8 | `kz-ep11-alwalad-allathi-qal-alhaqiqah-r3.mp4` |
+| 17 | `kz-ep110-adab-ziyarat-almareed` | 29,680,550 | 200.25 | `kz-ep110-adab-ziyarat-almareed.mp4` |
+| 18 | `kz-ep111-la-nusrif-filmaa` | 29,811,371 | 200.1 | `kz-ep111-la-nusrif-filmaa.mp4` |
+| 19 | `kz-ep112-awaffir-min-masroofi` | 29,387,928 | 200.1 | `kz-ep112-awaffir-min-masroofi.mp4` |
+| 20 | `kz-ep113-la-atakallam-an-ahad-bisoo` | 29,672,457 | 200.2 | `kz-ep113-la-atakallam-an-ahad-bisoo.mp4` |
+| 21 | `kz-ep114-la-aftah-albab-lighareeb` | 32,195,757 | 217.0 | `kz-ep114-la-aftah-albab-lighareeb.mp4` |
+| 22 | `kz-ep115-antazir-dawri` | 29,729,738 | 199.5 | `kz-ep115-antazir-dawri.mp4` |
+| 23 | `kz-ep116-usharik-luabi` | 29,715,086 | 200.0 | `kz-ep116-usharik-luabi.mp4` |
+| 24 | `kz-ep118-altibba-tamshi` | 31,773,785 | 200.1 | `kz-ep118-altibba-tamshi.mp4` |
+| 25 | `kz-ep119-ashrah-aldarsa` | 35,613,581 | 200.0 | `kz-ep119-ashrah-aldarsa.mp4` |
+| 26 | `kz-ep12-haql-salim-r4` | 32,390,650 | 215.8 | `kz-ep12-haql-salim-r4.mp4` |
+| 27 | `kz-ep120-astadhin-qabla-an-usawwir` | 28,901,561 | 176.0 | `kz-ep120-astadhin-qabla-an-usawwir.mp4` |
+| 28 | `kz-ep121-aqra-alrisala` | 26,982,760 | 176.0 | `kz-ep121-aqra-alrisala.mp4` |
+| 29 | `kz-ep122-ihfaz-sirr-sadiqi` | 31,583,837 | 176.2 | `kz-ep122-ihfaz-sirr-sadiqi.mp4` |
+| 30 | `kz-ep123-alamanah-kanz` | 28,950,081 | 171.1 | `kz-ep123-alamanah-kanz.mp4` |
+| 31 | `kz-ep125-la-asbah-wahdi` | 29,506,204 | 169.1 | `kz-ep125-la-asbah-wahdi.mp4` |
+| 32 | `kz-ep13-alraghif-almukhtalif-r4` | 32,457,824 | 215.8 | `kz-ep13-alraghif-almukhtalif-r4.mp4` |
+| 33 | `kz-ep14-alkis-allathi-wajadtuh-r3` | 32,719,405 | 215.8 | `kz-ep14-alkis-allathi-wajadtuh-r3.mp4` |
+| 34 | `kz-ep15-nakhlat-aljami-r4` | 32,351,236 | 215.8 | `kz-ep15-nakhlat-aljami-r4.mp4` |
+| 35 | `kz-ep16-alfanos-fi-allayl-r3` | 32,318,248 | 215.8 | `kz-ep16-alfanos-fi-allayl-r3.mp4` |
+| 36 | `kz-ep17-asafir-alshita-r3` | 32,603,831 | 215.8 | `kz-ep17-asafir-alshita-r3.mp4` |
+| 37 | `kz-ep18-qidr-alsabr-r3` | 32,340,902 | 215.8 | `kz-ep18-qidr-alsabr-r3.mp4` |
+| 38 | `kz-ep19-bab-alilm-r3` | 32,512,192 | 215.8 | `kz-ep19-bab-alilm-r3.mp4` |
+| 39 | `kz-ep20-ajaruna-walmayh-r3` | 32,490,335 | 215.8 | `kz-ep20-ajaruna-walmayh-r3.mp4` |
+| 40 | `kz-ep21-shajarat-alimun-r3` | 32,415,996 | 215.8 | `kz-ep21-shajarat-alimun-r3.mp4` |
+| 41 | `kz-ep22-zill-alam-r2` | 32,438,909 | 215.8 | `kz-ep22-zill-alam-r2.mp4` |
+| 42 | `kz-ep23-aljisr-alkhashabi-r2` | 32,661,714 | 215.8 | `kz-ep23-aljisr-alkhashabi-r2.mp4` |
+| 43 | `kz-ep24-waad-salim-v2-r2` | 32,438,817 | 215.8 | `kz-ep24-waad-salim-v2-r2.mp4` |
+| 44 | `kz-ep25-sullam-rasheed-r5` | 32,966,970 | 215.7 | `kz-ep25-sullam-rasheed-r5.mp4` |
+| 45 | `kz-ep26-qindil-alhay-r4` | 32,553,333 | 215.8 | `kz-ep26-qindil-alhay-r4.mp4` |
+| 46 | `kz-ep27-bir-alhay-r3` | 32,557,190 | 215.8 | `kz-ep27-bir-alhay-r3.mp4` |
+| 47 | `kz-ep28-khubz-alfajr-r7` | 32,767,665 | 215.8 | `kz-ep28-khubz-alfajr-r7.mp4` |
+| 48 | `kz-ep29-aljarra-walajala-r10` | 32,692,895 | 215.8 | `kz-ep29-aljarra-walajala-r10.mp4` |
+| 49 | `kz-ep30-almizan-aladl` | 32,775,143 | 216.3 | `kz-ep30-almizan-aladl.mp4` |
+| 50 | `kz-ep31-alzuhur-alladhi-istarhna-r2` | 32,807,537 | 216.5 | `kz-ep31-alzuhur-alladhi-istarhna-r2.mp4` |
+| 51 | `kz-ep32-alshama-allati-shareknaha-r2` | 32,744,197 | 216.2 | `kz-ep32-alshama-allati-shareknaha-r2.mp4` |
+| 52 | `kz-ep33-bayt-annaml-almuhaddam-r2` | 31,940,142 | 210.3 | `kz-ep33-bayt-annaml-almuhaddam-r2.mp4` |
+| 53 | `kz-ep34-altariq-alladhi-aslahahu-alhay` | 30,612,666 | 202.3 | `kz-ep34-altariq-alladhi-aslahahu-alhay.mp4` |
+| 54 | `kz-ep35-sadiq-almatar-r2` | 30,271,764 | 200.3 | `kz-ep35-sadiq-almatar-r2.mp4` |
+| 55 | `kz-ep36-almiftah-alsaghir-r2` | 30,695,009 | 201.5 | `kz-ep36-almiftah-alsaghir-r2.mp4` |
+| 56 | `kz-ep37-khubz-liljami-r2` | 30,214,131 | 200.2 | `kz-ep37-khubz-liljami-r2.mp4` |
+| 57 | `kz-ep38-alzill-alladhi-sanahnah` | 29,840,275 | 198.7 | `kz-ep38-alzill-alladhi-sanahnah.mp4` |
+| 58 | `kz-ep39-alkitab-alladhi-aadtuh-r2` | 30,531,442 | 200.5 | `kz-ep39-alkitab-alladhi-aadtuh-r2.mp4` |
+| 59 | `kz-ep40-alsabr-yunbit-r2` | 29,804,560 | 199.0 | `kz-ep40-alsabr-yunbit-r2.mp4` |
+| 60 | `kz-ep41-ashkur-ma-indy` | 29,955,653 | 198.3 | `kz-ep41-ashkur-ma-indy.mp4` |
+| 61 | `kz-ep42-naoud-asadqaa` | 29,794,168 | 198.0 | `kz-ep42-naoud-asadqaa.mp4` |
+| 62 | `kz-ep43-uhawil-marratan-ukhra` | 30,173,549 | 199.0 | `kz-ep43-uhawil-marratan-ukhra.mp4` |
+| 63 | `kz-ep44-asal-iza-lam-aarif` | 29,946,113 | 198.4 | `kz-ep44-asal-iza-lam-aarif.mp4` |
+| 64 | `kz-ep45-alwaqt-la-yantazir` | 30,734,523 | 203.7 | `kz-ep45-alwaqt-la-yantazir.mp4` |
+| 65 | `kz-ep46-aatadhir-hina-ukhti` | 30,149,536 | 200.0 | `kz-ep46-aatadhir-hina-ukhti.mp4` |
+| 66 | `kz-ep47-amanat-alsunduq` | 30,542,462 | 203.5 | `kz-ep47-amanat-alsunduq.mp4` |
+| 67 | `kz-ep48-usaid-fi-albeit` | 30,386,752 | 201.5 | `kz-ep48-usaid-fi-albeit.mp4` |
+| 68 | `kz-ep49-la-ahkum-qabla-an-aarif` | 30,937,173 | 202.5 | `kz-ep49-la-ahkum-qabla-an-aarif.mp4` |
+| 69 | `kz-ep50-alrifq-bilhayawan` | 30,596,464 | 202.0 | `kz-ep50-alrifq-bilhayawan.mp4` |
+| 70 | `kz-ep51-alsidq-filbay` | 30,765,650 | 201.7 | `kz-ep51-alsidq-filbay.mp4` |
+| 71 | `kz-ep52-altaghallub-alalghadab` | 30,367,026 | 200.8 | `kz-ep52-altaghallub-alalghadab.mp4` |
+| 72 | `kz-ep53-ihtiram-almualim` | 30,523,918 | 200.0 | `kz-ep53-ihtiram-almualim.mp4` |
+| 73 | `kz-ep54-alnazafa-fi-makanina` | 30,527,217 | 199.4 | `kz-ep54-alnazafa-fi-makanina.mp4` |
+| 74 | `kz-ep55-birr-alwalidayn` | 30,891,956 | 202.9 | `kz-ep55-birr-alwalidayn.mp4` |
+| 75 | `kz-ep56-altawun-qutwat-alqalb` | 30,600,171 | 203.1 | `kz-ep56-altawun-qutwat-alqalb.mp4` |
+| 76 | `kz-ep57-alsabr-wa-almuhawala` | 31,519,822 | 206.5 | `kz-ep57-alsabr-wa-almuhawala.mp4` |
+| 77 | `kz-ep58-adab-altaam-wa-adam-alisraf` | 30,347,289 | 202.2 | `kz-ep58-adab-altaam-wa-adam-alisraf.mp4` |
+| 78 | `kz-ep59-silat-alrahim-wa-ziyarat-almareed` | 30,161,332 | 201.9 | `kz-ep59-silat-alrahim-wa-ziyarat-almareed.mp4` |
+| 79 | `kz-ep60-alistidhan-qabla-aldkhoul-r2` | 30,395,765 | 201.6 | `kz-ep60-alistidhan-qabla-aldkhoul-r2.mp4` |
+| 80 | `kz-ep61-alrifq-bil-asghar` | 29,811,292 | 201.7 | `kz-ep61-alrifq-bil-asghar.mp4` |
+| 81 | `kz-ep62-alshukr-ala-alnima` | 30,394,353 | 200.8 | `kz-ep62-alshukr-ala-alnima.mp4` |
+| 82 | `kz-ep63-almuhafaza-ala-almiah` | 30,099,388 | 202.8 | `kz-ep63-almuhafaza-ala-almiah.mp4` |
+| 83 | `kz-ep64-la-naskhar-min-ahad` | 30,964,085 | 205.9 | `kz-ep64-la-naskhar-min-ahad.mp4` |
+| 84 | `kz-ep65-musaadat-alkabir` | 30,217,650 | 203.5 | `kz-ep65-musaadat-alkabir.mp4` |
+| 85 | `kz-ep66-alitiraf-bilkhata` | 31,115,326 | 206.5 | `kz-ep66-alitiraf-bilkhata.mp4` |
+| 86 | `kz-ep67-tartib-alashia` | 30,413,566 | 203.5 | `kz-ep67-tartib-alashia.mp4` |
+| 87 | `kz-ep68-la-nudee-alkahraba` | 31,621,220 | 208.0 | `kz-ep68-la-nudee-alkahraba.mp4` |
+| 88 | `kz-ep69-alssamt-indama-yatakallam` | 30,698,800 | 206.4 | `kz-ep69-alssamt-indama-yatakallam.mp4` |
+| 89 | `kz-ep70-alssidq-ma3a-aljar` | 30,237,357 | 201.5 | `kz-ep70-alssidq-ma3a-aljar.mp4` |
+| 90 | `kz-ep71-alhifaz-ala-alwaqt` | 29,521,704 | 200.1 | `kz-ep71-alhifaz-ala-alwaqt.mp4` |
+| 91 | `kz-ep72-musa3adat-alkabir` | 30,804,620 | 204.7 | `kz-ep72-musa3adat-alkabir.mp4` |
+| 92 | `kz-ep73-aliqtisad-filmaa` | 29,294,355 | 199.4 | `kz-ep73-aliqtisad-filmaa.mp4` |
+| 93 | `kz-ep74-alrifq-bilhayawan` | 29,644,784 | 197.5 | `kz-ep74-alrifq-bilhayawan.mp4` |
+| 94 | `kz-ep75-taqdim-alawn-liljar` | 29,003,505 | 195.6 | `kz-ep75-taqdim-alawn-liljar.mp4` |
+| 95 | `kz-ep76-alitidhar-ind-alkhata` | 30,295,582 | 201.2 | `kz-ep76-alitidhar-ind-alkhata.mp4` |
+| 96 | `kz-ep77-birr-alwalidayn` | 30,557,486 | 205.0 | `kz-ep77-birr-alwalidayn.mp4` |
+| 97 | `kz-ep78-husn-alsann` | 30,090,825 | 201.3 | `kz-ep78-husn-alsann.mp4` |
+| 98 | `kz-ep79-annazafa-minaliman` | 30,129,059 | 203.2 | `kz-ep79-annazafa-minaliman.mp4` |
+| 99 | `kz-ep80-alssidq-filklam` | 30,550,964 | 204.7 | `kz-ep80-alssidq-filklam.mp4` |
+| 100 | `kz-ep81-al3amal-biiqtan` | 30,344,325 | 203.8 | `kz-ep81-al3amal-biiqtan.mp4` |
+| 101 | `kz-ep82-alshukr-alan3iam` | 30,334,546 | 203.8 | `kz-ep82-alshukr-alan3iam.mp4` |
+| 102 | `kz-ep83-alijtihad-filtalab` | 29,926,724 | 198.8 | `kz-ep83-alijtihad-filtalab.mp4` |
+| 103 | `kz-ep84-alamanah-filwadia` | 29,783,459 | 198.9 | `kz-ep84-alamanah-filwadia.mp4` |
+| 104 | `kz-ep85-qatratun-tuhsab` | 29,956,286 | 198.3 | `kz-ep85-qatratun-tuhsab.mp4` |
+| 105 | `kz-ep86-alwaad-dayn` | 30,076,032 | 200.8 | `kz-ep86-alwaad-dayn.mp4` |
+| 106 | `kz-ep87-kalima-jariha` | 29,896,470 | 200.2 | `kz-ep87-kalima-jariha.mp4` |
+| 107 | `kz-ep88-kull-shay-fi-makanih` | 29,990,719 | 200.1 | `kz-ep88-kull-shay-fi-makanih.mp4` |
+| 108 | `kz-ep89-adab-almascid` | 29,669,877 | 200.1 | `kz-ep89-adab-almascid.mp4` |
+| 109 | `kz-ep90-hadiqat-adil` | 29,827,663 | 200.0 | `kz-ep90-hadiqat-adil.mp4` |
+| 110 | `kz-ep91-asma3-jayyidan` | 29,859,333 | 200.3 | `kz-ep91-asma3-jayyidan.mp4` |
+| 111 | `kz-ep92-usa3id-ummi` | 29,454,938 | 200.2 | `kz-ep92-usa3id-ummi.mp4` |
+| 112 | `kz-ep93-shukran-ya-3amm` | 30,013,615 | 200.2 | `kz-ep93-shukran-ya-3amm.mp4` |
+| 113 | `kz-ep94-alssidq-filtijara` | 29,877,650 | 200.2 | `kz-ep94-alssidq-filtijara.mp4` |
+| 114 | `kz-ep95-nahnu-ma3an` | 30,128,419 | 200.1 | `kz-ep95-nahnu-ma3an.mp4` |
+| 115 | `kz-ep96-jaruna-alsaqf` | 30,028,755 | 200.0 | `kz-ep96-jaruna-alsaqf.mp4` |
+| 116 | `kz-ep97-alam-assinn` | 30,458,603 | 200.2 | `kz-ep97-alam-assinn.mp4` |
+| 117 | `kz-ep98-alkura-ma3an` | 30,045,251 | 200.2 | `kz-ep98-alkura-ma3an.mp4` |
+| 118 | `kz-ep99-antazir-dawri` | 29,627,193 | 200.0 | `kz-ep99-antazir-dawri.mp4` |
+
+## ملاحظات
+
+- ep125 «لا أَسبَحُ وَحدي» عندها نسختين على الديسك: `ep125_OLD_published_1080x1920.mp4` (المنشورة) و`ep125_newopen_1080x1920.mp4` (الشكل الجديد، للرفع ١٧/١٢ ١٧:٠٠ كفيديو منفصل للمقارنة).
+- ep120 · ep122 · ep123 اتعاد بناؤهم ١٦/١٢ بعد تصليح بق «worried» المقلوب، وأحجامهم في الجدول فوق هي الأحجام الجديدة.
+- كل صف ليه نسخة خفيفة `_868k` وnocard في ريل `nocards`، مش مدرجين هنا عشان الجدول يفضل مقروء.
