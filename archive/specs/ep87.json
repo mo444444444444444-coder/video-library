@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep87",
+  "slug": "kalima-jariha",
+  "title": "كَلِمَةٌ جارِحَةٌ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن تِلميذٍ جَديدٍ",
+  "moral": "الكَلِمَةُ الجارِحَةُ لا تُنسى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 104
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.21,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ تِلميذٌ جَديدٌ إِلى الفَصلِ.",
+   "caption": "جاءَ تِلميذٌ جَديدٌ\\Nإِلى الفَصلِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.76,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ حِذاؤُهُ قَديمًا وَصَوتُهُ خَفيفًا.",
+   "caption": "كانَ حِذاؤُهُ قَديمًا\\Nوَصَوتُهُ خَفيفًا."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.22,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ضَحِكَ عادِلٌ وَقالَ: حِذاؤُكَ مُمَزَّقٌ.",
+   "caption": "ضَحِكَ عادِلٌ\\Nوَقالَ: حِذاؤُكَ مُمَزَّقٌ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.26,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ التِّلميذُ وَنَظَرَ إِلى الأَرضِ.",
+   "caption": "سَكَتَ التِّلميذُ\\Nوَنَظَرَ إِلى الأَرضِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.09,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ضَحِكَ بَعضُ الأَولادِ مَعَ عادِلٍ.",
+   "caption": "ضَحِكَ بَعضُ\\Nالأَولادِ مَعَ عادِلٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.64,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ لِلأَولادِ: اُسكُتوا.",
+   "caption": "قالَ المُدَرِّسُ\\Nلِلأَولادِ: اُسكُتوا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.21,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الفَرحَةِ جَلَسَ التِّلميذُ وَحدَهُ.",
+   "caption": "في الفَرحَةِ جَلَسَ\\Nالتِّلميذُ وَحدَهُ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.42,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "لَم يَلعَب مَعَ أَحَدٍ.",
+   "caption": "لَم يَلعَب\\Nمَعَ أَحَدٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.57,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَآهُ عادِلٌ مِن بَعيدٍ فَتَوَقَّفَ.",
+   "caption": "رَآهُ عادِلٌ\\Nمِن بَعيدٍ فَتَوَقَّفَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.62,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ لِنَفسِهِ: لِماذا جَلَسَ وَحدَهُ؟",
+   "caption": "قالَ لِنَفسِهِ: لِماذا\\Nجَلَسَ وَحدَهُ؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.12,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ قالَ المُدَرِّسُ: الكَلِمَةُ تَجرَحُ.",
+   "caption": "في الغَدِ قالَ\\Nالمُدَرِّسُ: الكَلِمَةُ تَجرَحُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.38,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: رُبَّ كَلِمَةٍ أَوجَعَت قَلبًا سَنَواتٍ.",
+   "caption": "قالَ: رُبَّ كَلِمَةٍ\\Nأَوجَعَت قَلبًا سَنَواتٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.69,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ عادِلٌ إِلى حِذاءِ التِّلميذِ القَديمِ.",
+   "caption": "نَظَرَ عادِلٌ إِلى حِذاءِ\\Nالتِّلميذِ القَديمِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 6.51,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "تَذَكَّرَ ضَحِكَ الأَولادِ.",
+   "caption": "تَذَكَّرَ ضَحِكَ\\Nالأَولادِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.54,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: أَنا الَّذي أَوجَعتُهُ.",
+   "caption": "قالَ لِنَفسِهِ: أَنا\\Nالَّذي أَوجَعتُهُ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.82,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ذَهَبَ إِلى التِّلميذِ في الفَرحَةِ.",
+   "caption": "ذَهَبَ إِلى التِّلميذِ\\Nفي الفَرحَةِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.93,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا آسِفٌ يا صَديقي.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nآسِفٌ يا صَديقي."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.69,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ التِّلميذُ إِلَيهِ وَلَم يَتَكَلَّم.",
+   "caption": "نَظَرَ التِّلميذُ\\Nإِلَيهِ وَلَم يَتَكَلَّم."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: هَل نَلعَبُ مَعًا؟",
+   "caption": "قالَ عادِلٌ: هَل\\Nنَلعَبُ مَعًا؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.83,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ التِّلميذُ بِصَوتٍ خافِتٍ: نَعَم.",
+   "caption": "قالَ التِّلميذُ بِصَوتٍ\\Nخافِتٍ: نَعَم."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.26,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "لَعِبا الكُرَةَ مَعَ بَقيَّةِ الأَولادِ.",
+   "caption": "لَعِبا الكُرَةَ مَعَ\\Nبَقيَّةِ الأَولادِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.18,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جَلَسا في مَقعَدٍ واحِدٍ.",
+   "caption": "في الغَدِ جَلَسا\\Nفي مَقعَدٍ واحِدٍ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.82,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ التِّلميذُ: حِذائي قَديمٌ لَكِنَّهُ يُناسِبُني.",
+   "caption": "قالَ التِّلميذُ: حِذائي\\Nقَديمٌ لَكِنَّهُ يُناسِبُني."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَن يَضحَكَ عَلَيهِ أَحَدٌ بَعدَ اليَومِ.",
+   "caption": "قالَ عادِلٌ: لَن يَضحَكَ\\Nعَلَيهِ أَحَدٌ بَعدَ اليَومِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.76,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بَعدَ الدَّرسِ مَشَيا مَعًا عَلى حافَّةِ الحَقلِ.",
+   "caption": "بَعدَ الدَّرسِ مَشَيا مَعًا\\Nعَلى حافَّةِ الحَقلِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.98,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ التِّلميذُ: شُكرًا لِأَنَّكَ اعتَذَرتَ.",
+   "caption": "قالَ التِّلميذُ: شُكرًا\\Nلِأَنَّكَ اعتَذَرتَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.43,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الاِعتِذارُ أَسهَلُ مِن جَرحِ القَلبِ.",
+   "caption": "قالَ عادِلٌ: الاِعتِذارُ\\Nأَسهَلُ مِن جَرحِ القَلبِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep87_s01.mp3",
+   "audio/ep87_s02.mp3",
+   "audio/ep87_s03.mp3",
+   "audio/ep87_s04.mp3",
+   "audio/ep87_s05.mp3",
+   "audio/ep87_s06.mp3",
+   "audio/ep87_s07.mp3",
+   "audio/ep87_s08.mp3",
+   "audio/ep87_s09.mp3",
+   "audio/ep87_s10.mp3",
+   "audio/ep87_s11.mp3",
+   "audio/ep87_s12.mp3",
+   "audio/ep87_s13.mp3",
+   "audio/ep87_s14.mp3",
+   "audio/ep87_s15.mp3",
+   "audio/ep87_s16.mp3",
+   "audio/ep87_s17.mp3",
+   "audio/ep87_s18.mp3",
+   "audio/ep87_s19.mp3",
+   "audio/ep87_s20.mp3",
+   "audio/ep87_s21.mp3",
+   "audio/ep87_s22.mp3",
+   "audio/ep87_s23.mp3",
+   "audio/ep87_s24.mp3",
+   "audio/ep87_s25.mp3",
+   "audio/ep87_s26.mp3",
+   "audio/ep87_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

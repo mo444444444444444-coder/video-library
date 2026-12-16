@@ -1,0 +1,311 @@
+{
+ "episode": {
+  "id": "ep56",
+  "slug": "altawun_qutwat_alqalb",
+  "title": "نَعمَلُ مَعًا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن التَّعاوُن",
+  "moral": "يَدٌ واحِدَةٌ لا تُصفِّقُ وَحدَها",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.708333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَجُرُّ حَجَرًا كَبيرًا في فِناءِ البَيتِ.",
+   "caption": "عادِلٌ يَجُرُّ حَجَرًا\\Nكَبيرًا في فِناءِ البَيتِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.916666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "شَدَّ الحَجَرَ كَثيرًا وَلَكِنَّهُ لَم يَتَحَرَّك.",
+   "caption": "شَدَّ الحَجَرَ كَثيرًا\\Nوَلَكِنَّهُ لَم يَتَحَرَّك."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.958333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ هُمامٌ وَقالَ: أُساعِدُكَ يا عادِل؟",
+   "caption": "جاءَ هُمامٌ وَقالَ: أُساعِدُكَ\\Nيا عادِل؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَرَّبا مَعًا فَتَحَرَّكَ الحَجَرُ قَليلًا.",
+   "caption": "جَرَّبا مَعًا فَتَحَرَّكَ\\Nالحَجَرُ قَليلًا."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: ما زالَ ثَقيلًا عَلَينا.",
+   "caption": "قالَ عادِلٌ: ما\\Nزالَ ثَقيلًا عَلَينا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.958333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ الجَدُّ وَقالَ: بِالعُودِ وَالحَبلِ نَقدِرُ.",
+   "caption": "جاءَ الجَدُّ وَقالَ: بِالعُودِ\\Nوَالحَبلِ نَقدِرُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.583333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَحضَرَ عُودًا قَوِيًّا وَحَبلًا طَويلًا.",
+   "caption": "أَحضَرَ عُودًا قَوِيًّا\\Nوَحَبلًا طَويلًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.541666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعوا العُودَ تَحتَ الحَجَرِ كَما قالَ الجَدُّ.",
+   "caption": "وَضَعوا العُودَ تَحتَ\\Nالحَجَرِ كَما قالَ الجَدُّ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.375,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "شَدَّ عادِلٌ الحَبلَ وَشَدَّ هُمامٌ مِنَ الجانِبِ الآخَرِ.",
+   "caption": "شَدَّ عادِلٌ الحَبلَ وَشَدَّ\\Nهُمامٌ مِنَ الجانِبِ الآخَرِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.333333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: نَبدَأُ الآنَ مَعًا في خُطوَةٍ واحِدَةٍ.",
+   "caption": "قالَ الجَدُّ: نَبدَأُ الآنَ\\Nمَعًا في خُطوَةٍ واحِدَةٍ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَفَعَ الثَّلاثَةُ الحَجَرَ عَنِ الأَرضِ.",
+   "caption": "رَفَعَ الثَّلاثَةُ الحَجَرَ\\Nعَنِ الأَرضِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.416666666666666,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: كَيفَ حَمَلناهُ وَنَحنُ ثَلاثَةٌ فَقَط؟",
+   "caption": "قالَ عادِلٌ: كَيفَ حَمَلناهُ\\Nوَنَحنُ ثَلاثَةٌ فَقَط؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: لِأَنَّ كُلَّ يَدٍ حَمَلَت جُزءًا.",
+   "caption": "قالَ الجَدُّ: لِأَنَّ كُلَّ\\Nيَدٍ حَمَلَت جُزءًا."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَمَلوا الحَجَرَ إِلى جانِبِ السُّورِ.",
+   "caption": "حَمَلوا الحَجَرَ\\Nإِلى جانِبِ السُّورِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الطَّريقِ قالَ هُمامٌ: يَدي تُؤَلِّمُني.",
+   "caption": "في الطَّريقِ\\Nقالَ هُمامٌ: يَدي تُؤَلِّمُني."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.541666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: نُبَدِّلُ المَكانَ بَينَنا.",
+   "caption": "قالَ عادِلٌ: نُبَدِّلُ\\Nالمَكانَ بَينَنا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "تَبادَلا المَكانَ وَالحَجَرُ لَم يَقَع.",
+   "caption": "تَبادَلا المَكانَ\\Nوَالحَجَرُ لَم يَقَع."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَصَلوا وَوَضَعوا الحَجَرَ بِهُدوءٍ عَلى الأَرضِ.",
+   "caption": "وَصَلوا وَوَضَعوا الحَجَرَ\\Nبِهُدوءٍ عَلى الأَرضِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.708333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الآنَ صارَ الطَّريقُ أَوسَعَ.",
+   "caption": "قالَ الجَدُّ: الآنَ\\Nصارَ الطَّريقُ أَوسَعَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.833333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَت جارَةٌ وَقالَت: مَن نَظَّفَ الطَّريقَ؟",
+   "caption": "جاءَت جارَةٌ وَقالَت: مَن\\Nنَظَّفَ الطَّريقَ؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَحنُ كُلُّنا يا خالَتي.",
+   "caption": "قالَ عادِلٌ: نَحنُ\\Nكُلُّنا يا خالَتي."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ أَولادُ الحَيِّ بِحَجَرٍ آخَرَ.",
+   "caption": "في الغَدِ جاءَ أَولادُ\\Nالحَيِّ بِحَجَرٍ آخَرَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.958333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَعمَلُ مَعًا كَما عَلَّمَنا الجَدُّ.",
+   "caption": "قالَ عادِلٌ: نَعمَلُ\\Nمَعًا كَما عَلَّمَنا الجَدُّ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.041666666666666,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَفَعَ خَمسَةُ أَولادٍ الحَجَرَ في خُطوَةٍ واحِدَةٍ.",
+   "caption": "رَفَعَ خَمسَةُ أَولادٍ الحَجَرَ\\Nفي خُطوَةٍ واحِدَةٍ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ضَحِكَ الأَولادُ وَصَفَّقَ الجَدُّ لَهُم.",
+   "caption": "ضَحِكَ الأَولادُ\\Nوَصَفَّقَ الجَدُّ لَهُم."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.666666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسوا عَلى الحَجَرِ يَستَريحونَ بَعدَ العَمَلِ.",
+   "caption": "جَلَسوا عَلى الحَجَرِ\\Nيَستَريحونَ بَعدَ العَمَلِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ يَدًا واحِدَةً لا تُصفِّقُ وَحدَها.",
+   "caption": "لِأَنَّ يَدًا واحِدَةً لا\\Nتُصفِّقُ وَحدَها."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep56_s01.mp3",
+   "audio/ep56_s02.mp3",
+   "audio/ep56_s03.mp3",
+   "audio/ep56_s04.mp3",
+   "audio/ep56_s05.mp3",
+   "audio/ep56_s06.mp3",
+   "audio/ep56_s07.mp3",
+   "audio/ep56_s08.mp3",
+   "audio/ep56_s09.mp3",
+   "audio/ep56_s10.mp3",
+   "audio/ep56_s11.mp3",
+   "audio/ep56_s12.mp3",
+   "audio/ep56_s13.mp3",
+   "audio/ep56_s14.mp3",
+   "audio/ep56_s15.mp3",
+   "audio/ep56_s16.mp3",
+   "audio/ep56_s17.mp3",
+   "audio/ep56_s18.mp3",
+   "audio/ep56_s19.mp3",
+   "audio/ep56_s20.mp3",
+   "audio/ep56_s21.mp3",
+   "audio/ep56_s22.mp3",
+   "audio/ep56_s23.mp3",
+   "audio/ep56_s24.mp3",
+   "audio/ep56_s25.mp3",
+   "audio/ep56_s26.mp3",
+   "audio/ep56_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

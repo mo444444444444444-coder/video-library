@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep69",
+  "slug": "alssamt_indama_yatakallam",
+  "title": "الصَّمتُ عِندَما يَتَكَلَّمُ الكَبير",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَدَبِ الإِنصاتِ",
+  "moral": "الصَّمتُ عِندَما يَتَكَلَّمُ الكَبيرُ أَدَبٌ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.38,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَغرِبِ جَلَسَ أَهْلُ الحَيِّ في الفِناءِ.",
+   "caption": "في المَغرِبِ جَلَسَ\\Nأَهْلُ الحَيِّ في الفِناءِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.09,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ الجَدُّ يَحكي عَن يَومِ الحَصادِ.",
+   "caption": "كانَ الجَدُّ يَحكي\\Nعَن يَومِ الحَصادِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.62,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قامَ عادِلٌ يَتَكَلَّمُ في وَسَطِ الحَديثِ.",
+   "caption": "قامَ عادِلٌ يَتَكَلَّمُ\\Nفي وَسَطِ الحَديثِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.74,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: يا جَدّي، أَنا أَيضًا أَعرِفُ الحِكايَةَ.",
+   "caption": "قالَ عادِلٌ: يا جَدّي، أَنا\\Nأَيضًا أَعرِفُ الحِكايَةَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.47,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَكَتَ الجَدُّ وَنَظَرَ إِلَيهِ بِهُدوءٍ.",
+   "caption": "سَكَتَ الجَدُّ\\Nوَنَظَرَ إِلَيهِ بِهُدوءٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.31,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الأَبُ: اِنتَظِر يا عادِل حَتّى يَنتَهي جَدُّكَ.",
+   "caption": "قالَ الأَبُ: اِنتَظِر يا عادِل\\Nحَتّى يَنتَهي جَدُّكَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.33,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ لَكِنّهُ لَم يَصبِر.",
+   "caption": "جَلَسَ عادِلٌ\\Nلَكِنّهُ لَم يَصبِر."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.12,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قامَ مَرَّةً أُخرى وَقالَ: اِسمَعني يا جَدّي.",
+   "caption": "قامَ مَرَّةً أُخرى\\Nوَقالَ: اِسمَعني يا جَدّي."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.95,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: وَالحَديثُ يُقطَعُ يا وَلَدي؟",
+   "caption": "قالَ الجَدُّ: وَالحَديثُ\\Nيُقطَعُ يا وَلَدي؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.31,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا، لَكِنّي أَرَدتُ أَن أُخبِرَكَ.",
+   "caption": "قالَ عادِلٌ: لا، لَكِنّي\\Nأَرَدتُ أَن أُخبِرَكَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: لَو صَبَرتَ لَسَمِعتَ بَقيَّةَ الحِكايَةِ.",
+   "caption": "قالَ الجَدُّ: لَو صَبَرتَ\\Nلَسَمِعتَ بَقيَّةَ الحِكايَةِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى أَصحابِهِ فَوَجَدَهُم ساكِتينَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى أَصحابِهِ\\Nفَوَجَدَهُم ساكِتينَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.95,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: الجَدُّ كانَ يَحكي عَن أَبيهِ.",
+   "caption": "قالَ سالِمٌ: الجَدُّ كانَ\\Nيَحكي عَن أَبيهِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.02,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "خَجِلَ عادِلٌ وَنَكَّسَ رَأسَهُ.",
+   "caption": "خَجِلَ عادِلٌ\\Nوَنَكَّسَ رَأسَهُ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.14,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ جَلَسَ الجَدُّ مَرَّةً أُخرى.",
+   "caption": "في الغَدِ جَلَسَ\\Nالجَدُّ مَرَّةً أُخرى."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.4,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ أَمامَهُ بِلا كَلامٍ.",
+   "caption": "جَلَسَ عادِلٌ\\Nأَمامَهُ بِلا كَلامٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.54,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "اِنتَظَرَ حَتّى فَرَغَ الجَدُّ مِن حِكايَتِهِ.",
+   "caption": "اِنتَظَرَ حَتّى فَرَغَ\\Nالجَدُّ مِن حِكايَتِهِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.58,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ قالَ: يا جَدّي، أَتَسمَحُ لي بِسُؤالٍ؟",
+   "caption": "ثُمَّ قالَ: يا جَدّي، أَتَسمَحُ\\Nلي بِسُؤالٍ؟"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: نَعَم يا وَلَدي، الآنَ أَسمَعُكَ.",
+   "caption": "قالَ الجَدُّ: نَعَم يا\\Nوَلَدي، الآنَ أَسمَعُكَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَأَلَ عادِلٌ عَن بَقيَّةِ الحِكايَةِ.",
+   "caption": "سَأَلَ عادِلٌ عَن\\Nبَقيَّةِ الحِكايَةِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 6.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَجابَ الجَدُّ وَهُوَ يَبتَسِمُ.",
+   "caption": "أَجابَ الجَدُّ\\Nوَهُوَ يَبتَسِمُ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.69,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الصَّمتُ أَدَبٌ يا عادِل.",
+   "caption": "قالَ الجَدُّ: الصَّمتُ\\Nأَدَبٌ يا عادِل."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.26,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لَم أَكُن أَعرِفُ أَنَّ السُّكوتَ أَدَبٌ.",
+   "caption": "قالَ عادِلٌ: لَم أَكُن أَعرِفُ\\Nأَنَّ السُّكوتَ أَدَبٌ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.65,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الكَبيرُ يَتَكَلَّمُ فَيَسمَعُ الصَّغيرُ.",
+   "caption": "قالَ الجَدُّ: الكَبيرُ\\Nيَتَكَلَّمُ فَيَسمَعُ الصَّغيرُ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.46,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ صامِتًا حَتّى فَرَغَ الجَدُّ.",
+   "caption": "في المَغرِبِ جَلَسَ عادِلٌ\\Nصامِتًا حَتّى فَرَغَ الجَدُّ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.59,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الأَبُ: رَأَيتُكَ اليَومَ يا عادِل.",
+   "caption": "قالَ الأَبُ: رَأَيتُكَ\\Nاليَومَ يا عادِل."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.43,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: صَمَتُّ فَسَمِعتُ حِكايَةً كامِلَةً.",
+   "caption": "قالَ عادِلٌ: صَمَتُّ\\Nفَسَمِعتُ حِكايَةً كامِلَةً."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep69_s01.mp3",
+   "audio/ep69_s02.mp3",
+   "audio/ep69_s03.mp3",
+   "audio/ep69_s04.mp3",
+   "audio/ep69_s05.mp3",
+   "audio/ep69_s06.mp3",
+   "audio/ep69_s07.mp3",
+   "audio/ep69_s08.mp3",
+   "audio/ep69_s09.mp3",
+   "audio/ep69_s10.mp3",
+   "audio/ep69_s11.mp3",
+   "audio/ep69_s12.mp3",
+   "audio/ep69_s13.mp3",
+   "audio/ep69_s14.mp3",
+   "audio/ep69_s15.mp3",
+   "audio/ep69_s16.mp3",
+   "audio/ep69_s17.mp3",
+   "audio/ep69_s18.mp3",
+   "audio/ep69_s19.mp3",
+   "audio/ep69_s20.mp3",
+   "audio/ep69_s21.mp3",
+   "audio/ep69_s22.mp3",
+   "audio/ep69_s23.mp3",
+   "audio/ep69_s24.mp3",
+   "audio/ep69_s25.mp3",
+   "audio/ep69_s26.mp3",
+   "audio/ep69_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

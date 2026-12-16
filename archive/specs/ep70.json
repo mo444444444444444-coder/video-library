@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep70",
+  "slug": "alssidq_ma3a_aljar",
+  "title": "الصِّدقُ مَعَ الجار",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَمانَةِ الوَعدِ",
+  "moral": "الصِّدقُ مَعَ الجارِ أَمانَةٌ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.72,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ لِعادِلٍ: أَنا مُسافِرٌ غَدًا يا وَلَدي.",
+   "caption": "قالَ الجارُ لِعادِلٍ: أَنا\\Nمُسافِرٌ غَدًا يا وَلَدي."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.69,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَسقي شَتلاتي في كُلِّ صَباحٍ؟",
+   "caption": "قالَ: أَسقي شَتلاتي\\Nفي كُلِّ صَباحٍ؟"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.1,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَعَم يا عَمّي، أَسقيها.",
+   "caption": "قالَ عادِلٌ: نَعَم\\Nيا عَمّي، أَسقيها."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 6.58,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سافَرَ الجارُ في الصَّباحِ.",
+   "caption": "سافَرَ الجارُ\\Nفي الصَّباحِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.59,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "لَعِبَ عادِلٌ مَعَ أَصحابِهِ حَتّى المَغرِبِ.",
+   "caption": "لَعِبَ عادِلٌ مَعَ\\Nأَصحابِهِ حَتّى المَغرِبِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.46,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: الشَّتلاتُ تَنتَظِرُ الماءَ يا عادِل.",
+   "caption": "قالَ سالِمٌ: الشَّتلاتُ\\Nتَنتَظِرُ الماءَ يا عادِل."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.26,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَأَسقيها غَدًا.",
+   "caption": "قالَ عادِلٌ: سَأَسقيها\\Nغَدًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.11,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَضى يَومانِ وَالشَّتلاتُ عَطشانَةٌ.",
+   "caption": "مَضى يَومانِ\\Nوَالشَّتلاتُ عَطشانَةٌ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَجَعَ الجارُ فَوَجَدَ الأَوراقَ ذابِلَةً.",
+   "caption": "رَجَعَ الجارُ فَوَجَدَ\\Nالأَوراقَ ذابِلَةً."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.22,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُ: عادِل، هَل سَقَيتَ الشَّتلات؟",
+   "caption": "قالَ الجارُ: عادِل، هَل\\Nسَقَيتَ الشَّتلات؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.22,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَعَم يا عَمّي، سَقَيتُها.",
+   "caption": "قالَ عادِلٌ: نَعَم\\Nيا عَمّي، سَقَيتُها."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.99,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ الجارُ إِلى التُّرابِ الجافِّ.",
+   "caption": "نَظَرَ الجارُ إِلى\\Nالتُّرابِ الجافِّ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.38,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: التُّرابُ جافٌّ يا عادِل.",
+   "caption": "قالَ: التُّرابُ\\Nجافٌّ يا عادِل."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.11,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَكَتَ عادِلٌ وَلَم يَقُل شَيئًا.",
+   "caption": "سَكَتَ عادِلٌ\\Nوَلَم يَقُل شَيئًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 6.46,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في اللَّيلِ لَم يَنَم عادِلٌ.",
+   "caption": "في اللَّيلِ لَم\\Nيَنَم عادِلٌ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ لِنَفسِهِ: لَم أَسقِ الشَّتلات.",
+   "caption": "قالَ لِنَفسِهِ: لَم\\Nأَسقِ الشَّتلات."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.26,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: وَقُلتُ إِنّي سَقَيتُها.",
+   "caption": "قالَ: وَقُلتُ\\Nإِنّي سَقَيتُها."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.02,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ ذَهَبَ إِلى بابِ الجارِ.",
+   "caption": "في الصَّباحِ ذَهَبَ\\Nإِلى بابِ الجارِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.22,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: يا عَمّي، أَنا لَم أَسقِ الشَّتلات.",
+   "caption": "قالَ: يا عَمّي، أَنا\\Nلَم أَسقِ الشَّتلات."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.6,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: كُنْتُ أَلعَبُ وَنَسيتُ، ثُمَّ كَذَبتُ عَلَيكَ.",
+   "caption": "قالَ: كُنْتُ أَلعَبُ\\Nوَنَسيتُ، ثُمَّ كَذَبتُ عَلَيكَ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 6.97,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ الجارُ إِلَيهِ بِهُدوءٍ.",
+   "caption": "نَظَرَ الجارُ\\Nإِلَيهِ بِهُدوءٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: الصِّدقُ أَريَحُ لِقَلبِكَ يا عادِل.",
+   "caption": "قالَ: الصِّدقُ أَريَحُ\\Nلِقَلبِكَ يا عادِل."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.02,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: هَيّا نَغرِسُ مَعًا شَتلاتٍ جَديدَةً.",
+   "caption": "قالَ: هَيّا نَغرِسُ مَعًا\\Nشَتلاتٍ جَديدَةً."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.93,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "غَرَسا الشَّتلاتِ وَسَقاها عادِلٌ بِنَفسِهِ.",
+   "caption": "غَرَسا الشَّتلاتِ\\Nوَسَقاها عادِلٌ بِنَفسِهِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.45,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: كُلَّ صَباحٍ يا عادِل.",
+   "caption": "قالَ الجارُ: كُلَّ\\Nصَباحٍ يا عادِل."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.48,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: كُلَّ صَباحٍ يا عَمّي، وَعَدتُكَ.",
+   "caption": "قالَ عادِلٌ: كُلَّ صَباحٍ\\Nيا عَمّي، وَعَدتُكَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.29,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: الوَعْدُ صِدقٌ وَالصِّدقُ أَمانَةٌ.",
+   "caption": "قالَ الجارُ: الوَعْدُ\\Nصِدقٌ وَالصِّدقُ أَمانَةٌ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep70_s01.mp3",
+   "audio/ep70_s02.mp3",
+   "audio/ep70_s03.mp3",
+   "audio/ep70_s04.mp3",
+   "audio/ep70_s05.mp3",
+   "audio/ep70_s06.mp3",
+   "audio/ep70_s07.mp3",
+   "audio/ep70_s08.mp3",
+   "audio/ep70_s09.mp3",
+   "audio/ep70_s10.mp3",
+   "audio/ep70_s11.mp3",
+   "audio/ep70_s12.mp3",
+   "audio/ep70_s13.mp3",
+   "audio/ep70_s14.mp3",
+   "audio/ep70_s15.mp3",
+   "audio/ep70_s16.mp3",
+   "audio/ep70_s17.mp3",
+   "audio/ep70_s18.mp3",
+   "audio/ep70_s19.mp3",
+   "audio/ep70_s20.mp3",
+   "audio/ep70_s21.mp3",
+   "audio/ep70_s22.mp3",
+   "audio/ep70_s23.mp3",
+   "audio/ep70_s24.mp3",
+   "audio/ep70_s25.mp3",
+   "audio/ep70_s26.mp3",
+   "audio/ep70_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

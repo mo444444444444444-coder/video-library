@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep61",
+  "slug": "alrifq_bil_asghar",
+  "title": "رِفقًا بِالصَّغير",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الرِّفْقِ بِالأَصغَرِ",
+  "moral": "الرِّفْقُ بِالأَصغَرِ يَصنَعُ صَديقًا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 115
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.625,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَلعَبُ في الفِناءِ مَعَ أَولادِ الحَيِّ.",
+   "caption": "عادِلٌ يَلعَبُ في الفِناءِ\\Nمَعَ أَولادِ الحَيِّ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.25,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ طِفلٌ صَغيرٌ وَوَقَفَ يَنظُرُ إِلَيهِم.",
+   "caption": "جاءَ طِفلٌ صَغيرٌ\\Nوَوَقَفَ يَنظُرُ إِلَيهِم."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الطِّفلُ: أَلعَبُ مَعَكُم؟",
+   "caption": "قالَ الطِّفلُ: أَلعَبُ\\Nمَعَكُم؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.083333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا، أَنتَ صَغيرٌ جِدًّا.",
+   "caption": "قالَ عادِلٌ: لا، أَنتَ\\Nصَغيرٌ جِدًّا."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ عادِلٌ الكُرَةَ مِن يَدِ الطِّفلِ بِسُرعَةٍ.",
+   "caption": "أَخَذَ عادِلٌ الكُرَةَ\\Nمِن يَدِ الطِّفلِ بِسُرعَةٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَكى الطِّفلُ وَجَلَسَ عَلى الأَرضِ.",
+   "caption": "بَكى الطِّفلُ وَجَلَسَ\\Nعَلى الأَرضِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.625,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: عادِل، تَعالَ هُنا.",
+   "caption": "قالَ الجَدُّ: عادِل، تَعالَ\\Nهُنا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: هُوَ صَغيرٌ يا جَدّي.",
+   "caption": "قالَ عادِلٌ: هُوَ\\Nصَغيرٌ يا جَدّي."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الصَّغيرُ يَحتاجُ رِفقًا لا صَوتًا.",
+   "caption": "قالَ الجَدُّ: الصَّغيرُ\\Nيَحتاجُ رِفقًا لا صَوتًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.125,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الرِّفْقُ يُصلِحُ أَكثَرَ مِنَ الشِّدَّةِ.",
+   "caption": "قالَ الجَدُّ: الرِّفْقُ\\Nيُصلِحُ أَكثَرَ مِنَ الشِّدَّةِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ عادِلٌ إِلى الطِّفلِ وَسَكَتَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nالطِّفلِ وَسَكَتَ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.625,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ عَلى رُكبَتَيهِ بِجانِبِهِ.",
+   "caption": "جَلَسَ عادِلٌ\\Nعَلى رُكبَتَيهِ بِجانِبِهِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ بِصَوتٍ هادِئٍ: ما اِسمُكَ؟",
+   "caption": "قالَ بِصَوتٍ\\Nهادِئٍ: ما اِسمُكَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الطِّفلُ: اِسمي سَليم.",
+   "caption": "قالَ الطِّفلُ: اِسمي\\Nسَليم."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.208333333333334,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَليم، هَذِهِ الكُرَةُ لَكَ.",
+   "caption": "قالَ عادِلٌ: سَليم، هَذِهِ\\Nالكُرَةُ لَكَ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَسَحَ عادِلٌ دَمعَهُ بِرِفقٍ.",
+   "caption": "مَسَحَ عادِلٌ\\Nدَمعَهُ بِرِفقٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: نَلعَبُ مَعًا وَأَنتَ تَبدَأُ.",
+   "caption": "قالَ: نَلعَبُ مَعًا\\Nوَأَنتَ تَبدَأُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَمى سَليمٌ الكُرَةَ فَضَحِكَ.",
+   "caption": "رَمى سَليمٌ\\Nالكُرَةَ فَضَحِكَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَحسَنتَ يا سَليم!",
+   "caption": "قالَ عادِلٌ: أَحسَنتَ\\Nيا سَليم!"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "لَعِبا حَتّى غَرَبَتِ الشَّمسُ.",
+   "caption": "لَعِبا حَتّى\\Nغَرَبَتِ الشَّمسُ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الطِّفلُ: أَنا سَعيدٌ اليَومَ.",
+   "caption": "قالَ الطِّفلُ: أَنا\\Nسَعيدٌ اليَومَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: هَل رَأَيتَ يا عادِل؟",
+   "caption": "قالَ الجَدُّ: هَل\\Nرَأَيتَ يا عادِل؟"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.833333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الرِّفْقُ أَفضَلُ مِنَ الصِّياحِ.",
+   "caption": "قالَ عادِلٌ: الرِّفْقُ\\Nأَفضَلُ مِنَ الصِّياحِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.125,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ سَليمٌ وَمَعَهُ كُرَةٌ جَديدَةٌ.",
+   "caption": "في الغَدِ جاءَ سَليمٌ\\Nوَمَعَهُ كُرَةٌ جَديدَةٌ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: هَذِهِ لَكَ يا عادِل.",
+   "caption": "قالَ: هَذِهِ\\Nلَكَ يا عادِل."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَعِبا مَعًا وَالوِلدانُ يَنظُرونَ.",
+   "caption": "لَعِبا مَعًا وَالوِلدانُ\\Nيَنظُرونَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.583333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الرِّفْقَ بِالأَصغَرِ يَصنَعُ صَديقًا.",
+   "caption": "لِأَنَّ الرِّفْقَ بِالأَصغَرِ\\Nيَصنَعُ صَديقًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep61_s01.mp3",
+   "audio/ep61_s02.mp3",
+   "audio/ep61_s03.mp3",
+   "audio/ep61_s04.mp3",
+   "audio/ep61_s05.mp3",
+   "audio/ep61_s06.mp3",
+   "audio/ep61_s07.mp3",
+   "audio/ep61_s08.mp3",
+   "audio/ep61_s09.mp3",
+   "audio/ep61_s10.mp3",
+   "audio/ep61_s11.mp3",
+   "audio/ep61_s12.mp3",
+   "audio/ep61_s13.mp3",
+   "audio/ep61_s14.mp3",
+   "audio/ep61_s15.mp3",
+   "audio/ep61_s16.mp3",
+   "audio/ep61_s17.mp3",
+   "audio/ep61_s18.mp3",
+   "audio/ep61_s19.mp3",
+   "audio/ep61_s20.mp3",
+   "audio/ep61_s21.mp3",
+   "audio/ep61_s22.mp3",
+   "audio/ep61_s23.mp3",
+   "audio/ep61_s24.mp3",
+   "audio/ep61_s25.mp3",
+   "audio/ep61_s26.mp3",
+   "audio/ep61_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

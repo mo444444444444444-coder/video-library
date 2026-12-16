@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep82",
+  "slug": "alshukr_alan3iam",
+  "title": "الشُّكرُ عَلى النِّعَم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن حِذاءٍ قَديمٍ وَوَلَدٍ حافٍ",
+  "moral": "الحَمدُ لِلَّهِ في كُلِّ حالٍ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 100,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.11,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: حِذائي قَديمٌ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: حِذائي\\Nقَديمٌ يا أُمّي."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.99,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: هُوَ سَليمٌ يا وَلَدي.",
+   "caption": "قالَت أُمُّهُ: هُوَ\\Nسَليمٌ يا وَلَدي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.35,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: أَصحابي عِندَهُم أَحذِيَةٌ جَديدَةٌ.",
+   "caption": "قالَ: أَصحابي عِندَهُم\\Nأَحذِيَةٌ جَديدَةٌ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.03,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَت أُمُّهُ وَلَم تُجِب.",
+   "caption": "سَكَتَت أُمُّهُ\\Nوَلَم تُجِب."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.18,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الغَدِ ذَهَبَ عادِلٌ إِلى السُّوقِ مَعَ أَبيهِ.",
+   "caption": "في الغَدِ ذَهَبَ عادِلٌ\\Nإِلى السُّوقِ مَعَ أَبيهِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.14,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأى وَلَدًا يَمشي حافِيًا عَلى الأَرضِ الحارَّةِ.",
+   "caption": "رَأى وَلَدًا يَمشي حافِيًا\\Nعَلى الأَرضِ الحارَّةِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.8,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "كانَ الوَلَدُ يَحمِلُ قِربَةً مِنَ الماءِ.",
+   "caption": "كانَ الوَلَدُ يَحمِلُ\\Nقِربَةً مِنَ الماءِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.16,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لِماذا لا يَلبَسُ حِذاءً؟",
+   "caption": "قالَ عادِلٌ: لِماذا\\Nلا يَلبَسُ حِذاءً؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.97,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: لَيسَ عِندَهُ يا وَلَدي.",
+   "caption": "قالَ الأَبُ: لَيسَ\\Nعِندَهُ يا وَلَدي."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى حِذائِهِ القَديمِ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nحِذائِهِ القَديمِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.97,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: حِذائي سَليمٌ وَأَنا أَشكو.",
+   "caption": "قالَ: حِذائي\\Nسَليمٌ وَأَنا أَشكو."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.49,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سارَ عادِلٌ إِلى الوَلَدِ بِهُدوءٍ.",
+   "caption": "سارَ عادِلٌ إِلى\\Nالوَلَدِ بِهُدوءٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.67,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: ما اسمُكَ؟",
+   "caption": "قالَ: ما\\Nاسمُكَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ: اسمي هانِي.",
+   "caption": "قالَ الوَلَدُ: اسمي\\Nهانِي."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.97,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: هَل تَأتي مَعي إِلى البَيتِ؟",
+   "caption": "قالَ عادِلٌ: هَل تَأتي\\Nمَعي إِلى البَيتِ؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.98,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ذَهَبا إِلى البَيتِ مَعًا.",
+   "caption": "ذَهَبا إِلى\\Nالبَيتِ مَعًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.61,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخرَجَ عادِلٌ حِذاءً قَديمًا لَهُ.",
+   "caption": "أَخرَجَ عادِلٌ\\Nحِذاءً قَديمًا لَهُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.15,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: هَذَا يُناسِبُكَ.",
+   "caption": "قالَ: هَذَا\\Nيُناسِبُكَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.13,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَبِسَ هانِي الحِذاءَ وَضَحِكَ.",
+   "caption": "لَبِسَ هانِي\\Nالحِذاءَ وَضَحِكَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.3,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: شُكرًا يا عادِل.",
+   "caption": "قالَ: شُكرًا\\Nيا عادِل."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.54,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: أَنتَ اليَومَ شاكِرٌ يا وَلَدي.",
+   "caption": "قالَت أُمُّهُ: أَنتَ\\Nاليَومَ شاكِرٌ يا وَلَدي."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.18,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: عَرَفتُ كَم أَنا مُنعَمٌ.",
+   "caption": "قالَ عادِلٌ: عَرَفتُ\\Nكَم أَنا مُنعَمٌ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.8,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ مَعَ أُسرَتِهِ.",
+   "caption": "في المَغرِبِ جَلَسَ\\Nعادِلٌ مَعَ أُسرَتِهِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.14,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: الحَمدُ لِلَّهِ عَلى كُلِّ شَيءٍ.",
+   "caption": "قالَ: الحَمدُ لِلَّهِ\\Nعَلى كُلِّ شَيءٍ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.73,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: الشُّكرُ يَزيدُ النِّعمَةَ.",
+   "caption": "قالَ الأَبُ: الشُّكرُ\\Nيَزيدُ النِّعمَةَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.26,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: وَأَنا أَشكُرُكُم كُلَّ يَومٍ.",
+   "caption": "قالَ عادِلٌ: وَأَنا\\Nأَشكُرُكُم كُلَّ يَومٍ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.09,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: وَأَنا أَشكُرُ اللَّهَ عَلَيكَ.",
+   "caption": "قالَت أُمُّهُ: وَأَنا\\Nأَشكُرُ اللَّهَ عَلَيكَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep82_s01.mp3",
+   "audio/ep82_s02.mp3",
+   "audio/ep82_s03.mp3",
+   "audio/ep82_s04.mp3",
+   "audio/ep82_s05.mp3",
+   "audio/ep82_s06.mp3",
+   "audio/ep82_s07.mp3",
+   "audio/ep82_s08.mp3",
+   "audio/ep82_s09.mp3",
+   "audio/ep82_s10.mp3",
+   "audio/ep82_s11.mp3",
+   "audio/ep82_s12.mp3",
+   "audio/ep82_s13.mp3",
+   "audio/ep82_s14.mp3",
+   "audio/ep82_s15.mp3",
+   "audio/ep82_s16.mp3",
+   "audio/ep82_s17.mp3",
+   "audio/ep82_s18.mp3",
+   "audio/ep82_s19.mp3",
+   "audio/ep82_s20.mp3",
+   "audio/ep82_s21.mp3",
+   "audio/ep82_s22.mp3",
+   "audio/ep82_s23.mp3",
+   "audio/ep82_s24.mp3",
+   "audio/ep82_s25.mp3",
+   "audio/ep82_s26.mp3",
+   "audio/ep82_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

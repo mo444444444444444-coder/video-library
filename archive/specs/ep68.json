@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep68",
+  "slug": "la_nudee_alkahraba",
+  "title": "لا نُضيِعُ الكَهرباء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن تَوفيرِ النّورِ",
+  "moral": "الكَهرباءُ نِعمَةٌ فَلا نُضيِعُها",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.83,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَساءِ جَلَسَ عادِلٌ في غُرفتِهِ يَقرَأُ.",
+   "caption": "في المَساءِ جَلَسَ\\Nعادِلٌ في غُرفتِهِ يَقرَأُ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.62,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "تَرَكَ المِصباحَ مُضيئًا وَخَرَجَ إِلى الصّالَةِ.",
+   "caption": "تَرَكَ المِصباحَ مُضيئًا\\Nوَخَرَجَ إِلى الصّالَةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.14,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "دَخَلَت أُمُّهُ الغُرفَةَ فَوَجَدَتِ المِصباحَ يَعمَلُ.",
+   "caption": "دَخَلَت أُمُّهُ الغُرفَةَ فَوَجَدَتِ\\Nالمِصباحَ يَعمَلُ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.57,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: مَن تَرَكَ المِصباحَ يا عادِل؟",
+   "caption": "قالَت: مَن تَرَكَ\\Nالمِصباحَ يا عادِل؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.84,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا، لَكِنّي سَأَرجِعُ بَعدَ قَليلٍ.",
+   "caption": "قالَ عادِلٌ: أَنا، لَكِنّي\\Nسَأَرجِعُ بَعدَ قَليلٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.4,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ المِذياعُ في الغُرفَةِ يُغنّي وَحدَهُ.",
+   "caption": "كانَ المِذياعُ في الغُرفَةِ\\Nيُغنّي وَحدَهُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.6,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: المِذياعُ يَعمَلُ وَحدَهُ مُنذُ ساعَةٍ.",
+   "caption": "قالَت أُمُّهُ: المِذياعُ\\Nيَعمَلُ وَحدَهُ مُنذُ ساعَةٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.74,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "خَرَجَ عادِلٌ إِلى الفِناءِ وَالنّورُ خَلفَهُ.",
+   "caption": "خَرَجَ عادِلٌ إِلى\\Nالفِناءِ وَالنّورُ خَلفَهُ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.29,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: اِجلِس يا وَلَدي عِندي كَلامٌ.",
+   "caption": "قالَ الجَدُّ: اِجلِس يا\\Nوَلَدي عِندي كَلامٌ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.67,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الكَهرباءُ تَصِلُ مِن بَعيدٍ يا عادِل.",
+   "caption": "قالَ الجَدُّ: الكَهرباءُ\\Nتَصِلُ مِن بَعيدٍ يا عادِل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.18,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: مِن أَينَ يا جَدّي؟",
+   "caption": "قالَ عادِلٌ: مِن أَينَ\\Nيا جَدّي؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.55,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: مِن أَبراجٍ عالِيَةٍ وَأَسلاكٍ طَويلَةٍ.",
+   "caption": "قالَ الجَدُّ: مِن أَبراجٍ\\Nعالِيَةٍ وَأَسلاكٍ طَويلَةٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: في القَريَةِ بُيوتٌ تَنتَظِرُ نَوبَتَها.",
+   "caption": "قالَ الجَدُّ: في القَريَةِ\\Nبُيوتٌ تَنتَظِرُ نَوبَتَها."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.28,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: نَوبَةٌ في النّورِ؟",
+   "caption": "قالَ عادِلٌ: نَوبَةٌ\\Nفي النّورِ؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.67,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: لَو أَطفَأنا الزّائِدَ وَصَلَ النّورُ لِلجارِ.",
+   "caption": "قالَ الجَدُّ: لَو أَطفَأنا الزّائِدَ\\Nوَصَلَ النّورُ لِلجارِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَم أَكُن أَعرِفُ ذَلِكَ.",
+   "caption": "قالَ عادِلٌ: لَم\\Nأَكُن أَعرِفُ ذَلِكَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في اللَّيلِ انقَطَعَ النّورُ عَنِ الحَيِّ كُلِّهِ.",
+   "caption": "في اللَّيلِ انقَطَعَ\\Nالنّورُ عَنِ الحَيِّ كُلِّهِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.64,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: أَينَ الشَّمعَةُ يا عادِل؟",
+   "caption": "قالَت أُمُّهُ: أَينَ\\Nالشَّمعَةُ يا عادِل؟"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.9,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَشعَلَ عادِلٌ الشَّمعَةَ وَجَلَسَ مَعَ أُسرَتِهِ.",
+   "caption": "أَشعَلَ عادِلٌ الشَّمعَةَ\\Nوَجَلَسَ مَعَ أُسرَتِهِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.6,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الأَبُ: لَو كُنّا وَفَّرنا لَما انقَطَعَ النّورُ عَنّا.",
+   "caption": "قالَ الأَبُ: لَو كُنّا وَفَّرنا\\Nلَما انقَطَعَ النّورُ عَنّا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.38,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ مَشى عادِلٌ في البَيتِ وَحدَهُ.",
+   "caption": "في الصَّباحِ مَشى\\Nعادِلٌ في البَيتِ وَحدَهُ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.06,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَطفَأَ المِصباحَ في الغُرفَةِ الفارِغَةِ.",
+   "caption": "أَطفَأَ المِصباحَ\\Nفي الغُرفَةِ الفارِغَةِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 6.44,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَطفَأَ المِذياعَ في الغُرفَةِ.",
+   "caption": "أَطفَأَ المِذياعَ\\Nفي الغُرفَةِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.93,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ إِلى البَيتِ فَوَجَدَ كُلَّ نورٍ مُطفَأً.",
+   "caption": "نَظَرَ إِلى البَيتِ\\Nفَوَجَدَ كُلَّ نورٍ مُطفَأً."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.95,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: البَيتُ صارَ أَهدَأَ وَأَوفَرَ.",
+   "caption": "قالَت أُمُّهُ: البَيتُ\\Nصارَ أَهدَأَ وَأَوفَرَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.72,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الكَهرباءُ نِعمَةٌ نَحمَدُ اللَّهَ عَلَيها.",
+   "caption": "قالَ الجَدُّ: الكَهرباءُ\\Nنِعمَةٌ نَحمَدُ اللَّهَ عَلَيها."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.86,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَلَن نُضيِعَها بَعدَ اليَومِ.",
+   "caption": "قالَ عادِلٌ: وَلَن\\Nنُضيِعَها بَعدَ اليَومِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep68_s01.mp3",
+   "audio/ep68_s02.mp3",
+   "audio/ep68_s03.mp3",
+   "audio/ep68_s04.mp3",
+   "audio/ep68_s05.mp3",
+   "audio/ep68_s06.mp3",
+   "audio/ep68_s07.mp3",
+   "audio/ep68_s08.mp3",
+   "audio/ep68_s09.mp3",
+   "audio/ep68_s10.mp3",
+   "audio/ep68_s11.mp3",
+   "audio/ep68_s12.mp3",
+   "audio/ep68_s13.mp3",
+   "audio/ep68_s14.mp3",
+   "audio/ep68_s15.mp3",
+   "audio/ep68_s16.mp3",
+   "audio/ep68_s17.mp3",
+   "audio/ep68_s18.mp3",
+   "audio/ep68_s19.mp3",
+   "audio/ep68_s20.mp3",
+   "audio/ep68_s21.mp3",
+   "audio/ep68_s22.mp3",
+   "audio/ep68_s23.mp3",
+   "audio/ep68_s24.mp3",
+   "audio/ep68_s25.mp3",
+   "audio/ep68_s26.mp3",
+   "audio/ep68_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

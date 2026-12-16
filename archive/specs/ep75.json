@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep75",
+  "slug": "taqdim_alawn_liljar",
+  "title": "تَقَديمُ العَونِ لِلجار",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن عَونٍ قَبلَ المَطَرِ",
+  "moral": "مَن أَعانَ جارَهُ أَعانَ نَفسَهُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.59,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ الجارُ إِلى السَّماءِ فَرَأَى سَحابًا.",
+   "caption": "نَظَرَ الجارُ إِلى\\Nالسَّماءِ فَرَأَى سَحابًا."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.24,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: المَطَرُ قادِمٌ وَالقَمحُ في الفِناءِ.",
+   "caption": "قالَ: المَطَرُ قادِمٌ\\Nوَالقَمحُ في الفِناءِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "كانَ عِندَهُ عَشَرَةُ أَكياسٍ مِنَ القَمحِ.",
+   "caption": "كانَ عِندَهُ عَشَرَةُ\\Nأَكياسٍ مِنَ القَمحِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.33,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَرَّ عادِلٌ وَسالِمٌ مِن أَمامِ البابِ.",
+   "caption": "مَرَّ عادِلٌ وَسالِمٌ\\Nمِن أَمامِ البابِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.86,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: يا عَمّي، نُساعِدُكَ؟",
+   "caption": "قالَ عادِلٌ: يا\\Nعَمّي، نُساعِدُكَ؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.12,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُ: الأَكياسُ ثَقيلَةٌ يا أَولاد.",
+   "caption": "قالَ الجارُ: الأَكياسُ\\Nثَقيلَةٌ يا أَولاد."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.47,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: نَحمِلُ كِيسًا كِيسًا.",
+   "caption": "قالَ سالِمٌ: نَحمِلُ\\Nكِيسًا كِيسًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.73,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ عادِلٌ أَوَّلَ كِيسٍ.",
+   "caption": "حَمَلَ عادِلٌ\\Nأَوَّلَ كِيسٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 6.73,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "حَمَلَ سالِمٌ كِيسًا آخَرَ.",
+   "caption": "حَمَلَ سالِمٌ\\Nكِيسًا آخَرَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.02,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ الكِيسُ ثَقيلًا عَلى الصَّغيرِ.",
+   "caption": "كانَ الكِيسُ ثَقيلًا\\Nعَلى الصَّغيرِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.02,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَستَريحُ قَليلاً ثُمَّ نُكمِلُ.",
+   "caption": "قالَ عادِلٌ: نَستَريحُ\\Nقَليلاً ثُمَّ نُكمِلُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.75,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "هَبَّت رِيحٌ وَبَدَأَ المَطَرُ.",
+   "caption": "هَبَّت رِيحٌ\\Nوَبَدَأَ المَطَرُ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.28,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: أَسرِعوا يا أَولاد.",
+   "caption": "قالَ الجارُ: أَسرِعوا\\Nيا أَولاد."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.06,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَمَلَ الثَّلاثَةُ بَقيَّةَ الأَكياسِ.",
+   "caption": "حَمَلَ الثَّلاثَةُ\\Nبَقيَّةَ الأَكياسِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 6.66,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "بَلَّ المَطَرُ الفِناءَ كُلَّهُ.",
+   "caption": "بَلَّ المَطَرُ\\Nالفِناءَ كُلَّهُ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.23,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَصَلَ آخِرُ كِيسٍ إِلى المُستَودَعِ.",
+   "caption": "وَصَلَ آخِرُ كِيسٍ\\Nإِلى المُستَودَعِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: نَجَونا بِفَضلِكُم.",
+   "caption": "قالَ الجارُ: نَجَونا\\Nبِفَضلِكُم."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.4,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسوا في المُستَودَعِ يَنظُرونَ المَطَرَ.",
+   "caption": "جَلَسوا في المُستَودَعِ\\Nيَنظُرونَ المَطَرَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.98,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: لَو تَأَخَّرتُم لَبَلَّ القَمحُ.",
+   "caption": "قالَ الجارُ: لَو\\Nتَأَخَّرتُم لَبَلَّ القَمحُ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.57,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: كُنّا نَلعَبُ في الطَّريقِ.",
+   "caption": "قالَ عادِلٌ: كُنّا\\Nنَلعَبُ في الطَّريقِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: العَونُ خَيرٌ مِنَ اللَّعِبِ.",
+   "caption": "قالَ الجارُ: العَونُ\\Nخَيرٌ مِنَ اللَّعِبِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.85,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعدَ ساعَةٍ تَوَقَّفَ المَطَرُ.",
+   "caption": "بَعدَ ساعَةٍ\\Nتَوَقَّفَ المَطَرُ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.62,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: هَيّا نَذهَبُ إِلى الفُرنِ.",
+   "caption": "قالَ الجارُ: هَيّا\\Nنَذهَبُ إِلى الفُرنِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.23,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَشَوا جَميعًا إِلى الفُرنِ في الطَّريقِ.",
+   "caption": "مَشَوا جَميعًا إِلى\\Nالفُرنِ في الطَّريقِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.26,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخرَجَ الخَبّازُ خُبزًا ساخِنًا.",
+   "caption": "أَخرَجَ الخَبّازُ\\Nخُبزًا ساخِنًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.17,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُ: هَذَا لَكُما مِن قَمحِ العامِ الماضي.",
+   "caption": "قالَ الجارُ: هَذَا لَكُما\\Nمِن قَمحِ العامِ الماضي."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.17,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَنَأتي كُلَّما احتَجتَ يا عَمّي.",
+   "caption": "قالَ عادِلٌ: سَنَأتي\\Nكُلَّما احتَجتَ يا عَمّي."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep75_s01.mp3",
+   "audio/ep75_s02.mp3",
+   "audio/ep75_s03.mp3",
+   "audio/ep75_s04.mp3",
+   "audio/ep75_s05.mp3",
+   "audio/ep75_s06.mp3",
+   "audio/ep75_s07.mp3",
+   "audio/ep75_s08.mp3",
+   "audio/ep75_s09.mp3",
+   "audio/ep75_s10.mp3",
+   "audio/ep75_s11.mp3",
+   "audio/ep75_s12.mp3",
+   "audio/ep75_s13.mp3",
+   "audio/ep75_s14.mp3",
+   "audio/ep75_s15.mp3",
+   "audio/ep75_s16.mp3",
+   "audio/ep75_s17.mp3",
+   "audio/ep75_s18.mp3",
+   "audio/ep75_s19.mp3",
+   "audio/ep75_s20.mp3",
+   "audio/ep75_s21.mp3",
+   "audio/ep75_s22.mp3",
+   "audio/ep75_s23.mp3",
+   "audio/ep75_s24.mp3",
+   "audio/ep75_s25.mp3",
+   "audio/ep75_s26.mp3",
+   "audio/ep75_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

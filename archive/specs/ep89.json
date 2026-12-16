@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep89",
+  "slug": "adab-almascid",
+  "title": "أَدَبُ المَسجِدِ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن هُدوءِ القَلبِ",
+  "moral": "مَن دَخَلَ بِأَدَبٍ خَرَجَ بِسَلامٍ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 97
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.89,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ذَهَبَ عادِلٌ إِلى المَسجِدِ مَعَ جَدِّهِ.",
+   "caption": "ذَهَبَ عادِلٌ إِلى\\Nالمَسجِدِ مَعَ جَدِّهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.68,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "دَخَلَ مُسرِعًا وَصَوتُهُ عالٍ.",
+   "caption": "دَخَلَ مُسرِعًا\\Nوَصَوتُهُ عالٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 6.88,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَرى بَينَ المُصَلّينَ.",
+   "caption": "جَرى بَينَ\\Nالمُصَلّينَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.72,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ رَجُلٌ: اُهدَأ يا بُنَيَّ.",
+   "caption": "قالَ رَجُلٌ: اُهدَأ\\Nيا بُنَيَّ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.24,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "لَم يَسمَع عادِلٌ كَلامَهُ.",
+   "caption": "لَم يَسمَع\\Nعادِلٌ كَلامَهُ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.92,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: المَسجِدُ بَيتُ اللهِ.",
+   "caption": "قالَ الجَدُّ: المَسجِدُ\\Nبَيتُ اللهِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.44,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَلعَبُ هُنا؟",
+   "caption": "قالَ عادِلٌ: أَلعَبُ\\Nهُنا؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.96,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: هُنا نُصَلّي وَنَقرَأُ.",
+   "caption": "قالَ الجَدُّ: هُنا\\Nنُصَلّي وَنَقرَأُ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.68,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ وَحاوَلَ أَن يَسكُت.",
+   "caption": "جَلَسَ عادِلٌ\\Nوَحاوَلَ أَن يَسكُت."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.15,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَمِعَ صَوتَ قارِئٍ هادِئٍ.",
+   "caption": "سَمِعَ صَوتَ\\Nقارِئٍ هادِئٍ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.12,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَحَسَّ بِراحَةٍ في قَلبِهِ.",
+   "caption": "أَحَسَّ بِراحَةٍ\\Nفي قَلبِهِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.06,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ لِجَدِّهِ: كُنتُ أُزعِجُ النّاسَ.",
+   "caption": "قالَ لِجَدِّهِ: كُنتُ\\Nأُزعِجُ النّاسَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.63,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: لَكِنَّكَ فَهِمت.",
+   "caption": "قالَ الجَدُّ: لَكِنَّكَ\\Nفَهِمت."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.11,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ عادِلٌ إِلى المَسجِدِ وَحدَهُ.",
+   "caption": "في الغَدِ جاءَ عادِلٌ\\Nإِلى المَسجِدِ وَحدَهُ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.17,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "خَلَعَ حِذاءَهُ عِندَ البابِ.",
+   "caption": "خَلَعَ حِذاءَهُ\\Nعِندَ البابِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.29,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "دَخَلَ بِهُدوءٍ وَسَلامٍ.",
+   "caption": "دَخَلَ بِهُدوءٍ\\Nوَسَلامٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.03,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ في آخِرِ الصَّفِّ.",
+   "caption": "جَلَسَ في آخِرِ\\Nالصَّفِّ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.46,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ وَلَدٌ صَغيرٌ يَجري.",
+   "caption": "جاءَ وَلَدٌ\\Nصَغيرٌ يَجري."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.58,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: اُهدَأ يا أَخي.",
+   "caption": "قالَ عادِلٌ: اُهدَأ\\Nيا أَخي."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.12,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَلَسَ الوَلَدُ بِجانِبِهِ.",
+   "caption": "جَلَسَ الوَلَدُ\\Nبِجانِبِهِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.36,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قَرَآ مَعًا سورَةً قَصيرَةً.",
+   "caption": "قَرَآ مَعًا سورَةً\\Nقَصيرَةً."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.89,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ: أُحِبُّ هَذَا المَكانَ.",
+   "caption": "قالَ الوَلَدُ: أُحِبُّ\\Nهَذَا المَكانَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: هُوَ بَيتُ اللهِ.",
+   "caption": "قالَ عادِلٌ: هُوَ\\Nبَيتُ اللهِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.84,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ رَجَعَ عادِلٌ إِلى جَدِّهِ.",
+   "caption": "في المَغرِبِ رَجَعَ\\Nعادِلٌ إِلى جَدِّهِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: رَأَيتُكَ تُعَلِّمُ الوَلَدَ.",
+   "caption": "قالَ الجَدُّ: رَأَيتُكَ\\Nتُعَلِّمُ الوَلَدَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.4,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: فَعَلتُ ما فَعَلتَهُ مَعي.",
+   "caption": "قالَ عادِلٌ: فَعَلتُ\\Nما فَعَلتَهُ مَعي."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.32,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الأَدَبُ يُعلَّمُ بِالقُدوةِ.",
+   "caption": "قالَ الجَدُّ: الأَدَبُ\\Nيُعلَّمُ بِالقُدوةِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep89_s01.mp3",
+   "audio/ep89_s02.mp3",
+   "audio/ep89_s03.mp3",
+   "audio/ep89_s04.mp3",
+   "audio/ep89_s05.mp3",
+   "audio/ep89_s06.mp3",
+   "audio/ep89_s07.mp3",
+   "audio/ep89_s08.mp3",
+   "audio/ep89_s09.mp3",
+   "audio/ep89_s10.mp3",
+   "audio/ep89_s11.mp3",
+   "audio/ep89_s12.mp3",
+   "audio/ep89_s13.mp3",
+   "audio/ep89_s14.mp3",
+   "audio/ep89_s15.mp3",
+   "audio/ep89_s16.mp3",
+   "audio/ep89_s17.mp3",
+   "audio/ep89_s18.mp3",
+   "audio/ep89_s19.mp3",
+   "audio/ep89_s20.mp3",
+   "audio/ep89_s21.mp3",
+   "audio/ep89_s22.mp3",
+   "audio/ep89_s23.mp3",
+   "audio/ep89_s24.mp3",
+   "audio/ep89_s25.mp3",
+   "audio/ep89_s26.mp3",
+   "audio/ep89_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

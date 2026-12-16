@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep84",
+  "slug": "alamanah-filwadia",
+  "title": "الأَمانَةُ في الوَديعَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن كيسٍ ضائِعٍ",
+  "moral": "الأَمانَةُ رَأْسُ المالِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 95
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.66,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ذَهَبَ عادِلٌ إِلى السّوقِ لِيَشتَرِيَ الخُبزَ.",
+   "caption": "ذَهَبَ عادِلٌ إِلى\\Nالسّوقِ لِيَشتَرِيَ الخُبزَ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.62,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الطَّريقِ وَجَدَ كيسًا صَغيرًا عَلى الأَرضِ.",
+   "caption": "في الطَّريقِ وَجَدَ كيسًا\\Nصَغيرًا عَلى الأَرضِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.71,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَ الكيسَ فَوَجَدَ فيهِ نُقودًا كَثيرَةً.",
+   "caption": "فَتَحَ الكيسَ فَوَجَدَ\\Nفيهِ نُقودًا كَثيرَةً."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.06,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لِمَن هَذَا الكيسُ؟",
+   "caption": "قالَ عادِلٌ: لِمَن\\Nهَذَا الكيسُ؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.21,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ حَولَهُ فَلَم يَجِد أَحَدًا.",
+   "caption": "نَظَرَ حَولَهُ فَلَم\\Nيَجِد أَحَدًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.12,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَكَّرَ: لَو أَخَذتُهُ لَاشتَرَيتُ كُلَّ ما أُريدُ.",
+   "caption": "فَكَّرَ: لَو أَخَذتُهُ\\Nلَاشتَرَيتُ كُلَّ ما أُريدُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.18,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ قالَ: لَكِنَّهُ لَيسَ لي.",
+   "caption": "ثُمَّ قالَ: لَكِنَّهُ\\Nلَيسَ لي."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عَلى الرَّصيفِ وَانتَظَرَ صاحِبَهُ.",
+   "caption": "جَلَسَ عَلى الرَّصيفِ\\Nوَانتَظَرَ صاحِبَهُ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.06,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَرَّت ساعَةٌ وَالنّاسُ يَمُرّونَ.",
+   "caption": "مَرَّت ساعَةٌ\\Nوَالنّاسُ يَمُرّونَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.42,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ رَجُلٌ يَبحَثُ في كُلِّ مَكانٍ.",
+   "caption": "جاءَ رَجُلٌ يَبحَثُ\\Nفي كُلِّ مَكانٍ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.26,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الرَّجُلُ: أَضَعتُ كيسًا فيهِ نُقودُ السّوقِ.",
+   "caption": "قالَ الرَّجُلُ: أَضَعتُ\\Nكيسًا فيهِ نُقودُ السّوقِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: هَل هُوَ كيسٌ أَزرَقُ صَغيرٌ؟",
+   "caption": "قالَ عادِلٌ: هَل هُوَ\\Nكيسٌ أَزرَقُ صَغيرٌ؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.14,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الرَّجُلُ: نَعَم هُوَ هَذَا.",
+   "caption": "قالَ الرَّجُلُ: نَعَم\\Nهُوَ هَذَا."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.47,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَتَحَ عادِلٌ يَدَهُ وَأَعطاهُ الكيسَ.",
+   "caption": "فَتَحَ عادِلٌ يَدَهُ\\Nوَأَعطاهُ الكيسَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.66,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَدَّ الرَّجُلُ نُقودَهُ فَوَجَدَها كامِلَةً.",
+   "caption": "عَدَّ الرَّجُلُ نُقودَهُ\\Nفَوَجَدَها كامِلَةً."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُلُ: أَنتَ صَبيٌّ أَمينٌ.",
+   "caption": "قالَ الرَّجُلُ: أَنتَ\\Nصَبيٌّ أَمينٌ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.95,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَجَدتُهُ فَوَجَبَ أَن أُرَدَّهُ.",
+   "caption": "قالَ عادِلٌ: وَجَدتُهُ\\Nفَوَجَبَ أَن أُرَدَّهُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 6.87,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَعطاهُ الرَّجُلُ هَدِيَّةً صَغيرَةً.",
+   "caption": "أَعطاهُ الرَّجُلُ\\Nهَدِيَّةً صَغيرَةً."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.59,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لَم آخُذ شَيئًا لِأُجزى.",
+   "caption": "قالَ عادِلٌ: لَم\\Nآخُذ شَيئًا لِأُجزى."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.83,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَمِعَ التّاجِرُ بِما حَدَثَ فَأَعطاهُ خُبزًا.",
+   "caption": "سَمِعَ التّاجِرُ بِما\\Nحَدَثَ فَأَعطاهُ خُبزًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.66,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ التّاجِرُ: الأَمينُ يَربَحُ الثِّقَةَ.",
+   "caption": "قالَ التّاجِرُ: الأَمينُ\\Nيَربَحُ الثِّقَةَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.85,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في البَيتِ حَكى عادِلٌ لِجَدِّهِ.",
+   "caption": "في البَيتِ حَكى\\Nعادِلٌ لِجَدِّهِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.62,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الأَمانَةُ رَأْسُ المالِ.",
+   "caption": "قالَ الجَدُّ: الأَمانَةُ\\Nرَأْسُ المالِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.28,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَم أَندَم عَلى رَدِّهِ.",
+   "caption": "قالَ عادِلٌ: لَم\\Nأَندَم عَلى رَدِّهِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.98,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: مَن كانَ أَمينًا نامَ مُرتاحًا.",
+   "caption": "قالَ الجَدُّ: مَن كانَ\\Nأَمينًا نامَ مُرتاحًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.93,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ صارَ النّاسُ يَترُكونَ أَشياءَهُم عِندَهُ.",
+   "caption": "في الغَدِ صارَ النّاسُ\\Nيَترُكونَ أَشياءَهُم عِندَهُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.31,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الأَمانَةُ أَفضَلُ مِن كُلِّ نُقودٍ.",
+   "caption": "قالَ عادِلٌ: الأَمانَةُ\\Nأَفضَلُ مِن كُلِّ نُقودٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep84_s01.mp3",
+   "audio/ep84_s02.mp3",
+   "audio/ep84_s03.mp3",
+   "audio/ep84_s04.mp3",
+   "audio/ep84_s05.mp3",
+   "audio/ep84_s06.mp3",
+   "audio/ep84_s07.mp3",
+   "audio/ep84_s08.mp3",
+   "audio/ep84_s09.mp3",
+   "audio/ep84_s10.mp3",
+   "audio/ep84_s11.mp3",
+   "audio/ep84_s12.mp3",
+   "audio/ep84_s13.mp3",
+   "audio/ep84_s14.mp3",
+   "audio/ep84_s15.mp3",
+   "audio/ep84_s16.mp3",
+   "audio/ep84_s17.mp3",
+   "audio/ep84_s18.mp3",
+   "audio/ep84_s19.mp3",
+   "audio/ep84_s20.mp3",
+   "audio/ep84_s21.mp3",
+   "audio/ep84_s22.mp3",
+   "audio/ep84_s23.mp3",
+   "audio/ep84_s24.mp3",
+   "audio/ep84_s25.mp3",
+   "audio/ep84_s26.mp3",
+   "audio/ep84_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

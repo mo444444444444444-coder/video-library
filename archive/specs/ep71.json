@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep71",
+  "slug": "alhifaz_ala_alwaqt",
+  "title": "الحِفاظُ عَلى الوَقتِ في المَدرَسَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن تَجَهُّزِ الأَمرِ بَكرًا",
+  "moral": "مَن جَهَّزَ أَمرَهُ بَكرًا لَم يَفتُهُ الوَقتُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.19,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صاحَت أُمُّ عادِلٍ: الدَّرسُ بَعدَ نِصفِ ساعَةٍ.",
+   "caption": "صاحَت أُمُّ عادِلٍ: الدَّرسُ\\Nبَعدَ نِصفِ ساعَةٍ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: بَقِيَ وَقتٌ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: بَقِيَ\\Nوَقتٌ يا أُمّي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 6.66,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَعِبَ بِالكُرَةِ في الفِناءِ.",
+   "caption": "لَعِبَ بِالكُرَةِ\\Nفي الفِناءِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.3,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ بَحَثَ عَن حِذائِهِ تَحتَ السَّريرِ.",
+   "caption": "ثُمَّ بَحَثَ عَن حِذائِهِ\\Nتَحتَ السَّريرِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.54,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ بَحَثَ عَن كِتابِهِ في كُلِّ مَكانٍ.",
+   "caption": "ثُمَّ بَحَثَ عَن كِتابِهِ\\Nفي كُلِّ مَكانٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.17,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: الحَقيبَةُ لَم تُجَهَّز بَعد.",
+   "caption": "قالَت أُمُّهُ: الحَقيبَةُ\\Nلَم تُجَهَّز بَعد."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَرى عادِلٌ إِلى المَدرَسَةِ وَهُوَ يَلهَثُ.",
+   "caption": "جَرى عادِلٌ إِلى\\Nالمَدرَسَةِ وَهُوَ يَلهَثُ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَصَلَ وَالبابُ مُغلَقٌ.",
+   "caption": "وَصَلَ وَالبابُ\\Nمُغلَقٌ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.42,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: تَأَخَّرتَ يا عادِل.",
+   "caption": "قالَ المُدَرِّسُ: تَأَخَّرتَ\\Nيا عادِل."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.1,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: سَمِعتُ الجَرسَ وَأَنا قَريبٌ.",
+   "caption": "قالَ عادِلٌ: سَمِعتُ\\Nالجَرسَ وَأَنا قَريبٌ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.6,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: الجَرسُ يُناديكَ قَبلَ أَن تَسمَعَهُ.",
+   "caption": "قالَ المُدَرِّسُ: الجَرسُ\\Nيُناديكَ قَبلَ أَن تَسمَعَهُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ وَلكِنَّ الدَّرسَ بَدَأَ قَبلَهُ.",
+   "caption": "جَلَسَ عادِلٌ وَلكِنَّ\\Nالدَّرسَ بَدَأَ قَبلَهُ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.1,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الفُسحَةِ قالَ سالِمٌ: فاتَكَ شَرحُ الأَمسِ.",
+   "caption": "في الفُسحَةِ قالَ\\Nسالِمٌ: فاتَكَ شَرحُ الأَمسِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.54,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "خَجِلَ عادِلٌ لِأَنَّهُ لَم يَفهَم شَيئًا.",
+   "caption": "خَجِلَ عادِلٌ لِأَنَّهُ\\Nلَم يَفهَم شَيئًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.9,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: الوَقتُ كَالماءِ يا أَولاد.",
+   "caption": "قالَ المُدَرِّسُ: الوَقتُ\\Nكَالماءِ يا أَولاد."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.83,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: مَن جَهَّزَ حَقيبَتَهُ قَبلَ النَّومِ؟",
+   "caption": "قالَ: مَن جَهَّزَ\\Nحَقيبَتَهُ قَبلَ النَّومِ؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.09,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَفَعَ عادِلٌ يَدَهُ بِهُدوءٍ.",
+   "caption": "رَفَعَ عادِلٌ\\Nيَدَهُ بِهُدوءٍ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.93,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في اللَّيلِ جَهَّزَ عادِلٌ حَقيبَتَهُ وَحِذاءَهُ.",
+   "caption": "في اللَّيلِ جَهَّزَ عادِلٌ\\Nحَقيبَتَهُ وَحِذاءَهُ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 6.68,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَضَعَ الكِتابَ عَلى المَكتَبِ.",
+   "caption": "وَضَعَ الكِتابَ\\Nعَلى المَكتَبِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.52,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نامَ مُبَكِّرًا بَعدَ أَن أَطفَأَ المِصباحَ.",
+   "caption": "نامَ مُبَكِّرًا بَعدَ\\Nأَن أَطفَأَ المِصباحَ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.18,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ أَكَلَ الفَطورَ بِلا عَجَلَةٍ.",
+   "caption": "في الصَّباحِ أَكَلَ\\Nالفَطورَ بِلا عَجَلَةٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.85,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَصَلَ المَدرَسَةَ قَبلَ الجَرسِ.",
+   "caption": "وَصَلَ المَدرَسَةَ\\Nقَبلَ الجَرسِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.29,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: أَنتَ أَوَّلُ مَن وَصَلَ يا عادِل.",
+   "caption": "قالَ المُدَرِّسُ: أَنتَ أَوَّلُ\\Nمَن وَصَلَ يا عادِل."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.86,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: جَهَّزتُ حَقيبَتي بِالأَمسِ.",
+   "caption": "قالَ عادِلٌ: جَهَّزتُ\\Nحَقيبَتي بِالأَمسِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.3,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الفُسحَةِ شَرَحَ لِسالِمٍ ما فاتَهُ.",
+   "caption": "في الفُسحَةِ شَرَحَ\\Nلِسالِمٍ ما فاتَهُ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.1,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: الوَقتُ لا يَنتَظِرُ أَحَدًا.",
+   "caption": "قالَ المُدَرِّسُ: الوَقتُ\\Nلا يَنتَظِرُ أَحَدًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.58,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَمَن جَهَّزَ أَمرَهُ بَكرًا لَحِقَ الوَقتَ.",
+   "caption": "قالَ عادِلٌ: وَمَن جَهَّزَ\\Nأَمرَهُ بَكرًا لَحِقَ الوَقتَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep71_s01.mp3",
+   "audio/ep71_s02.mp3",
+   "audio/ep71_s03.mp3",
+   "audio/ep71_s04.mp3",
+   "audio/ep71_s05.mp3",
+   "audio/ep71_s06.mp3",
+   "audio/ep71_s07.mp3",
+   "audio/ep71_s08.mp3",
+   "audio/ep71_s09.mp3",
+   "audio/ep71_s10.mp3",
+   "audio/ep71_s11.mp3",
+   "audio/ep71_s12.mp3",
+   "audio/ep71_s13.mp3",
+   "audio/ep71_s14.mp3",
+   "audio/ep71_s15.mp3",
+   "audio/ep71_s16.mp3",
+   "audio/ep71_s17.mp3",
+   "audio/ep71_s18.mp3",
+   "audio/ep71_s19.mp3",
+   "audio/ep71_s20.mp3",
+   "audio/ep71_s21.mp3",
+   "audio/ep71_s22.mp3",
+   "audio/ep71_s23.mp3",
+   "audio/ep71_s24.mp3",
+   "audio/ep71_s25.mp3",
+   "audio/ep71_s26.mp3",
+   "audio/ep71_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

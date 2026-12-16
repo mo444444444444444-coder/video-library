@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep86",
+  "slug": "alwaad-dayn",
+  "title": "الوَعْدُ دَينٌ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن كِتابٍ ووَعْدٍ",
+  "moral": "الوَعْدُ دَينٌ يُوفى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 132
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.66,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ لِعادِلٍ: أَحتاجُ كِتابًا لِلدَّرسِ.",
+   "caption": "قالَ سالِمٌ لِعادِلٍ: أَحتاجُ\\Nكِتابًا لِلدَّرسِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.89,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: سَآتيكَ بِهِ غَدًا.",
+   "caption": "قالَ عادِلٌ: سَآتيكَ\\Nبِهِ غَدًا."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.61,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في البَيتِ بَحَثَ عادِلٌ عَنِ الكِتابِ.",
+   "caption": "في البَيتِ بَحَثَ\\Nعادِلٌ عَنِ الكِتابِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.39,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَجَدَهُ في صُندوقٍ قَديمٍ.",
+   "caption": "وَجَدَهُ\\Nفي صُندوقٍ قَديمٍ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.77,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ناداهُ أَصدِقاؤُهُ لِلعِبِ في الزُّقاقِ.",
+   "caption": "ناداهُ أَصدِقاؤُهُ\\Nلِلعِبِ في الزُّقاقِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.87,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: عِندي وَعدٌ أَوَّلًا.",
+   "caption": "قالَ عادِلٌ: عِندي\\Nوَعدٌ أَوَّلًا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ الكِتابَ وَخَرَجَ إِلى الطَّريقِ.",
+   "caption": "أَخَذَ الكِتابَ وَخَرَجَ\\Nإِلى الطَّريقِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.44,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "كانَ الطَّريقُ طَويلًا وَالشَّمسُ حارَّةً.",
+   "caption": "كانَ الطَّريقُ طَويلًا\\Nوَالشَّمسُ حارَّةً."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.51,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "تَعِبَ عادِلٌ وَجَلَسَ عَلى الرَّصيفِ.",
+   "caption": "تَعِبَ عادِلٌ وَجَلَسَ\\Nعَلى الرَّصيفِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.53,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ لِنَفسِهِ: أَعودُ غَدًا.",
+   "caption": "قالَ لِنَفسِهِ: أَعودُ\\Nغَدًا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.56,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ تَذَكَّرَ أَنَّ سالِمًا يَنتَظِرُ.",
+   "caption": "ثُمَّ تَذَكَّرَ أَنَّ\\Nسالِمًا يَنتَظِرُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.17,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قامَ وَمَشى إِلى بَيتِ سالِمٍ.",
+   "caption": "قامَ وَمَشى\\Nإِلى بَيتِ سالِمٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.98,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَصَلَ وَالكِتابُ في يَدِهِ.",
+   "caption": "وَصَلَ وَالكِتابُ\\Nفي يَدِهِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.99,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَتَحَ سالِمٌ البابَ وَهُوَ مُتَعَجِّبٌ.",
+   "caption": "فَتَحَ سالِمٌ البابَ\\Nوَهُوَ مُتَعَجِّبٌ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.99,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: ظَنَنتُ أَنَّكَ لَن تَأتي.",
+   "caption": "قالَ سالِمٌ: ظَنَنتُ\\Nأَنَّكَ لَن تَأتي."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.25,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: وَعَدتُكَ بِهِ.",
+   "caption": "قالَ عادِلٌ: وَعَدتُكَ\\Nبِهِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.46,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ سالِمٌ الكِتابَ وَفَرِحَ.",
+   "caption": "أَخَذَ سالِمٌ\\Nالكِتابَ وَفَرِحَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: هَذَا كِتابُ الدَّرسِ.",
+   "caption": "قالَ سالِمٌ: هَذَا\\Nكِتابُ الدَّرسِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَلَسا مَعًا وَقَرَآ الدَّرسَ.",
+   "caption": "جَلَسا مَعًا\\Nوَقَرَآ الدَّرسَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.56,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: فَهِمتُ الدَّرسَ كُلَّهُ.",
+   "caption": "قالَ سالِمٌ: فَهِمتُ\\Nالدَّرسَ كُلَّهُ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.56,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَغرِبِ رَجَعَ عادِلٌ إِلى البَيتِ.",
+   "caption": "في المَغرِبِ رَجَعَ\\Nعادِلٌ إِلى البَيتِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.81,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَكى لِجَدِّهِ ما حَدَثَ.",
+   "caption": "حَكى لِجَدِّهِ\\Nما حَدَثَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.97,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الوَعدُ دَينٌ يا عادِل.",
+   "caption": "قالَ الجَدُّ: الوَعدُ\\Nدَينٌ يا عادِل."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: التَّعَبُ يَذهَبُ وَالوَعدُ يَبقى.",
+   "caption": "قالَ عادِلٌ: التَّعَبُ\\Nيَذهَبُ وَالوَعدُ يَبقى."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.37,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صَعِدَ عادِلٌ إِلى سَطحِ البَيتِ.",
+   "caption": "صَعِدَ عادِلٌ إِلى\\Nسَطحِ البَيتِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.56,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ إِلى الزُّقاقِ وَالنّاسُ تَمشي.",
+   "caption": "نَظَرَ إِلى الزُّقاقِ\\Nوَالنّاسُ تَمشي."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.64,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: سَأَفي بِكُلِّ وَعدٍ بَعدَ اليَومِ.",
+   "caption": "قالَ لِنَفسِهِ: سَأَفي\\Nبِكُلِّ وَعدٍ بَعدَ اليَومِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep86_s01.mp3",
+   "audio/ep86_s02.mp3",
+   "audio/ep86_s03.mp3",
+   "audio/ep86_s04.mp3",
+   "audio/ep86_s05.mp3",
+   "audio/ep86_s06.mp3",
+   "audio/ep86_s07.mp3",
+   "audio/ep86_s08.mp3",
+   "audio/ep86_s09.mp3",
+   "audio/ep86_s10.mp3",
+   "audio/ep86_s11.mp3",
+   "audio/ep86_s12.mp3",
+   "audio/ep86_s13.mp3",
+   "audio/ep86_s14.mp3",
+   "audio/ep86_s15.mp3",
+   "audio/ep86_s16.mp3",
+   "audio/ep86_s17.mp3",
+   "audio/ep86_s18.mp3",
+   "audio/ep86_s19.mp3",
+   "audio/ep86_s20.mp3",
+   "audio/ep86_s21.mp3",
+   "audio/ep86_s22.mp3",
+   "audio/ep86_s23.mp3",
+   "audio/ep86_s24.mp3",
+   "audio/ep86_s25.mp3",
+   "audio/ep86_s26.mp3",
+   "audio/ep86_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

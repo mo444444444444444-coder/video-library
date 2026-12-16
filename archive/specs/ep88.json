@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep88",
+  "slug": "kull-shay-fi-makanih",
+  "title": "كُلُّ شَيءٍ في مَكانِهِ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن غُرفَةٍ مُرتَّبَةٍ",
+  "moral": "كُلُّ شَيءٍ في مَكانِهِ يُريحُ القَلبَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 93
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.98,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَجَعَ عادِلٌ مِنَ المَدرَسَةِ وَحَقيبَتُهُ مَفتوحَةٌ.",
+   "caption": "رَجَعَ عادِلٌ مِنَ المَدرَسَةِ\\Nوَحَقيبَتُهُ مَفتوحَةٌ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.09,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَمى كُتُبَهُ عَلى السَّريرِ.",
+   "caption": "رَمى كُتُبَهُ\\Nعَلى السَّريرِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "خَلَعَ حِذاءَهُ في وَسَطِ الغُرفَةِ.",
+   "caption": "خَلَعَ حِذاءَهُ\\Nفي وَسَطِ الغُرفَةِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.31,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَت أُمُّهُ وَقالَت: رَتِّب غُرفَتَكَ.",
+   "caption": "جاءَت أُمُّهُ\\Nوَقالَت: رَتِّب غُرفَتَكَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَأُرَتِّبُها غَدًا.",
+   "caption": "قالَ عادِلٌ: سَأُرَتِّبُها\\Nغَدًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.13,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ بَحَثَ عَن كِتابِهِ.",
+   "caption": "في الصَّباحِ\\Nبَحَثَ عَن كِتابِهِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.61,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "بَحَثَ تَحتَ السَّريرِ وَفي الصُّندوقِ.",
+   "caption": "بَحَثَ تَحتَ السَّريرِ\\Nوَفي الصُّندوقِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.85,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: أَينَ الكِتابُ؟",
+   "caption": "قالَ: أَينَ\\Nالكِتابُ؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.06,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَجَدَ حِذاءَهُ في المَطبَخِ.",
+   "caption": "وَجَدَ حِذاءَهُ\\Nفي المَطبَخِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.25,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَجَدَ الكِتابَ تَحتَ الوِسادَةِ.",
+   "caption": "وَجَدَ الكِتابَ\\Nتَحتَ الوِسادَةِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 6.73,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "تَأَخَّرَ عَنِ المَدرَسَةِ.",
+   "caption": "تَأَخَّرَ عَنِ\\Nالمَدرَسَةِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.71,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: لِماذا تَأَخَّرتَ؟",
+   "caption": "قالَ المُدَرِّسُ: لِماذا\\Nتَأَخَّرتَ؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.14,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: كُنتُ أَبحَثُ عَن كِتابي.",
+   "caption": "قالَ عادِلٌ: كُنتُ\\Nأَبحَثُ عَن كِتابي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.6,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: الغُرفَةُ المُرَتَّبَةُ تُريحُ.",
+   "caption": "قالَت أُمُّهُ: الغُرفَةُ\\Nالمُرَتَّبَةُ تُريحُ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.3,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَكَّرَ عادِلٌ في كَلامِ أُمِّهِ.",
+   "caption": "فَكَّرَ عادِلٌ\\Nفي كَلامِ أُمِّهِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.52,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَخَذَ سَلَّةً وَجَمَعَ أَشياؤُهُ.",
+   "caption": "أَخَذَ سَلَّةً\\Nوَجَمَعَ أَشياؤُهُ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 6.92,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَضَعَ الكُتُبَ في الرَّفِّ.",
+   "caption": "وَضَعَ الكُتُبَ\\Nفي الرَّفِّ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 6.92,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَضَعَ الحِذاءَ عِندَ البابِ.",
+   "caption": "وَضَعَ الحِذاءَ\\Nعِندَ البابِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.11,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَتَّبَ المَلابِسَ في الخِزانَةِ.",
+   "caption": "رَتَّبَ المَلابِسَ\\Nفي الخِزانَةِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.02,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَساءِ نَظَرَ إِلى غُرفتِهِ فَابتَسَمَ.",
+   "caption": "في المَساءِ نَظَرَ\\Nإِلى غُرفتِهِ فَابتَسَمَ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.54,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: كُلُّ شَيءٍ في مَكانِهِ.",
+   "caption": "قالَ: كُلُّ شَيءٍ\\Nفي مَكانِهِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.69,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ وَجَدَ كُلَّ شَيءٍ بِسُرعَةٍ.",
+   "caption": "في الغَدِ وَجَدَ كُلَّ\\Nشَيءٍ بِسُرعَةٍ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.23,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "خَرَجَ إِلى المَدرَسَةِ في الوَقتِ.",
+   "caption": "خَرَجَ إِلى المَدرَسَةِ\\Nفي الوَقتِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.57,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "بَعدَ الدَّرسِ ذَهَبَ إِلى المَهرَجانِ.",
+   "caption": "بَعدَ الدَّرسِ ذَهَبَ\\Nإِلى المَهرَجانِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.88,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَهرَجانِ لَعِبَ وَضَحِكَ كَثيرًا.",
+   "caption": "في المَهرَجانِ لَعِبَ\\Nوَضَحِكَ كَثيرًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.96,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ لِأُمِّهِ: رَتَّبتُ غُرفَتي فَوَجَدتُ كُلَّ شَيءٍ.",
+   "caption": "قالَ لِأُمِّهِ: رَتَّبتُ غُرفَتي\\Nفَوَجَدتُ كُلَّ شَيءٍ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.26,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: التَّرتيبُ يُعطيكَ وَقتًا.",
+   "caption": "قالَت أُمُّهُ: التَّرتيبُ\\Nيُعطيكَ وَقتًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep88_s01.mp3",
+   "audio/ep88_s02.mp3",
+   "audio/ep88_s03.mp3",
+   "audio/ep88_s04.mp3",
+   "audio/ep88_s05.mp3",
+   "audio/ep88_s06.mp3",
+   "audio/ep88_s07.mp3",
+   "audio/ep88_s08.mp3",
+   "audio/ep88_s09.mp3",
+   "audio/ep88_s10.mp3",
+   "audio/ep88_s11.mp3",
+   "audio/ep88_s12.mp3",
+   "audio/ep88_s13.mp3",
+   "audio/ep88_s14.mp3",
+   "audio/ep88_s15.mp3",
+   "audio/ep88_s16.mp3",
+   "audio/ep88_s17.mp3",
+   "audio/ep88_s18.mp3",
+   "audio/ep88_s19.mp3",
+   "audio/ep88_s20.mp3",
+   "audio/ep88_s21.mp3",
+   "audio/ep88_s22.mp3",
+   "audio/ep88_s23.mp3",
+   "audio/ep88_s24.mp3",
+   "audio/ep88_s25.mp3",
+   "audio/ep88_s26.mp3",
+   "audio/ep88_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep81",
+  "slug": "al3amal_biiqtan",
+  "title": "العَمَلُ بِإِتقان",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن كُرسيٍّ لَم يَثبُت",
+  "moral": "العَمَلُ بِإِتقانٍ يَبقى وَيُريحُ صاحِبَهُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ لِعادِلٍ: أَصلِح هَذَا الكُرسيَّ يا وَلَدي.",
+   "caption": "قالَ الأَبُ لِعادِلٍ: أَصلِح\\Nهَذَا الكُرسيَّ يا وَلَدي."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.71,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَخَذَ عادِلٌ المِسمارَ وَالمِطرَقَةَ.",
+   "caption": "أَخَذَ عادِلٌ المِسمارَ\\Nوَالمِطرَقَةَ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.42,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ضَرَبَ المِسمارَ في وَسَطِ الخَشَبِ.",
+   "caption": "ضَرَبَ المِسمارَ\\Nفي وَسَطِ الخَشَبِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.35,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "لَم يَقِس شَيئًا وَلَم يَنظُر.",
+   "caption": "لَم يَقِس شَيئًا\\Nوَلَم يَنظُر."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.23,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: صارَ جاهِزًا.",
+   "caption": "قالَ: صارَ\\Nجاهِزًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عَلَيهِ فَانكَسَرَ في الحالِ.",
+   "caption": "جَلَسَ عَلَيهِ\\Nفَانكَسَرَ في الحالِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.43,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ضَحِكَ سالِمٌ وَقالَ: انكَسَرَ بِسُرعَةٍ.",
+   "caption": "ضَحِكَ سالِمٌ\\Nوَقالَ: انكَسَرَ بِسُرعَةٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.49,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "خَجِلَ عادِلٌ وَحَمَلَ الخَشَبَ.",
+   "caption": "خَجِلَ عادِلٌ\\Nوَحَمَلَ الخَشَبَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.11,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ذَهَبَ إِلى النَّجّارِ في الحَيِّ.",
+   "caption": "ذَهَبَ إِلى النَّجّارِ\\Nفي الحَيِّ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.8,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ النَّجّارُ: أَرِني ما فَعَلتَ.",
+   "caption": "قالَ النَّجّارُ: أَرِني\\Nما فَعَلتَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ إِلى المِسمارِ المائِلِ.",
+   "caption": "نَظَرَ إِلى\\Nالمِسمارِ المائِلِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.52,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: المِسمارُ خارِجَ الخَشَبِ يا وَلَدي.",
+   "caption": "قالَ: المِسمارُ خارِجَ\\Nالخَشَبِ يا وَلَدي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.68,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَرَدتُ أَن أُسرِعَ.",
+   "caption": "قالَ عادِلٌ: أَرَدتُ\\Nأَن أُسرِعَ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.76,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ النَّجّارُ: السُّرعَةُ بِلا إِتقانٍ تَعَبٌ.",
+   "caption": "قالَ النَّجّارُ: السُّرعَةُ\\Nبِلا إِتقانٍ تَعَبٌ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 6.94,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ النَّجّارُ المِسطَرَةَ.",
+   "caption": "أَخَذَ النَّجّارُ\\Nالمِسطَرَةَ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.83,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قاسَ الخَشَبَ وَعَلَّمَ عَلَيهِ بِالقَلَمِ.",
+   "caption": "قاسَ الخَشَبَ\\Nوَعَلَّمَ عَلَيهِ بِالقَلَمِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: اِثقُب قَبلَ أَن تَضرِب.",
+   "caption": "قالَ: اِثقُب قَبلَ\\Nأَن تَضرِب."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.68,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثَقَبَ عادِلٌ الخَشَبَ بِهُدوءٍ.",
+   "caption": "ثَقَبَ عادِلٌ\\Nالخَشَبَ بِهُدوءٍ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 6.92,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ضَرَبَ المِسمارَ في الثُّقبِ.",
+   "caption": "ضَرَبَ المِسمارَ\\Nفي الثُّقبِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.78,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ النَّجّارُ: الآنَ جَرِّب.",
+   "caption": "قالَ النَّجّارُ: الآنَ\\Nجَرِّب."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.73,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ عَلى الكُرسيِّ فَثَبَتَ.",
+   "caption": "جَلَسَ عادِلٌ\\Nعَلى الكُرسيِّ فَثَبَتَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.49,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: ثَبَتَ هَذِهِ المَرَّة.",
+   "caption": "قالَ: ثَبَتَ\\Nهَذِهِ المَرَّة."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.43,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ النَّجّارُ: العَمَلُ بِإِتقانٍ يَبقى.",
+   "caption": "قالَ النَّجّارُ: العَمَلُ\\Nبِإِتقانٍ يَبقى."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.64,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ عادِلٌ الكُرسيَّ إِلى البَيتِ.",
+   "caption": "حَمَلَ عادِلٌ\\Nالكُرسيَّ إِلى البَيتِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.8,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: هَذَا كُرسيٌّ آخَر.",
+   "caption": "قالَ الأَبُ: هَذَا\\Nكُرسيٌّ آخَر."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.97,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: قِستُهُ قَبلَ أَن أَضرِب.",
+   "caption": "قالَ عادِلٌ: قِستُهُ\\Nقَبلَ أَن أَضرِب."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.43,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: الإِتقانُ عادَةٌ يا وَلَدي.",
+   "caption": "قالَ الأَبُ: الإِتقانُ\\Nعادَةٌ يا وَلَدي."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep81_s01.mp3",
+   "audio/ep81_s02.mp3",
+   "audio/ep81_s03.mp3",
+   "audio/ep81_s04.mp3",
+   "audio/ep81_s05.mp3",
+   "audio/ep81_s06.mp3",
+   "audio/ep81_s07.mp3",
+   "audio/ep81_s08.mp3",
+   "audio/ep81_s09.mp3",
+   "audio/ep81_s10.mp3",
+   "audio/ep81_s11.mp3",
+   "audio/ep81_s12.mp3",
+   "audio/ep81_s13.mp3",
+   "audio/ep81_s14.mp3",
+   "audio/ep81_s15.mp3",
+   "audio/ep81_s16.mp3",
+   "audio/ep81_s17.mp3",
+   "audio/ep81_s18.mp3",
+   "audio/ep81_s19.mp3",
+   "audio/ep81_s20.mp3",
+   "audio/ep81_s21.mp3",
+   "audio/ep81_s22.mp3",
+   "audio/ep81_s23.mp3",
+   "audio/ep81_s24.mp3",
+   "audio/ep81_s25.mp3",
+   "audio/ep81_s26.mp3",
+   "audio/ep81_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "episode": {
+  "id": "ep65",
+  "slug": "musaadat_alkabir",
+  "title": "يَدٌ لِلعَمِّ سالِم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن مُساعَدَةِ الكَبيرِ",
+  "moral": "مُساعَدَةُ الكَبيرِ بَرَكَةٌ لِلصَّغيرِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَلعَبُ في الشَّارِعِ بَعدَ العَصرِ.",
+   "caption": "عادِلٌ يَلعَبُ\\Nفي الشَّارِعِ بَعدَ العَصرِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.583333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأى عَمَّ سالِمٍ يَحمِلُ سَلَّةً ثَقيلَةً.",
+   "caption": "رَأى عَمَّ سالِمٍ\\Nيَحمِلُ سَلَّةً ثَقيلَةً."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "العَمُّ سالِمٌ كَبيرٌ في السِّنِّ وَيَمشي بِبُطءٍ.",
+   "caption": "العَمُّ سالِمٌ كَبيرٌ في\\Nالسِّنِّ وَيَمشي بِبُطءٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.583333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: سَلَّمَ عَلَيكَ يا عَمّي.",
+   "caption": "قالَ عادِلٌ: سَلَّمَ\\Nعَلَيكَ يا عَمّي."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.916666666666667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ العَمُّ: وَعَلَيكَ السَّلامُ يا وَلَدي.",
+   "caption": "قالَ العَمُّ: وَعَلَيكَ\\Nالسَّلامُ يا وَلَدي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَشى العَمُّ خُطوَتَينِ ثُمَّ تَوَقَّفَ.",
+   "caption": "مَشى العَمُّ\\Nخُطوَتَينِ ثُمَّ تَوَقَّفَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: السَّلَّةُ ثَقيلَةٌ اليَومَ.",
+   "caption": "قالَ: السَّلَّةُ\\Nثَقيلَةٌ اليَومَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.666666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى لَعِبِهِ ثُمَّ إِلى السَّلَّةِ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nلَعِبِهِ ثُمَّ إِلى السَّلَّةِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: أَحمِلُها مَعَكَ يا عَمّي.",
+   "caption": "قالَ: أَحمِلُها\\Nمَعَكَ يا عَمّي."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ العَمُّ: لا تُتعِب نَفسَكَ يا وَلَدي.",
+   "caption": "قالَ العَمُّ: لا تُتعِب\\Nنَفسَكَ يا وَلَدي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.125,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا قَويٌّ وَالبَيتُ قَريبٌ.",
+   "caption": "قالَ عادِلٌ: أَنا قَويٌّ\\Nوَالبَيتُ قَريبٌ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ عادِلٌ السَّلَّةَ بِجانِبِ العَمِّ.",
+   "caption": "حَمَلَ عادِلٌ السَّلَّةَ\\Nبِجانِبِ العَمِّ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَشَيا الهَوْنَ عَلى مَهلٍ حَتّى البابِ.",
+   "caption": "مَشَيا الهَوْنَ عَلى مَهلٍ\\Nحَتّى البابِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.541666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ العَمُّ: شُكرًا يا عادِل، أَرِح قَليلًا.",
+   "caption": "قالَ العَمُّ: شُكرًا يا\\Nعادِل، أَرِح قَليلًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.625,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ وَسَقى لِلعَمِّ كُوبَ ماءٍ.",
+   "caption": "جَلَسَ عادِلٌ وَسَقى\\Nلِلعَمِّ كُوبَ ماءٍ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ العَمُّ: أَنتَ وَلَدٌ مُهَذَّبٌ.",
+   "caption": "قالَ العَمُّ: أَنتَ\\Nوَلَدٌ مُهَذَّبٌ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَمِعَ حُمامٌ فَقالَ: أُساعِدُ أَيضًا.",
+   "caption": "سَمِعَ حُمامٌ\\Nفَقالَ: أُساعِدُ أَيضًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ وَقَفَ عادِلٌ عِندَ بابِ العَمِّ.",
+   "caption": "في الغَدِ وَقَفَ عادِلٌ\\Nعِندَ بابِ العَمِّ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.541666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: هَل نَحتاجُ شَيئًا مِنَ السّوقِ؟",
+   "caption": "قالَ: هَل نَحتاجُ\\Nشَيئًا مِنَ السّوقِ؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.958333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ العَمُّ وَقالَ: الخُبزُ وَالدَّواءُ.",
+   "caption": "ضَحِكَ العَمُّ\\Nوَقالَ: الخُبزُ وَالدَّواءُ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كَتَبَ عادِلٌ الكَلامَ عَلى وَرَقَةٍ صَغيرَةٍ.",
+   "caption": "كَتَبَ عادِلٌ الكَلامَ\\Nعَلى وَرَقَةٍ صَغيرَةٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ بِالخُبزِ وَالدَّواءِ قَبلَ الغُروبِ.",
+   "caption": "جاءَ بِالخُبزِ وَالدَّواءِ\\Nقَبلَ الغُروبِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.791666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: رَأَيتُ ما فَعَلتَ يا عادِل.",
+   "caption": "قالَ الجَدُّ: رَأَيتُ\\Nما فَعَلتَ يا عادِل."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.833333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: هُوَ جارُنا وَكَبِيرُنا.",
+   "caption": "قالَ عادِلٌ: هُوَ\\Nجارُنا وَكَبِيرُنا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.458333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الكَبيرُ يَحتاجُ يَدًا لا كَلامًا.",
+   "caption": "قالَ الجَدُّ: الكَبيرُ\\Nيَحتاجُ يَدًا لا كَلامًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ صارَ بابُ العَمِّ مَكانًا مَألوفًا.",
+   "caption": "في المَساءِ صارَ بابُ\\Nالعَمِّ مَكانًا مَألوفًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ مُساعَدَةَ الكَبيرِ بَرَكَةٌ لِلصَّغيرِ.",
+   "caption": "لِأَنَّ مُساعَدَةَ الكَبيرِ\\Nبَرَكَةٌ لِلصَّغيرِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep65_s01.mp3",
+   "audio/ep65_s02.mp3",
+   "audio/ep65_s03.mp3",
+   "audio/ep65_s04.mp3",
+   "audio/ep65_s05.mp3",
+   "audio/ep65_s06.mp3",
+   "audio/ep65_s07.mp3",
+   "audio/ep65_s08.mp3",
+   "audio/ep65_s09.mp3",
+   "audio/ep65_s10.mp3",
+   "audio/ep65_s11.mp3",
+   "audio/ep65_s12.mp3",
+   "audio/ep65_s13.mp3",
+   "audio/ep65_s14.mp3",
+   "audio/ep65_s15.mp3",
+   "audio/ep65_s16.mp3",
+   "audio/ep65_s17.mp3",
+   "audio/ep65_s18.mp3",
+   "audio/ep65_s19.mp3",
+   "audio/ep65_s20.mp3",
+   "audio/ep65_s21.mp3",
+   "audio/ep65_s22.mp3",
+   "audio/ep65_s23.mp3",
+   "audio/ep65_s24.mp3",
+   "audio/ep65_s25.mp3",
+   "audio/ep65_s26.mp3",
+   "audio/ep65_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

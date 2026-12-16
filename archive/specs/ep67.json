@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep67",
+  "slug": "tartib_alashia",
+  "title": "رَتِّب قَبلَ النَّوم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن تَرتيبِ الأَشياءِ",
+  "moral": "التَّرتيبُ قَبلَ النَّومِ يُريحُ الصَّباحَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 117
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.333333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَرجِعُ مِنَ المَدرَسَةِ وَيَرمي حَقيبَتَهُ.",
+   "caption": "عادِلٌ يَرجِعُ مِنَ المَدرَسَةِ\\Nوَيَرمي حَقيبَتَهُ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "خَلَعَ حِذاءَهُ في وَسَطِ الغُرفَةِ.",
+   "caption": "خَلَعَ حِذاءَهُ\\Nفي وَسَطِ الغُرفَةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَ الكِتابَ ثُمَّ تَرَكَهُ عَلى السَّريرِ.",
+   "caption": "فَتَحَ الكِتابَ ثُمَّ تَرَكَهُ\\Nعَلى السَّريرِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.541666666666666,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: رَتِّب أَشياءَكَ قَبلَ النَّومِ يا عادِل.",
+   "caption": "قالَت أُمُّهُ: رَتِّب أَشياءَكَ\\Nقَبلَ النَّومِ يا عادِل."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: بَعدَ قَليلٍ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: بَعدَ\\Nقَليلٍ يا أُمّي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَعِبَ حَتّى نامَ وَالأَشياءُ مُبعَثَرَةٌ.",
+   "caption": "لَعِبَ حَتّى نامَ\\Nوَالأَشياءُ مُبعَثَرَةٌ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الصَّباحِ بَحَثَ عَن دَفتَرِهِ.",
+   "caption": "في الصَّباحِ\\Nبَحَثَ عَن دَفتَرِهِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: أَينَ الدَّفتَرُ يا أُمّي؟",
+   "caption": "قالَ: أَينَ\\Nالدَّفتَرُ يا أُمّي؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: اِبحَث في مَكانِهِ.",
+   "caption": "قالَت أُمُّهُ: اِبحَث\\Nفي مَكانِهِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَستُ أَعرِفُ مَكانَهُ.",
+   "caption": "قالَ عادِلٌ: لَستُ\\Nأَعرِفُ مَكانَهُ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "تَعَثَّرَ أَبوهُ في الحِذاءِ عِندَ البابِ.",
+   "caption": "تَعَثَّرَ أَبوهُ في الحِذاءِ\\Nعِندَ البابِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.791666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الأَبُ: الحِذاءُ في الطَّريقِ يا عادِل.",
+   "caption": "قالَ الأَبُ: الحِذاءُ\\Nفي الطَّريقِ يا عادِل."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "خَجِلَ عادِلٌ وَنَظَرَ إِلى الغُرفَةِ.",
+   "caption": "خَجِلَ عادِلٌ\\Nوَنَظَرَ إِلى الغُرفَةِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.083333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: لِكُلِّ شَيءٍ مَكانٌ يا وَلَدي.",
+   "caption": "قالَ الجَدُّ: لِكُلِّ\\Nشَيءٍ مَكانٌ يا وَلَدي."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَكَيفَ أَبدَأُ يا جَدّي؟",
+   "caption": "قالَ عادِلٌ: وَكَيفَ\\Nأَبدَأُ يا جَدّي؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.916666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: شَيءٌ واحِدٌ في كُلِّ مَرَّةٍ.",
+   "caption": "قالَ الجَدُّ: شَيءٌ\\Nواحِدٌ في كُلِّ مَرَّةٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَضَعَ الحِذاءَ عِندَ البابِ في الصَّفِّ.",
+   "caption": "وَضَعَ الحِذاءَ عِندَ\\Nالبابِ في الصَّفِّ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَلَّقَ الحَقيبَةَ عَلى المِسمارِ.",
+   "caption": "عَلَّقَ الحَقيبَةَ\\Nعَلى المِسمارِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَتَّبَ الكُتُبَ عَلى الرَّفِّ بِجانِبِ بَعضِها.",
+   "caption": "رَتَّبَ الكُتُبَ عَلى الرَّفِّ\\Nبِجانِبِ بَعضِها."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ الدَّفتَرَ عَلى المَكتَبِ.",
+   "caption": "وَضَعَ الدَّفتَرَ\\Nعَلى المَكتَبِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.333333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: صارَتِ الغُرفَةُ جاهِزَةً لِلغَدِ.",
+   "caption": "قالَت أُمُّهُ: صارَتِ\\Nالغُرفَةُ جاهِزَةً لِلغَدِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ وَجَدَ كُلَّ شَيءٍ في مَكانِهِ.",
+   "caption": "في الصَّباحِ وَجَدَ\\Nكُلَّ شَيءٍ في مَكانِهِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.416666666666666,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: الدَّفتَرُ أَمامي وَالحِذاءُ عِندَ البابِ.",
+   "caption": "قالَ: الدَّفتَرُ أَمامي\\Nوَالحِذاءُ عِندَ البابِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.375,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: التَّرتيبُ يوفِرُ الوَقتَ يا عادِل.",
+   "caption": "قالَ الجَدُّ: التَّرتيبُ\\Nيوفِرُ الوَقتَ يا عادِل."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.958333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَساءِ رَتَّبَ عادِلٌ أَشياءَهُ بِلا طَلَبٍ.",
+   "caption": "في المَساءِ رَتَّبَ عادِلٌ\\Nأَشياءَهُ بِلا طَلَبٍ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.916666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: رَأَيتُكَ رَتَّبتَ وَحدَكَ.",
+   "caption": "قالَت أُمُّهُ: رَأَيتُكَ\\Nرَتَّبتَ وَحدَكَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ التَّرتيبَ قَبلَ النَّومِ يُريحُ الصَّباحَ.",
+   "caption": "لِأَنَّ التَّرتيبَ قَبلَ\\Nالنَّومِ يُريحُ الصَّباحَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep67_s01.mp3",
+   "audio/ep67_s02.mp3",
+   "audio/ep67_s03.mp3",
+   "audio/ep67_s04.mp3",
+   "audio/ep67_s05.mp3",
+   "audio/ep67_s06.mp3",
+   "audio/ep67_s07.mp3",
+   "audio/ep67_s08.mp3",
+   "audio/ep67_s09.mp3",
+   "audio/ep67_s10.mp3",
+   "audio/ep67_s11.mp3",
+   "audio/ep67_s12.mp3",
+   "audio/ep67_s13.mp3",
+   "audio/ep67_s14.mp3",
+   "audio/ep67_s15.mp3",
+   "audio/ep67_s16.mp3",
+   "audio/ep67_s17.mp3",
+   "audio/ep67_s18.mp3",
+   "audio/ep67_s19.mp3",
+   "audio/ep67_s20.mp3",
+   "audio/ep67_s21.mp3",
+   "audio/ep67_s22.mp3",
+   "audio/ep67_s23.mp3",
+   "audio/ep67_s24.mp3",
+   "audio/ep67_s25.mp3",
+   "audio/ep67_s26.mp3",
+   "audio/ep67_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

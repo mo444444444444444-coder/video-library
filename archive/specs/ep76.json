@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep76",
+  "slug": "alitidhar_ind_alkhata",
+  "title": "الاِعتِذارُ عِندَ الخَطَأ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن خَيطِ طائِرَةٍ",
+  "moral": "الاِعتِذارُ يُصلِحُ ما كَسَرَهُ الخَطَأُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 137,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.24,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ سالِمٌ يُطَيِّرُ طائِرَةً وَرَقِيَّةً في الفِناءِ.",
+   "caption": "كانَ سالِمٌ يُطَيِّرُ طائِرَةً\\Nوَرَقِيَّةً في الفِناءِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.23,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَرى عادِلٌ خَلفَ الكُرَةِ بِسُرعَةٍ.",
+   "caption": "جَرى عادِلٌ خَلفَ\\Nالكُرَةِ بِسُرعَةٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.38,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "داسَ عَلى الطّائِرَةِ فَانقَطَعَ خَيطُها.",
+   "caption": "داسَ عَلى الطّائِرَةِ\\Nفَانقَطَعَ خَيطُها."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: طائِرَتي! لِماذا دُستَ عَلَيها؟",
+   "caption": "قالَ سالِمٌ: طائِرَتي!\\Nلِماذا دُستَ عَلَيها؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.81,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الرِّيحُ جَرَّتها إِلى رِجلي.",
+   "caption": "قالَ عادِلٌ: الرِّيحُ\\Nجَرَّتها إِلى رِجلي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.26,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ سالِمٌ إِلى الوَرَقِ المُمَزَّقِ.",
+   "caption": "نَظَرَ سالِمٌ إِلى\\Nالوَرَقِ المُمَزَّقِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.14,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: أَنا صَنَعتُها بِأَمسِ.",
+   "caption": "قالَ: أَنا\\Nصَنَعتُها بِأَمسِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.97,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ عادِلٌ وَلَم يَعتَذِر.",
+   "caption": "سَكَتَ عادِلٌ\\Nوَلَم يَعتَذِر."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 6.82,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ سالِمٌ الوَرَقَ وَمَشى.",
+   "caption": "أَخَذَ سالِمٌ\\Nالوَرَقَ وَمَشى."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.11,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ وَحدَهُ في الفِناءِ.",
+   "caption": "جَلَسَ عادِلٌ\\Nوَحدَهُ في الفِناءِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.74,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: أَنا الَّذي دُستُ عَلَيها.",
+   "caption": "قالَ لِنَفسِهِ: أَنا\\Nالَّذي دُستُ عَلَيها."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.78,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: وَلَكِنّي قُلتُ إِنَّ الرِّيحَ فَعَلَت.",
+   "caption": "قالَ: وَلَكِنّي قُلتُ\\Nإِنَّ الرِّيحَ فَعَلَت."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.87,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ الجَدُّ وَجَلَسَ بِجانِبِهِ.",
+   "caption": "جاءَ الجَدُّ\\Nوَجَلَسَ بِجانِبِهِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.38,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: أَرى في يَدِكَ خَيطًا.",
+   "caption": "قالَ الجَدُّ: أَرى\\Nفي يَدِكَ خَيطًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.69,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: خَيطُ طائِرَةِ سالِم.",
+   "caption": "قالَ عادِلٌ: خَيطُ\\Nطائِرَةِ سالِم."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.35,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: وَماذا قالَ سالِم؟",
+   "caption": "قالَ الجَدُّ: وَماذا\\Nقالَ سالِم؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.82,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: قالَ إِنّي دُستُ عَلَيها، وَأَنا أَنكَرتُ.",
+   "caption": "قالَ عادِلٌ: قالَ إِنّي دُستُ\\Nعَلَيها، وَأَنا أَنكَرتُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.42,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الاِعتِذارُ يَأتيكَ قَبلَ أَن يَطلُبَهُ مِنكَ سالِم.",
+   "caption": "قالَ الجَدُّ: الاِعتِذارُ يَأتيكَ\\Nقَبلَ أَن يَطلُبَهُ مِنكَ سالِم."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.11,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَخافُ أَن يَغضَب.",
+   "caption": "قالَ عادِلٌ: أَخافُ\\Nأَن يَغضَب."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.24,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الغُصنُ الَّذي لا يَنحَني يَنكَسِر.",
+   "caption": "قالَ الجَدُّ: الغُصنُ\\Nالَّذي لا يَنحَني يَنكَسِر."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.42,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قامَ عادِلٌ وَذَهَبَ إِلى بَيتِ سالِم.",
+   "caption": "قامَ عادِلٌ وَذَهَبَ\\Nإِلى بَيتِ سالِم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.41,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: يا سالِم، أَنا دُستُ عَلى طائِرَتِكَ.",
+   "caption": "قالَ: يا سالِم، أَنا\\Nدُستُ عَلى طائِرَتِكَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.6,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: وَقُلتُ إِنَّ الرِّيحَ فَعَلَت، وَهَذَا خَطَأٌ.",
+   "caption": "قالَ: وَقُلتُ إِنَّ الرِّيحَ\\Nفَعَلَت، وَهَذَا خَطَأٌ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ سالِمٌ إِلَيهِ ثُمَّ ابتَسَمَ.",
+   "caption": "نَظَرَ سالِمٌ إِلَيهِ\\Nثُمَّ ابتَسَمَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.11,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: هَيّا نُصلِحها مَعًا.",
+   "caption": "قالَ: هَيّا\\Nنُصلِحها مَعًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.78,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَلصَقا الوَرَقَ وَرَبَطا الخَيطَ مِن جَديدٍ.",
+   "caption": "أَلصَقا الوَرَقَ وَرَبَطا\\Nالخَيطَ مِن جَديدٍ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 6.82,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "طارَتِ الطّائِرَةُ فَوقَ الحائِطِ.",
+   "caption": "طارَتِ الطّائِرَةُ\\Nفَوقَ الحائِطِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep76_s01.mp3",
+   "audio/ep76_s02.mp3",
+   "audio/ep76_s03.mp3",
+   "audio/ep76_s04.mp3",
+   "audio/ep76_s05.mp3",
+   "audio/ep76_s06.mp3",
+   "audio/ep76_s07.mp3",
+   "audio/ep76_s08.mp3",
+   "audio/ep76_s09.mp3",
+   "audio/ep76_s10.mp3",
+   "audio/ep76_s11.mp3",
+   "audio/ep76_s12.mp3",
+   "audio/ep76_s13.mp3",
+   "audio/ep76_s14.mp3",
+   "audio/ep76_s15.mp3",
+   "audio/ep76_s16.mp3",
+   "audio/ep76_s17.mp3",
+   "audio/ep76_s18.mp3",
+   "audio/ep76_s19.mp3",
+   "audio/ep76_s20.mp3",
+   "audio/ep76_s21.mp3",
+   "audio/ep76_s22.mp3",
+   "audio/ep76_s23.mp3",
+   "audio/ep76_s24.mp3",
+   "audio/ep76_s25.mp3",
+   "audio/ep76_s26.mp3",
+   "audio/ep76_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

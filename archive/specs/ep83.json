@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep83",
+  "slug": "alijtihad_filtalab",
+  "title": "الاِجتِهادُ في الطَّلَب",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن عَشرِ مُحاوَلاتٍ",
+  "moral": "الاِجتِهادُ يَفتَحُ البابَ وَالتَّكرارُ يُعلِّمُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 105,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.22,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: اُكتُبوا اسمَ القَريَةِ في الدَّفتَرِ.",
+   "caption": "قالَ المُدَرِّسُ: اُكتُبوا\\Nاسمَ القَريَةِ في الدَّفتَرِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.81,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَتَبَ عادِلٌ اسْمَهُ ثُمَّ خَطِئَ في الحُروفِ.",
+   "caption": "كَتَبَ عادِلٌ اسْمَهُ\\Nثُمَّ خَطِئَ في الحُروفِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "شَطَبَ الوَرَقَةَ وَقالَ: لا أَقدِر.",
+   "caption": "شَطَبَ الوَرَقَةَ\\Nوَقالَ: لا أَقدِر."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.69,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: اُكتُبها مَرَّةً أُخرى.",
+   "caption": "قالَ المُدَرِّسُ: اُكتُبها\\Nمَرَّةً أُخرى."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.71,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: خَطّي سَيِّئٌ يا أُستاذ.",
+   "caption": "قالَ عادِلٌ: خَطّي\\Nسَيِّئٌ يا أُستاذ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.26,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: الخَطُّ يَتحَسَّنُ بِالتَّكرارِ.",
+   "caption": "قالَ المُدَرِّسُ: الخَطُّ\\Nيَتحَسَّنُ بِالتَّكرارِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.3,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في البَيتِ جَلَسَ عادِلٌ عَلى المَكتَبِ.",
+   "caption": "في البَيتِ جَلَسَ\\Nعادِلٌ عَلى المَكتَبِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.85,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "كَتَبَ اسمَهُ عَشرَ مَرّاتٍ.",
+   "caption": "كَتَبَ اسمَهُ\\Nعَشرَ مَرّاتٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 6.97,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَرَّةِ الثّانِيَةِ كانَ أَفضَلَ.",
+   "caption": "في المَرَّةِ الثّانِيَةِ\\Nكانَ أَفضَلَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.26,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَرَّةِ العاشِرَةِ صارَ واضِحًا.",
+   "caption": "في المَرَّةِ العاشِرَةِ\\Nصارَ واضِحًا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: التَّكرارُ يُعلِّمُ.",
+   "caption": "قالَ لِنَفسِهِ: التَّكرارُ\\Nيُعلِّمُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.28,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ إِلى الفَصلِ مُبتَسِمًا.",
+   "caption": "في الغَدِ جاءَ إِلى\\Nالفَصلِ مُبتَسِمًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.42,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: اُكتُب اسمَ القَريَةِ.",
+   "caption": "قالَ المُدَرِّسُ: اُكتُب\\Nاسمَ القَريَةِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.33,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَتَبَ عادِلٌ بِهُدوءٍ وَتَمَهُّلٍ.",
+   "caption": "كَتَبَ عادِلٌ\\Nبِهُدوءٍ وَتَمَهُّلٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 6.82,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ المُدَرِّسُ إِلى الوَرَقَةِ.",
+   "caption": "نَظَرَ المُدَرِّسُ\\Nإِلى الوَرَقَةِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.62,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: هَذَا خَطٌّ جَميلٌ يا عادِل.",
+   "caption": "قالَ: هَذَا خَطٌّ\\Nجَميلٌ يا عادِل."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.11,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: تَدَرَّبتُ في البَيتِ.",
+   "caption": "قالَ عادِلٌ: تَدَرَّبتُ\\Nفي البَيتِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.45,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: الجُهدُ لا يَضيعُ.",
+   "caption": "قالَ المُدَرِّسُ: الجُهدُ\\Nلا يَضيعُ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.02,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سَأَلَ سالِمٌ: كَيفَ كَتَبتَها بِهَذَا الشَّكلِ؟",
+   "caption": "سَأَلَ سالِمٌ: كَيفَ\\Nكَتَبتَها بِهَذَا الشَّكلِ؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.34,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: كَتَبتُها عَشرَ مَرّاتٍ كُلَّ يَومٍ.",
+   "caption": "قالَ عادِلٌ: كَتَبتُها\\Nعَشرَ مَرّاتٍ كُلَّ يَومٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.4,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: سَأُجَرِّبُ أَيضًا.",
+   "caption": "قالَ سالِمٌ: سَأُجَرِّبُ\\Nأَيضًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعدَ أُسبوعٍ كَتَبَ سالِمٌ اسمَهُ جَميلًا.",
+   "caption": "بَعدَ أُسبوعٍ كَتَبَ\\Nسالِمٌ اسمَهُ جَميلًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.93,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: الاِجتِهادُ يَفتَحُ البابَ.",
+   "caption": "قالَ المُدَرِّسُ: الاِجتِهادُ\\Nيَفتَحُ البابَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.02,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ حَكى عادِلٌ لِجَدِّهِ.",
+   "caption": "في المَغرِبِ حَكى\\Nعادِلٌ لِجَدِّهِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.83,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: كُلُّ عالِمٍ كانَ مُبتَدِئًا.",
+   "caption": "قالَ الجَدُّ: كُلُّ\\Nعالِمٍ كانَ مُبتَدِئًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَن أَقولَ لا أَقدِرُ بَعدَ اليَومِ.",
+   "caption": "قالَ عادِلٌ: لَن أَقولَ\\Nلا أَقدِرُ بَعدَ اليَومِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.88,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: قُل سَأُحاوِلُ مَرَّةً أُخرى.",
+   "caption": "قالَ الجَدُّ: قُل\\Nسَأُحاوِلُ مَرَّةً أُخرى."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep83_s01.mp3",
+   "audio/ep83_s02.mp3",
+   "audio/ep83_s03.mp3",
+   "audio/ep83_s04.mp3",
+   "audio/ep83_s05.mp3",
+   "audio/ep83_s06.mp3",
+   "audio/ep83_s07.mp3",
+   "audio/ep83_s08.mp3",
+   "audio/ep83_s09.mp3",
+   "audio/ep83_s10.mp3",
+   "audio/ep83_s11.mp3",
+   "audio/ep83_s12.mp3",
+   "audio/ep83_s13.mp3",
+   "audio/ep83_s14.mp3",
+   "audio/ep83_s15.mp3",
+   "audio/ep83_s16.mp3",
+   "audio/ep83_s17.mp3",
+   "audio/ep83_s18.mp3",
+   "audio/ep83_s19.mp3",
+   "audio/ep83_s20.mp3",
+   "audio/ep83_s21.mp3",
+   "audio/ep83_s22.mp3",
+   "audio/ep83_s23.mp3",
+   "audio/ep83_s24.mp3",
+   "audio/ep83_s25.mp3",
+   "audio/ep83_s26.mp3",
+   "audio/ep83_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

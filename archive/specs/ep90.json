@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep90",
+  "slug": "hadiqat-adil",
+  "title": "حَديقَةُ عادِل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن بُذورٍ وَماءٍ",
+  "moral": "كُلُّ شَيءٍ زَرَعتَهُ بِيَدِكَ يَكبُرُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.02,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَرادَ عادِلٌ حَديقَةً صَغيرَةً في دارِهِ.",
+   "caption": "أَرادَ عادِلٌ حَديقَةً\\Nصَغيرَةً في دارِهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.78,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: سَأَزرَعُ فيها خُضارًا.",
+   "caption": "قالَ: سَأَزرَعُ\\Nفيها خُضارًا."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.32,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "طَلَبَ مِن أَخيهِ أَن يَحفِرَ الأَرضَ.",
+   "caption": "طَلَبَ مِن أَخيهِ\\Nأَن يَحفِرَ الأَرضَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.47,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "طَلَبَ مِن أُمِّهِ أَن تَشتَرِيَ البُذورَ.",
+   "caption": "طَلَبَ مِن أُمِّهِ\\Nأَن تَشتَرِيَ البُذورَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "زَرَعَ البُذورَ ثُمَّ نَسِيَها.",
+   "caption": "زَرَعَ البُذورَ\\Nثُمَّ نَسِيَها."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.23,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: سَيَسقيها المَطَرُ.",
+   "caption": "قالَ: سَيَسقيها\\Nالمَطَرُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.25,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مَرَّت ثَلاثَةُ أَيّامٍ بِلا ماءٍ.",
+   "caption": "مَرَّت ثَلاثَةُ\\Nأَيّامٍ بِلا ماءٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 6.82,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ذَبَلَتِ البُذورُ في الأَرضِ.",
+   "caption": "ذَبَلَتِ البُذورُ\\Nفي الأَرضِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.78,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ عادِلٌ إِلى الحَديقَةِ فَحَزِنَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nالحَديقَةِ فَحَزِنَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: مَن زَرَعَ بِيَدِهِ سَقى بِنَفسِهِ.",
+   "caption": "قالَ الجَدُّ: مَن زَرَعَ\\Nبِيَدِهِ سَقى بِنَفسِهِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.71,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: كُنتُ أَنتَظِرُ غَيري.",
+   "caption": "قالَ عادِلٌ: كُنتُ\\Nأَنتَظِرُ غَيري."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.18,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ حَفَرَ الأَرضَ بِنَفسِهِ.",
+   "caption": "في الغَدِ حَفَرَ\\Nالأَرضَ بِنَفسِهِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.72,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "غَرَسَ البُذورَ بِيَدِهِ.",
+   "caption": "غَرَسَ\\Nالبُذورَ بِيَدِهِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.18,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَبَ الماءَ في دَلوٍ صَغيرٍ.",
+   "caption": "جَلَبَ الماءَ\\Nفي دَلوٍ صَغيرٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.18,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سَقى كُلَّ يَومٍ في الصَّباحِ.",
+   "caption": "سَقى كُلَّ يَومٍ\\Nفي الصَّباحِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.71,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "بَعدَ أُسبوعٍ ظَهَرَت وَرَقَةٌ خَضراءُ.",
+   "caption": "بَعدَ أُسبوعٍ ظَهَرَت\\Nوَرَقَةٌ خَضراءُ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.88,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرِحَ عادِلٌ وَقالَ: نَبَتَت.",
+   "caption": "فَرِحَ عادِلٌ\\Nوَقالَ: نَبَتَت."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.64,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعدَ شَهرٍ صارَتِ الحَديقَةُ خَضراءَ.",
+   "caption": "بَعدَ شَهرٍ صارَتِ\\Nالحَديقَةُ خَضراءَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.73,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ أَخوهُ وَقالَ: مَن سَقاها؟",
+   "caption": "جاءَ أَخوهُ\\Nوَقالَ: مَن سَقاها؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.64,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا كُلَّ صَباحٍ.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nكُلَّ صَباحٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.12,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: العَمَلُ يُعَلِّمُ صاحِبَهُ.",
+   "caption": "قالَ الجَدُّ: العَمَلُ\\Nيُعَلِّمُ صاحِبَهُ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.71,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قَطَفَ عادِلٌ خُضارًا مِن حَديقَتِهِ.",
+   "caption": "قَطَفَ عادِلٌ خُضارًا\\Nمِن حَديقَتِهِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.16,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَهُ إِلى البَيتِ وَغَسَلَهُ.",
+   "caption": "أَخَذَهُ إِلى\\Nالبَيتِ وَغَسَلَهُ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.68,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: هَذَا مِن حَديقَتِكَ؟",
+   "caption": "قالَت أُمُّهُ: هَذَا\\Nمِن حَديقَتِكَ؟"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.62,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: زَرَعتُهُ وَسَقَيتُهُ بِنَفسي.",
+   "caption": "قالَ عادِلٌ: زَرَعتُهُ\\Nوَسَقَيتُهُ بِنَفسي."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.71,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ في الحَديقَةِ.",
+   "caption": "في المَغرِبِ جَلَسَ\\Nعادِلٌ في الحَديقَةِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.81,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: ما زَرَعتُهُ بِيَدي أَحَبُّ إِلَيَّ.",
+   "caption": "قالَ لِنَفسِهِ: ما زَرَعتُهُ\\Nبِيَدي أَحَبُّ إِلَيَّ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep90_s01.mp3",
+   "audio/ep90_s02.mp3",
+   "audio/ep90_s03.mp3",
+   "audio/ep90_s04.mp3",
+   "audio/ep90_s05.mp3",
+   "audio/ep90_s06.mp3",
+   "audio/ep90_s07.mp3",
+   "audio/ep90_s08.mp3",
+   "audio/ep90_s09.mp3",
+   "audio/ep90_s10.mp3",
+   "audio/ep90_s11.mp3",
+   "audio/ep90_s12.mp3",
+   "audio/ep90_s13.mp3",
+   "audio/ep90_s14.mp3",
+   "audio/ep90_s15.mp3",
+   "audio/ep90_s16.mp3",
+   "audio/ep90_s17.mp3",
+   "audio/ep90_s18.mp3",
+   "audio/ep90_s19.mp3",
+   "audio/ep90_s20.mp3",
+   "audio/ep90_s21.mp3",
+   "audio/ep90_s22.mp3",
+   "audio/ep90_s23.mp3",
+   "audio/ep90_s24.mp3",
+   "audio/ep90_s25.mp3",
+   "audio/ep90_s26.mp3",
+   "audio/ep90_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

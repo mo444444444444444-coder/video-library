@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep77",
+  "slug": "birr_alwalidayn",
+  "title": "بِرُّ الوالِدَين",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن يَومٍ ساعَدَ فيهِ أُمَّهُ",
+  "moral": "بِرُّ الوالِدَينِ أَوَّلُ الخَيرِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.43,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَت أُمُّ عادِلٍ تَعمَلُ في البَيتِ مِنَ الصَّباحِ.",
+   "caption": "كانَت أُمُّ عادِلٍ تَعمَلُ\\Nفي البَيتِ مِنَ الصَّباحِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: أَشعُرُ بِتَعَبٍ يا عادِل.",
+   "caption": "قالَت: أَشعُرُ\\Nبِتَعَبٍ يا عادِل."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.38,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَأَلعَبُ قَليلاً في الفِناءِ.",
+   "caption": "قالَ عادِلٌ: سَأَلعَبُ\\Nقَليلاً في الفِناءِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.44,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "خَرَجَ وَتَرَكَ أُمَّهُ وَحدَها.",
+   "caption": "خَرَجَ وَتَرَكَ\\Nأُمَّهُ وَحدَها."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.32,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَأى الماءَ يَنتَظِرُ في الدَّلوِ.",
+   "caption": "رَأى الماءَ يَنتَظِرُ\\Nفي الدَّلوِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.01,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَرَأى الخُبزَ عَلى النَّارِ.",
+   "caption": "وَرَأى الخُبزَ\\Nعَلى النَّارِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.09,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: أُمّي تَعمَلُ وَحدَها.",
+   "caption": "قالَ لِنَفسِهِ: أُمّي\\Nتَعمَلُ وَحدَها."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.32,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَجَعَ إِلى البَيتِ بِهُدوءٍ.",
+   "caption": "رَجَعَ إِلى\\Nالبَيتِ بِهُدوءٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.08,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَفَعَ الدَّلوَ إِلى المَطبَخِ.",
+   "caption": "رَفَعَ الدَّلوَ\\Nإِلى المَطبَخِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.13,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَطفَأَ النَّارَ تَحتَ الخُبزِ.",
+   "caption": "أَطفَأَ النَّارَ\\Nتَحتَ الخُبزِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.59,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: مَن فَعَلَ هَذَا؟",
+   "caption": "قالَت أُمُّهُ: مَن\\Nفَعَلَ هَذَا؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.49,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا يا أُمّي.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nيا أُمّي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.76,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَت إِلَيهِ وَقالَت: شُكرًا يا وَلَدي.",
+   "caption": "نَظَرَت إِلَيهِ\\Nوَقالَت: شُكرًا يا وَلَدي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.85,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: اِرتاحي أَنتِ اليَوم.",
+   "caption": "قالَ عادِلٌ: اِرتاحي\\Nأَنتِ اليَوم."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.18,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَلَسَت أُمُّهُ عَلى الدَّكَّةِ.",
+   "caption": "جَلَسَت أُمُّهُ\\Nعَلى الدَّكَّةِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.42,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَحضَرَ لَها عادِلٌ كُوبَ شايٍ.",
+   "caption": "أَحضَرَ لَها عادِلٌ\\Nكُوبَ شايٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.8,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: هَذَا أَحلى شايٍ شَرِبتُهُ.",
+   "caption": "قالَت: هَذَا أَحلى\\Nشايٍ شَرِبتُهُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.54,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في العَصرِ جاءَ الأَبُ مِنَ العَمَلِ.",
+   "caption": "في العَصرِ جاءَ\\Nالأَبُ مِنَ العَمَلِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.16,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: البَيتُ مُرَتَّبٌ اليَوم.",
+   "caption": "قالَ الأَبُ: البَيتُ\\Nمُرَتَّبٌ اليَوم."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.85,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: عادِلٌ ساعَدَني.",
+   "caption": "قالَت أُمُّهُ: عادِلٌ\\Nساعَدَني."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.21,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: بارَكَ اللَّهُ فيكَ يا وَلَدي.",
+   "caption": "قالَ الأَبُ: بارَكَ\\Nاللَّهُ فيكَ يا وَلَدي."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.14,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أُمّي تَتعَبُ كُلَّ يَومٍ.",
+   "caption": "قالَ عادِلٌ: أُمّي\\Nتَتعَبُ كُلَّ يَومٍ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الأَبُ: وَبِرُّ الوالِدَينِ أَوَّلُ الخَيرِ.",
+   "caption": "قالَ الأَبُ: وَبِرُّ\\Nالوالِدَينِ أَوَّلُ الخَيرِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.25,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جَلَسوا جَميعًا.",
+   "caption": "في المَغرِبِ\\Nجَلَسوا جَميعًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.91,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَأُساعِدُكِ كُلَّ يَومٍ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: سَأُساعِدُكِ\\Nكُلَّ يَومٍ يا أُمّي."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.68,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: وَأَنا أَدعو لَكَ.",
+   "caption": "قالَت أُمُّهُ: وَأَنا\\Nأَدعو لَكَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.14,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَأَنا أَحَبُّكِ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: وَأَنا\\Nأَحَبُّكِ يا أُمّي."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep77_s01.mp3",
+   "audio/ep77_s02.mp3",
+   "audio/ep77_s03.mp3",
+   "audio/ep77_s04.mp3",
+   "audio/ep77_s05.mp3",
+   "audio/ep77_s06.mp3",
+   "audio/ep77_s07.mp3",
+   "audio/ep77_s08.mp3",
+   "audio/ep77_s09.mp3",
+   "audio/ep77_s10.mp3",
+   "audio/ep77_s11.mp3",
+   "audio/ep77_s12.mp3",
+   "audio/ep77_s13.mp3",
+   "audio/ep77_s14.mp3",
+   "audio/ep77_s15.mp3",
+   "audio/ep77_s16.mp3",
+   "audio/ep77_s17.mp3",
+   "audio/ep77_s18.mp3",
+   "audio/ep77_s19.mp3",
+   "audio/ep77_s20.mp3",
+   "audio/ep77_s21.mp3",
+   "audio/ep77_s22.mp3",
+   "audio/ep77_s23.mp3",
+   "audio/ep77_s24.mp3",
+   "audio/ep77_s25.mp3",
+   "audio/ep77_s26.mp3",
+   "audio/ep77_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

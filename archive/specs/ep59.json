@@ -1,0 +1,311 @@
+{
+ "episode": {
+  "id": "ep59",
+  "slug": "silat_alrahim_wa_ziyarat_almareed",
+  "title": "بابُ الخالَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن زِيارَةِ المَريضِ وَصِلَةِ الرَّحِم",
+  "moral": "الرَّحِمُ تُوصَلُ وَلا تُقطَعُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَلعَبُ في الفِناءِ وَأُمُّهُ تُناديهِ.",
+   "caption": "عادِلٌ يَلعَبُ في الفِناءِ\\Nوَأُمُّهُ تُناديهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.583333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: خالَتُكَ مَريضَةٌ يا عادِل.",
+   "caption": "قالَت أُمُّهُ: خالَتُكَ\\Nمَريضَةٌ يا عادِل."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا أَلعَبُ الآنَ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nأَلعَبُ الآنَ يا أُمّي."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.208333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: الزِّيارَةُ قَليلَةٌ وَاللَّعبُ يَبقى.",
+   "caption": "قالَت أُمُّهُ: الزِّيارَةُ\\Nقَليلَةٌ وَاللَّعبُ يَبقى."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: مَن يَصِلُ رَحِمَهُ يَجِد قَلبًا قَريبًا.",
+   "caption": "قالَ الجَدُّ: مَن يَصِلُ\\Nرَحِمَهُ يَجِد قَلبًا قَريبًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.833333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الكُرَةِ ثُمَّ وَضَعَها عَلى الأَرضِ.",
+   "caption": "نَظَرَ عادِلٌ إِلى الكُرَةِ\\Nثُمَّ وَضَعَها عَلى الأَرضِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.208333333333334,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: حاضِرٌ يا أُمّي، نَذهَبُ الآنَ.",
+   "caption": "قالَ عادِلٌ: حاضِرٌ\\Nيا أُمّي، نَذهَبُ الآنَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَشَيا في الشَّارِعِ وَالسَّلَّةُ في يَدِ عادِلٍ.",
+   "caption": "مَشَيا في الشَّارِعِ\\Nوَالسَّلَّةُ في يَدِ عادِلٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في السَّلَّةِ بُرتُقالٌ وَكِتابٌ صَغيرٌ.",
+   "caption": "في السَّلَّةِ بُرتُقالٌ\\Nوَكِتابٌ صَغيرٌ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَصَلا إِلى بابِ الخالَةِ وَقَرَعا البابَ.",
+   "caption": "وَصَلا إِلى بابِ\\Nالخالَةِ وَقَرَعا البابَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَت الخالَةُ البابَ وَهيَ تَتَعَبُ.",
+   "caption": "فَتَحَت الخالَةُ\\Nالبابَ وَهيَ تَتَعَبُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.458333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت الخالَةُ: عادِل! جاءَ يَزورُني.",
+   "caption": "قالَت الخالَةُ: عادِل!\\Nجاءَ يَزورُني."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ جانِبَ السَّريرِ بِهُدوءٍ.",
+   "caption": "جَلَسَ عادِلٌ جانِبَ\\Nالسَّريرِ بِهُدوءٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: كَيفَ حالُكِ يا خالَتي؟",
+   "caption": "قالَ عادِلٌ: كَيفَ\\Nحالُكِ يا خالَتي؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: أَشعُرُ بِتَعَبٍ في ظَهري.",
+   "caption": "قالَت: أَشعُرُ\\Nبِتَعَبٍ في ظَهري."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قَرَأَ لَها عادِلٌ مِنَ الكِتابِ الصَّغيرِ.",
+   "caption": "قَرَأَ لَها عادِلٌ مِنَ\\Nالكِتابِ الصَّغيرِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.625,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ضَحِكَت الخالَةُ وَقالَت: صَوتُكَ جَميلٌ.",
+   "caption": "ضَحِكَت الخالَةُ\\Nوَقالَت: صَوتُكَ جَميلٌ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.541666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: الزِّيارَةُ تُخَفِّفُ التَّعَبَ.",
+   "caption": "قالَت أُمُّهُ: الزِّيارَةُ\\Nتُخَفِّفُ التَّعَبَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قامَ عادِلٌ وَسَقى لَها كُوبَ ماءٍ.",
+   "caption": "قامَ عادِلٌ وَسَقى\\Nلَها كُوبَ ماءٍ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.25,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت الخالَةُ: شُكرًا يا عادِل، أَنتَ قَريبٌ.",
+   "caption": "قالَت الخالَةُ: شُكرًا\\Nيا عادِل، أَنتَ قَريبٌ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الطَّريقِ قالَ عادِلٌ: سَأَعودُ غَدًا.",
+   "caption": "في الطَّريقِ\\Nقالَ عادِلٌ: سَأَعودُ غَدًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: وَهَذَا هُوَ الخَيرُ كُلُّهُ.",
+   "caption": "قالَت أُمُّهُ: وَهَذَا\\Nهُوَ الخَيرُ كُلُّهُ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ جاءَ عادِلٌ وَمَعَهُ بُرتُقالٌ.",
+   "caption": "في الغَدِ جاءَ عادِلٌ\\Nوَمَعَهُ بُرتُقالٌ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَجَدَ الخالَةَ تَمشي في الغُرفَةِ.",
+   "caption": "وَجَدَ الخالَةَ\\Nتَمشي في الغُرفَةِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: قَد شَفاني اللهُ وَزِيارَتُكَ يا عادِل.",
+   "caption": "قالَت: قَد شَفاني اللهُ\\Nوَزِيارَتُكَ يا عادِل."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَن أَترُكَ بابَ خالَتي مُغلَقًا.",
+   "caption": "قالَ عادِلٌ: لَن أَترُكَ\\Nبابَ خالَتي مُغلَقًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الرَّحِمَ تُوصَلُ وَلا تُقطَعُ.",
+   "caption": "لِأَنَّ الرَّحِمَ\\Nتُوصَلُ وَلا تُقطَعُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep59_s01.mp3",
+   "audio/ep59_s02.mp3",
+   "audio/ep59_s03.mp3",
+   "audio/ep59_s04.mp3",
+   "audio/ep59_s05.mp3",
+   "audio/ep59_s06.mp3",
+   "audio/ep59_s07.mp3",
+   "audio/ep59_s08.mp3",
+   "audio/ep59_s09.mp3",
+   "audio/ep59_s10.mp3",
+   "audio/ep59_s11.mp3",
+   "audio/ep59_s12.mp3",
+   "audio/ep59_s13.mp3",
+   "audio/ep59_s14.mp3",
+   "audio/ep59_s15.mp3",
+   "audio/ep59_s16.mp3",
+   "audio/ep59_s17.mp3",
+   "audio/ep59_s18.mp3",
+   "audio/ep59_s19.mp3",
+   "audio/ep59_s20.mp3",
+   "audio/ep59_s21.mp3",
+   "audio/ep59_s22.mp3",
+   "audio/ep59_s23.mp3",
+   "audio/ep59_s24.mp3",
+   "audio/ep59_s25.mp3",
+   "audio/ep59_s26.mp3",
+   "audio/ep59_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

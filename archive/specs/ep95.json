@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep95",
+  "slug": "nahnu-ma3an",
+  "title": "نَحنُ مَعًا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن حَجَرٍ ثَقيلٍ",
+  "moral": "العَمَلُ مَعًا يُنجِزُ أَكثَرَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 134
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: نُريدُ حَجَرًا كَبيرًا لِلحَديقَةِ.",
+   "caption": "قالَ المُدَرِّسُ: نُريدُ\\Nحَجَرًا كَبيرًا لِلحَديقَةِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.13,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا أَجلِبُهُ وَحدي.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nأَجلِبُهُ وَحدي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.07,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ذَهَبَ إِلى ساحَةِ المَدرَسَةِ.",
+   "caption": "ذَهَبَ إِلى\\Nساحَةِ المَدرَسَةِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.6,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حاوَلَ أَن يَرفَعَ الحَجَرَ فَلَم يَقدِر.",
+   "caption": "حاوَلَ أَن يَرفَعَ\\Nالحَجَرَ فَلَم يَقدِر."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.72,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "دَفَعَهُ بِيَدَيهِ فَتَحَرَّكَ قَليلًا.",
+   "caption": "دَفَعَهُ بِيَدَيهِ\\Nفَتَحَرَّكَ قَليلًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.67,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: الحَجَرُ ثَقيلٌ جِدًّا.",
+   "caption": "قالَ: الحَجَرُ\\Nثَقيلٌ جِدًّا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.74,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ سالِمٌ وَقالَ: أُساعِدُكَ.",
+   "caption": "جاءَ سالِمٌ\\Nوَقالَ: أُساعِدُكَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.22,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "دَفَعا مَعًا فَتَحَرَّكَ أَكثَرَ.",
+   "caption": "دَفَعا مَعًا\\Nفَتَحَرَّكَ أَكثَرَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.53,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: ما زالَ ثَقيلًا.",
+   "caption": "قالَ عادِلٌ: ما\\Nزالَ ثَقيلًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.82,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ وَلَدٌ ثالِثٌ وَدَفَعَ مَعَهُما.",
+   "caption": "جاءَ وَلَدٌ ثالِثٌ\\Nوَدَفَعَ مَعَهُما."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.1,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "تَحَرَّكَ الحَجَرُ إِلى الحَديقَةِ.",
+   "caption": "تَحَرَّكَ الحَجَرُ\\Nإِلى الحَديقَةِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ وَهُوَ يَبتَسِمُ: عَجيبٌ.",
+   "caption": "قالَ عادِلٌ وَهُوَ\\Nيَبتَسِمُ: عَجيبٌ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.03,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: ثَلاثَةٌ أَفضَلُ مِن واحِدٍ.",
+   "caption": "قالَ سالِمٌ: ثَلاثَةٌ\\Nأَفضَلُ مِن واحِدٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.29,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الأَولادُ وَهُم يَدفَعونَ.",
+   "caption": "ضَحِكَ الأَولادُ\\Nوَهُم يَدفَعونَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَصَلَ الحَجَرُ إِلى الحَديقَةِ.",
+   "caption": "وَصَلَ الحَجَرُ\\Nإِلى الحَديقَةِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.86,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: أَحسَنتُم جَميعًا.",
+   "caption": "قالَ المُدَرِّسُ: أَحسَنتُم\\Nجَميعًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لَم أَقدِر وَحدي.",
+   "caption": "قالَ عادِلٌ: لَم\\Nأَقدِر وَحدي."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.96,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: لا أَحَدَ يَقدِرُ وَحدَهُ.",
+   "caption": "قالَ المُدَرِّسُ: لا\\Nأَحَدَ يَقدِرُ وَحدَهُ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.14,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ جاءَ دورُ التَّنظيفِ.",
+   "caption": "في الغَدِ جاءَ\\Nدورُ التَّنظيفِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.36,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قَسَّمَ المُدَرِّسُ العَمَلَ بَينَهُم.",
+   "caption": "قَسَّمَ المُدَرِّسُ\\Nالعَمَلَ بَينَهُم."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 6.93,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَسَحَ عادِلٌ السَّبّورَةَ.",
+   "caption": "مَسَحَ عادِلٌ\\Nالسَّبّورَةَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.81,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَتَّبَ سالِمٌ الكُتُبَ.",
+   "caption": "رَتَّبَ سالِمٌ\\Nالكُتُبَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.24,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَمَعَ الوَلَدُ الثّالِثُ الأَوراقَ.",
+   "caption": "جَمَعَ الوَلَدُ\\Nالثّالِثُ الأَوراقَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.22,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "اِنتَهَوا قَبلَ نِهايَةِ الدَّرسِ.",
+   "caption": "اِنتَهَوا قَبلَ\\Nنِهايَةِ الدَّرسِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.73,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: العَمَلُ مَعًا يُنجِزُ سَريعًا.",
+   "caption": "قالَ المُدَرِّسُ: العَمَلُ\\Nمَعًا يُنجِزُ سَريعًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.58,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ في السّاحَةِ.",
+   "caption": "في المَغرِبِ جَلَسَ\\Nعادِلٌ في السّاحَةِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.54,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: سَأَطلُبُ المُساعَدَةَ دائِمًا.",
+   "caption": "قالَ لِنَفسِهِ: سَأَطلُبُ\\Nالمُساعَدَةَ دائِمًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep95_s01.mp3",
+   "audio/ep95_s02.mp3",
+   "audio/ep95_s03.mp3",
+   "audio/ep95_s04.mp3",
+   "audio/ep95_s05.mp3",
+   "audio/ep95_s06.mp3",
+   "audio/ep95_s07.mp3",
+   "audio/ep95_s08.mp3",
+   "audio/ep95_s09.mp3",
+   "audio/ep95_s10.mp3",
+   "audio/ep95_s11.mp3",
+   "audio/ep95_s12.mp3",
+   "audio/ep95_s13.mp3",
+   "audio/ep95_s14.mp3",
+   "audio/ep95_s15.mp3",
+   "audio/ep95_s16.mp3",
+   "audio/ep95_s17.mp3",
+   "audio/ep95_s18.mp3",
+   "audio/ep95_s19.mp3",
+   "audio/ep95_s20.mp3",
+   "audio/ep95_s21.mp3",
+   "audio/ep95_s22.mp3",
+   "audio/ep95_s23.mp3",
+   "audio/ep95_s24.mp3",
+   "audio/ep95_s25.mp3",
+   "audio/ep95_s26.mp3",
+   "audio/ep95_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

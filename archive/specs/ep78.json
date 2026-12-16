@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep78",
+  "slug": "husn_alsann",
+  "title": "حُسنُ الظَّنِّ بِالنّاس",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن كَلامٍ قَبلَ سُؤالٍ",
+  "moral": "حُسنُ الظَّنِّ راحَةٌ لِلقَلبِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 111,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.39,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَأى عادِلٌ سالِمًا يَفتَحُ حَقيبَتَهُ في الفَصلِ.",
+   "caption": "رَأى عادِلٌ سالِمًا يَفتَحُ\\Nحَقيبَتَهُ في الفَصلِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.46,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَخَذَ سالِمٌ نُقودًا مِنها وَخَرَجَ.",
+   "caption": "أَخَذَ سالِمٌ نُقودًا\\Nمِنها وَخَرَجَ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.49,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ لِنَفسِهِ: سالِمٌ يَأخُذُ نُقودي.",
+   "caption": "قالَ عادِلٌ لِنَفسِهِ: سالِمٌ\\Nيَأخُذُ نُقودي."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.55,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ لِأَصحابِهِ: سالِمٌ سارِق.",
+   "caption": "قالَ لِأَصحابِهِ: سالِمٌ\\Nسارِق."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 6.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "اِنتَشَرَ الكَلامُ في المَدرَسَةِ.",
+   "caption": "اِنتَشَرَ الكَلامُ\\Nفي المَدرَسَةِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.55,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَم يَلعَب سالِمٌ مَعَ أَحَدٍ في الفُسحَةِ.",
+   "caption": "لَم يَلعَب سالِمٌ مَعَ\\Nأَحَدٍ في الفُسحَةِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.58,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لِماذا لا يَتَكَلَّم؟",
+   "caption": "قالَ عادِلٌ: لِماذا\\Nلا يَتَكَلَّم؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.14,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ المُدَرِّسُ بِالكيسِ.",
+   "caption": "في الغَدِ جاءَ\\Nالمُدَرِّسُ بِالكيسِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.65,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: وَجَدتُ نُقودًا في الحَقيبَةِ.",
+   "caption": "قالَ: وَجَدتُ نُقودًا\\Nفي الحَقيبَةِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.31,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: مَن صاحِبُها؟",
+   "caption": "قالَ المُدَرِّسُ: مَن\\Nصاحِبُها؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سَكَتَ عادِلٌ وَنَظَرَ إِلى سالِمٍ.",
+   "caption": "سَكَتَ عادِلٌ\\Nوَنَظَرَ إِلى سالِمٍ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.7,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: النُّقودُ لِي يا أُستاذ.",
+   "caption": "قالَ سالِمٌ: النُّقودُ\\Nلِي يا أُستاذ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.43,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: وَمَن وَجَدَها؟",
+   "caption": "قالَ المُدَرِّسُ: وَمَن\\Nوَجَدَها؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.86,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: أَنا وَجَدتُها في الحَقيبَةِ.",
+   "caption": "قالَ سالِمٌ: أَنا\\Nوَجَدتُها في الحَقيبَةِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.1,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: لِماذا لَم تُخبِر أَحَدًا؟",
+   "caption": "قالَ المُدَرِّسُ: لِماذا\\Nلَم تُخبِر أَحَدًا؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.91,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: أَخَذتُها لِأُعطيَها لَكَ.",
+   "caption": "قالَ سالِمٌ: أَخَذتُها\\Nلِأُعطيَها لَكَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 6.76,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَرضِ.",
+   "caption": "نَظَرَ عادِلٌ\\Nإِلى الأَرضِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.65,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَنا ظَنَنتُ أَنَّهُ يَأخُذُها.",
+   "caption": "قالَ: أَنا ظَنَنتُ\\Nأَنَّهُ يَأخُذُها."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.3,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُدَرِّسُ: الظَّنُّ لَيسَ عِلمًا يا عادِل.",
+   "caption": "قالَ المُدَرِّسُ: الظَّنُّ\\Nلَيسَ عِلمًا يا عادِل."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.91,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: الكَلامُ قَبلَ السُّؤالِ ظُلمٌ.",
+   "caption": "قالَ: الكَلامُ قَبلَ\\Nالسُّؤالِ ظُلمٌ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 6.86,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قامَ عادِلٌ أَمامَ الفَصلِ.",
+   "caption": "قامَ عادِلٌ\\Nأَمامَ الفَصلِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.15,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَنا الَّذي قُلتُ إِنَّ سالِمًا سارِق.",
+   "caption": "قالَ: أَنا الَّذي قُلتُ\\Nإِنَّ سالِمًا سارِق."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 6.93,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: وَسالِمٌ بَريءٌ.",
+   "caption": "قالَ: وَسالِمٌ\\Nبَريءٌ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.58,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ سالِمٌ إِلَيهِ ثُمَّ مَدَّ يَدَهُ.",
+   "caption": "نَظَرَ سالِمٌ إِلَيهِ\\Nثُمَّ مَدَّ يَدَهُ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.17,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: لا بَأَسَ يا عادِل.",
+   "caption": "قالَ: لا بَأَسَ\\Nيا عادِل."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.3,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: حُسنُ الظَّنِّ راحَةٌ لِلقَلبِ.",
+   "caption": "قالَ المُدَرِّسُ: حُسنُ\\Nالظَّنِّ راحَةٌ لِلقَلبِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.78,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَلَن أَحكُمَ عَلى أَحَدٍ قَبلَ أَن أَسأَلَهُ.",
+   "caption": "قالَ عادِلٌ: وَلَن أَحكُمَ\\Nعَلى أَحَدٍ قَبلَ أَن أَسأَلَهُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep78_s01.mp3",
+   "audio/ep78_s02.mp3",
+   "audio/ep78_s03.mp3",
+   "audio/ep78_s04.mp3",
+   "audio/ep78_s05.mp3",
+   "audio/ep78_s06.mp3",
+   "audio/ep78_s07.mp3",
+   "audio/ep78_s08.mp3",
+   "audio/ep78_s09.mp3",
+   "audio/ep78_s10.mp3",
+   "audio/ep78_s11.mp3",
+   "audio/ep78_s12.mp3",
+   "audio/ep78_s13.mp3",
+   "audio/ep78_s14.mp3",
+   "audio/ep78_s15.mp3",
+   "audio/ep78_s16.mp3",
+   "audio/ep78_s17.mp3",
+   "audio/ep78_s18.mp3",
+   "audio/ep78_s19.mp3",
+   "audio/ep78_s20.mp3",
+   "audio/ep78_s21.mp3",
+   "audio/ep78_s22.mp3",
+   "audio/ep78_s23.mp3",
+   "audio/ep78_s24.mp3",
+   "audio/ep78_s25.mp3",
+   "audio/ep78_s26.mp3",
+   "audio/ep78_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

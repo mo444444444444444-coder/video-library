@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep58",
+  "slug": "adab_altaam_wa_adam_alisraf",
+  "title": "أَدَبُ الطَّعام",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن آدابِ الطَّعامِ وَعَدَمِ الإِسراف",
+  "moral": "الطَّعامُ نِعمَةٌ نَأكُلُها بِأَدَبٍ وَلا نُسرِفُ فيها",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 113
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أُمُّ عادِلٍ تَضَعُ الطَّعامَ عَلى المائِدَةِ.",
+   "caption": "أُمُّ عادِلٍ تَضَعُ\\Nالطَّعامَ عَلى المائِدَةِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عادِلٌ يَمُدُّ يَدَهُ إِلى الطَّبَقِ بِسُرعَةٍ.",
+   "caption": "عادِلٌ يَمُدُّ يَدَهُ إِلى\\Nالطَّبَقِ بِسُرعَةٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.625,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: قُل بِسمَ اللهِ أَوَّلًا يا عادِل.",
+   "caption": "قالَت أُمُّهُ: قُل بِسمَ\\Nاللهِ أَوَّلًا يا عادِل."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.416666666666666,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: بِسمَ اللهِ. ثُمَّ بَدَأَ يَأكُلُ.",
+   "caption": "قالَ عادِلٌ: بِسمَ\\Nاللهِ. ثُمَّ بَدَأَ يَأكُلُ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَلَأَ عادِلٌ صَحنَهُ حَتّى فاضَ.",
+   "caption": "مَلَأَ عادِلٌ صَحنَهُ\\Nحَتّى فاضَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: صَحنُكَ كَبيرٌ يا بُنَيَّ.",
+   "caption": "قالَت أُمُّهُ: صَحنُكَ\\Nكَبيرٌ يا بُنَيَّ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.875,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا جائِعٌ جِدًّا اليَومَ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: أَنا جائِعٌ\\Nجِدًّا اليَومَ يا أُمّي."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَكَلَ نِصفَ الصَّحنِ ثُمَّ تَرَكَ النِّصفَ الآخَرَ.",
+   "caption": "أَكَلَ نِصفَ الصَّحنِ\\Nثُمَّ تَرَكَ النِّصفَ الآخَرَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَقَطَ الخُبزُ مِن يَدِهِ فَلَم يَرفَعهُ عَنِ الأَرضِ.",
+   "caption": "سَقَطَ الخُبزُ مِن يَدِهِ\\Nفَلَم يَرفَعهُ عَنِ الأَرضِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ الجَدُّ إِلى الصَّحنِ وَسَكَتَ قَليلًا.",
+   "caption": "نَظَرَ الجَدُّ إِلى\\Nالصَّحنِ وَسَكَتَ قَليلًا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: هَل تَعرِفُ مِن أَينَ جاءَ هَذَا الخُبز؟",
+   "caption": "قالَ الجَدُّ: هَل تَعرِفُ\\Nمِن أَينَ جاءَ هَذَا الخُبز؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: مِنَ الفُرنِ يا جَدّي.",
+   "caption": "قالَ عادِلٌ: مِنَ\\Nالفُرنِ يا جَدّي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: وَقَبلَ الفُرنِ مَن زَرَعَ القَمحَ؟",
+   "caption": "قالَ الجَدُّ: وَقَبلَ\\Nالفُرنِ مَن زَرَعَ القَمحَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: الفَلّاحُ في الحَقلِ.",
+   "caption": "قالَ عادِلٌ: الفَلّاحُ\\Nفي الحَقلِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.916666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الفَلّاحُ تَعِبَ وَأَنتَ تَترُكُ نِصفَهُ؟",
+   "caption": "قالَ الجَدُّ: الفَلّاحُ تَعِبَ\\Nوَأَنتَ تَترُكُ نِصفَهُ؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى صَحنِهِ وَخَجِلَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nصَحنِهِ وَخَجِلَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: كُلوا وَاِشرَبوا وَلا تُسرِفوا.",
+   "caption": "قالَ الجَدُّ: كُلوا\\Nوَاِشرَبوا وَلا تُسرِفوا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.458333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: سَآخُذُ قَليلًا ثُمَّ أَزيدُ إِن اِحتَجت.",
+   "caption": "قالَ عادِلٌ: سَآخُذُ قَليلًا\\Nثُمَّ أَزيدُ إِن اِحتَجت."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَفَعَ الخُبزَ عَنِ الأَرضِ وَوَضَعَهُ في الطَّبَقِ.",
+   "caption": "رَفَعَ الخُبزَ عَنِ الأَرضِ\\Nوَوَضَعَهُ في الطَّبَقِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.958333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَكَلَ بِشِمالِهِ فَقالَت أُمُّهُ: بِاليَمينِ يا بُنَيَّ.",
+   "caption": "أَكَلَ بِشِمالِهِ فَقالَت\\Nأُمُّهُ: بِاليَمينِ يا بُنَيَّ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَأَكَلَ بِيَمينِهِ وَبِهُدوءٍ.",
+   "caption": "فَأَكَلَ بِيَمينِهِ\\Nوَبِهُدوءٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "تَكَلَّمَ وَفَمُهُ مُمتَلِئٌ بِالطَّعامِ.",
+   "caption": "تَكَلَّمَ وَفَمُهُ\\Nمُمتَلِئٌ بِالطَّعامِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.708333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: لا نَتَكَلَّمُ وَالطَّعامُ في الفَمِ.",
+   "caption": "قالَت أُمُّهُ: لا نَتَكَلَّمُ\\Nوَالطَّعامُ في الفَمِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَنهى صَحنَهُ وَلَم يَترُك فيهِ شَيئًا.",
+   "caption": "أَنهى صَحنَهُ وَلَم\\Nيَترُك فيهِ شَيئًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.916666666666666,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: الحَمدُ لِلهِ. ثُمَّ حَمَلَ الطَّبقَ لِلمَطبَخِ.",
+   "caption": "قالَ: الحَمدُ لِلهِ.\\Nثُمَّ حَمَلَ الطَّبقَ لِلمَطبَخِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.625,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ ضَيفٌ فَوَضَعَ لَهُ عادِلٌ ماءً وَطَعامًا.",
+   "caption": "جاءَ ضَيفٌ فَوَضَعَ لَهُ\\Nعادِلٌ ماءً وَطَعامًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.25,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الطَّعامَ نِعمَةٌ نَأكُلُها بِأَدَبٍ وَلا نُسرِفُ فيها.",
+   "caption": "لِأَنَّ الطَّعامَ نِعمَةٌ نَأكُلُها\\Nبِأَدَبٍ وَلا نُسرِفُ فيها."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep58_s01.mp3",
+   "audio/ep58_s02.mp3",
+   "audio/ep58_s03.mp3",
+   "audio/ep58_s04.mp3",
+   "audio/ep58_s05.mp3",
+   "audio/ep58_s06.mp3",
+   "audio/ep58_s07.mp3",
+   "audio/ep58_s08.mp3",
+   "audio/ep58_s09.mp3",
+   "audio/ep58_s10.mp3",
+   "audio/ep58_s11.mp3",
+   "audio/ep58_s12.mp3",
+   "audio/ep58_s13.mp3",
+   "audio/ep58_s14.mp3",
+   "audio/ep58_s15.mp3",
+   "audio/ep58_s16.mp3",
+   "audio/ep58_s17.mp3",
+   "audio/ep58_s18.mp3",
+   "audio/ep58_s19.mp3",
+   "audio/ep58_s20.mp3",
+   "audio/ep58_s21.mp3",
+   "audio/ep58_s22.mp3",
+   "audio/ep58_s23.mp3",
+   "audio/ep58_s24.mp3",
+   "audio/ep58_s25.mp3",
+   "audio/ep58_s26.mp3",
+   "audio/ep58_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep74",
+  "slug": "alrifq_bilhayawan",
+  "title": "الرِّفْقُ بِالحَيَوان",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن عُصفورٍ عادَ",
+  "moral": "الرِّفْقُ بِالحَيَوانِ مِنَ الرَّحمَةِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 117,
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.98,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الفِناءِ وَجَدَ عادِلٌ عُصفورًا صَغيرًا.",
+   "caption": "في الفِناءِ وَجَدَ عادِلٌ\\Nعُصفورًا صَغيرًا."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.52,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ العُصفورُ لا يَقدِرُ عَلى الطَّيَرانِ.",
+   "caption": "كانَ العُصفورُ لا\\Nيَقدِرُ عَلى الطَّيَرانِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.33,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: نَضَعُهُ في قَفَصٍ.",
+   "caption": "قالَ سالِمٌ: نَضَعُهُ\\Nفي قَفَصٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.11,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: وَلِماذا القَفَص؟",
+   "caption": "قالَ عادِلٌ: وَلِماذا\\Nالقَفَص؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.09,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: حَتّى لا يَهرُبَ.",
+   "caption": "قالَ سالِمٌ: حَتّى\\Nلا يَهرُبَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.26,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى جَناحِ العُصفورِ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nجَناحِ العُصفورِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.71,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "كانَ الجَناحُ مُنثَنِيًا وَيَرفُضُ الحَرَكَةَ.",
+   "caption": "كانَ الجَناحُ مُنثَنِيًا\\Nوَيَرفُضُ الحَرَكَةَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: هَذَا جَناحٌ مَجروحٌ يا عادِل.",
+   "caption": "قالَ الجَدُّ: هَذَا جَناحٌ\\Nمَجروحٌ يا عادِل."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.78,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: كَيفَ نُساعِدُهُ يا جَدّي؟",
+   "caption": "قالَ عادِلٌ: كَيفَ\\Nنُساعِدُهُ يا جَدّي؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.78,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: نَضَعُ لَهُ ماءً وَحَبًّا.",
+   "caption": "قالَ الجَدُّ: نَضَعُ\\Nلَهُ ماءً وَحَبًّا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَضَعَ عادِلٌ الماءَ في طَبقٍ صَغيرٍ.",
+   "caption": "وَضَعَ عادِلٌ الماءَ\\Nفي طَبقٍ صَغيرٍ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.54,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ الحَبَّ قُرْبَ الماءِ.",
+   "caption": "وَضَعَ الحَبَّ\\Nقُرْبَ الماءِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.07,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: لا تَلمِسهُ كَثيرًا يا وَلَدي.",
+   "caption": "قالَ الجَدُّ: لا تَلمِسهُ\\Nكَثيرًا يا وَلَدي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.26,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ بَعيدًا وَرَاقَبَهُ.",
+   "caption": "جَلَسَ عادِلٌ\\Nبَعيدًا وَرَاقَبَهُ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ صارَ العُصفورُ يَقفِزُ في الطَّبقِ.",
+   "caption": "في الغَدِ صارَ العُصفورُ\\Nيَقفِزُ في الطَّبقِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.62,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سالِمٌ: صارَ أَفضَلَ كَثيرًا.",
+   "caption": "قالَ سالِمٌ: صارَ\\Nأَفضَلَ كَثيرًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.88,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الجَناحُ يَبرَأُ بِالرَّاحَةِ.",
+   "caption": "قالَ الجَدُّ: الجَناحُ\\Nيَبرَأُ بِالرَّاحَةِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.17,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعدَ ثَلاثَةِ أَيّامٍ فَتَحَ العُصفورُ جَناحَيهِ.",
+   "caption": "بَعدَ ثَلاثَةِ أَيّامٍ فَتَحَ\\Nالعُصفورُ جَناحَيهِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.76,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَظُنُّهُ يُريدُ أَن يَطيرَ.",
+   "caption": "قالَ عادِلٌ: أَظُنُّهُ\\Nيُريدُ أَن يَطيرَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.28,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ عادِلٌ الطَّبقَ إِلى الشُّبّاكِ.",
+   "caption": "حَمَلَ عادِلٌ الطَّبقَ\\Nإِلى الشُّبّاكِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 6.56,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَتَحَ الشُّبّاكَ بِهُدوءٍ.",
+   "caption": "فَتَحَ الشُّبّاكَ\\Nبِهُدوءٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 6.68,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "طارَ العُصفورُ إِلى الشَّجَرَةِ.",
+   "caption": "طارَ العُصفورُ\\Nإِلى الشَّجَرَةِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: لِماذا تَرَكتَهُ يَذهَب؟",
+   "caption": "قالَ سالِمٌ: لِماذا\\Nتَرَكتَهُ يَذهَب؟"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.88,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لِأَنَّهُ خُلِقَ لِلطَّيَرانِ.",
+   "caption": "قالَ عادِلٌ: لِأَنَّهُ\\Nخُلِقَ لِلطَّيَرانِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.34,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الرِّفْقُ بِالحَيَوانِ رِفقٌ بِنَفسِكَ.",
+   "caption": "قالَ الجَدُّ: الرِّفْقُ\\Nبِالحَيَوانِ رِفقٌ بِنَفسِكَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.3,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ عادَ العُصفورُ إِلى الشُّبّاكِ.",
+   "caption": "في المَغرِبِ عادَ\\Nالعُصفورُ إِلى الشُّبّاكِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.66,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: عادَ يَزورُنا يا جَدّي.",
+   "caption": "قالَ عادِلٌ: عادَ\\Nيَزورُنا يا جَدّي."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep74_s01.mp3",
+   "audio/ep74_s02.mp3",
+   "audio/ep74_s03.mp3",
+   "audio/ep74_s04.mp3",
+   "audio/ep74_s05.mp3",
+   "audio/ep74_s06.mp3",
+   "audio/ep74_s07.mp3",
+   "audio/ep74_s08.mp3",
+   "audio/ep74_s09.mp3",
+   "audio/ep74_s10.mp3",
+   "audio/ep74_s11.mp3",
+   "audio/ep74_s12.mp3",
+   "audio/ep74_s13.mp3",
+   "audio/ep74_s14.mp3",
+   "audio/ep74_s15.mp3",
+   "audio/ep74_s16.mp3",
+   "audio/ep74_s17.mp3",
+   "audio/ep74_s18.mp3",
+   "audio/ep74_s19.mp3",
+   "audio/ep74_s20.mp3",
+   "audio/ep74_s21.mp3",
+   "audio/ep74_s22.mp3",
+   "audio/ep74_s23.mp3",
+   "audio/ep74_s24.mp3",
+   "audio/ep74_s25.mp3",
+   "audio/ep74_s26.mp3",
+   "audio/ep74_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

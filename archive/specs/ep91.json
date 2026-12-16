@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep91",
+  "slug": "asma3-jayyidan",
+  "title": "أَسمَعُ جَيِّدًا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن كيسِ العَدَسِ",
+  "moral": "مَن أَحسَنَ السَّماعَ أَحسَنَ الجَوابَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 104
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.12,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّ عادِلٍ: اِذهَب إِلى الدُّكّانِ.",
+   "caption": "قالَت أُمُّ عادِلٍ: اِذهَب\\Nإِلى الدُّكّانِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.47,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِشتَرِ كيسَ عَدَسٍ لا أَرُزًّا.",
+   "caption": "اِشتَرِ كيسَ\\Nعَدَسٍ لا أَرُزًّا."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.15,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ لِأُمِّهِ: سَمِعتُ الكَلامَ.",
+   "caption": "قالَ عادِلٌ\\Nلِأُمِّهِ: سَمِعتُ الكَلامَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.19,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الطَّريقِ لَعِبَ مَعَ أَصحابِهِ.",
+   "caption": "في الطَّريقِ لَعِبَ\\Nمَعَ أَصحابِهِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 6.85,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَسِيَ ما قالَتهُ أُمُّهُ.",
+   "caption": "نَسِيَ ما\\Nقالَتهُ أُمُّهُ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.93,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الدُّكّانِ قالَ: أَعطِني أَرُزًّا.",
+   "caption": "في الدُّكّانِ\\Nقالَ: أَعطِني أَرُزًّا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 6.8,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "حَمَلَ الكيسَ إِلى البَيتِ.",
+   "caption": "حَمَلَ الكيسَ\\Nإِلى البَيتِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.05,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: هَذَا أَرُزٌّ لا عَدَسٌ.",
+   "caption": "قالَت أُمُّهُ: هَذَا\\Nأَرُزٌّ لا عَدَسٌ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.86,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لَم أَسمَع جَيِّدًا.",
+   "caption": "قالَ عادِلٌ: لَم\\Nأَسمَع جَيِّدًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.98,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ قالَت: العَدَسُ يا عادِل.",
+   "caption": "في الغَدِ قالَت: العَدَسُ\\Nيا عادِل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.81,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: عَدَسٌ لا أَرُزٌّ.",
+   "caption": "قالَ عادِلٌ: عَدَسٌ\\Nلا أَرُزٌّ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.35,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَدَّدَ الكَلامَ ثَلاثَ مَرّاتٍ.",
+   "caption": "رَدَّدَ الكَلامَ\\Nثَلاثَ مَرّاتٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 6.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الطَّريقِ مَشى بِهُدوءٍ.",
+   "caption": "في الطَّريقِ\\Nمَشى بِهُدوءٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.71,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الدُّكّانِ قالَ لِلرَّجُلِ: عَدَسٌ.",
+   "caption": "في الدُّكّانِ\\Nقالَ لِلرَّجُلِ: عَدَسٌ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.76,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الرَّجُلُ: أَحسَنتَ يا وَلَدي.",
+   "caption": "قالَ الرَّجُلُ: أَحسَنتَ\\Nيا وَلَدي."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.9,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ العَدَسَ إِلى أُمِّهِ.",
+   "caption": "حَمَلَ العَدَسَ\\Nإِلى أُمِّهِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.69,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: هَذَا ما طَلَبتُهُ.",
+   "caption": "قالَت أُمُّهُ: هَذَا\\Nما طَلَبتُهُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.52,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: اُكتُبوا الدَّرسَ.",
+   "caption": "قالَ المُدَرِّسُ: اُكتُبوا\\Nالدَّرسَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.31,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سَمِعَ عادِلٌ حَتّى النِّهايَةِ.",
+   "caption": "سَمِعَ عادِلٌ\\Nحَتّى النِّهايَةِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.91,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ المُدَرِّسُ: مَن سَمِعَ جَيِّدًا أَجابَ جَيِّدًا.",
+   "caption": "قالَ المُدَرِّسُ: مَن سَمِعَ\\Nجَيِّدًا أَجابَ جَيِّدًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.71,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الفَرحَةِ قالَ سالِمٌ: نَلعَبُ؟",
+   "caption": "في الفَرحَةِ\\Nقالَ سالِمٌ: نَلعَبُ؟"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.59,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَمِعَ عادِلٌ السُّؤالَ كامِلًا.",
+   "caption": "سَمِعَ عادِلٌ\\Nالسُّؤالَ كامِلًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 6.99,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَجابَ عادِلٌ بِهُدوءٍ.",
+   "caption": "أَجابَ عادِلٌ\\Nبِهُدوءٍ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.47,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ حَكى لِأُمِّهِ ما حَدَثَ.",
+   "caption": "في المَغرِبِ حَكى\\Nلِأُمِّهِ ما حَدَثَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.4,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: صِرتَ تَسمَعُ.",
+   "caption": "قالَت أُمُّهُ: صِرتَ\\Nتَسمَعُ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.41,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: التَّركيزُ أَفضَلُ مِنَ العَجَلَةِ.",
+   "caption": "قالَ عادِلٌ: التَّركيزُ\\Nأَفضَلُ مِنَ العَجَلَةِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.07,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: سَأُعيدُ الكَلامَ قَبلَ أَن أَذهَبَ.",
+   "caption": "قالَ: سَأُعيدُ الكَلامَ\\Nقَبلَ أَن أَذهَبَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep91_s01.mp3",
+   "audio/ep91_s02.mp3",
+   "audio/ep91_s03.mp3",
+   "audio/ep91_s04.mp3",
+   "audio/ep91_s05.mp3",
+   "audio/ep91_s06.mp3",
+   "audio/ep91_s07.mp3",
+   "audio/ep91_s08.mp3",
+   "audio/ep91_s09.mp3",
+   "audio/ep91_s10.mp3",
+   "audio/ep91_s11.mp3",
+   "audio/ep91_s12.mp3",
+   "audio/ep91_s13.mp3",
+   "audio/ep91_s14.mp3",
+   "audio/ep91_s15.mp3",
+   "audio/ep91_s16.mp3",
+   "audio/ep91_s17.mp3",
+   "audio/ep91_s18.mp3",
+   "audio/ep91_s19.mp3",
+   "audio/ep91_s20.mp3",
+   "audio/ep91_s21.mp3",
+   "audio/ep91_s22.mp3",
+   "audio/ep91_s23.mp3",
+   "audio/ep91_s24.mp3",
+   "audio/ep91_s25.mp3",
+   "audio/ep91_s26.mp3",
+   "audio/ep91_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

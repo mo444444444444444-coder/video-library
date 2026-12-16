@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep66",
+  "slug": "alitiraf_bilkhata",
+  "title": "أَعتَرِفُ أَمامَ الجَميع",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الاِعتِرافِ بِالخَطَأِ",
+  "moral": "الاِعتِرافُ بِالخَطَأِ أَولى مِنَ الكَذِبِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 105
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الفِناءِ يَلعَبُ الأَولادُ بِالكُرَةِ قُربَ الجَرَّةِ.",
+   "caption": "في الفِناءِ يَلعَبُ الأَولادُ\\Nبِالكُرَةِ قُربَ الجَرَّةِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.416666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَمى عادِلٌ الكُرَةَ بِقُوَّةٍ فَوَقَعَت عَلى الجَرَّةِ.",
+   "caption": "رَمى عادِلٌ الكُرَةَ بِقُوَّةٍ\\Nفَوَقَعَت عَلى الجَرَّةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "اِنكَسَرَت الجَرَّةُ إِلى قِطَعٍ صَغيرَةٍ.",
+   "caption": "اِنكَسَرَت الجَرَّةُ\\Nإِلى قِطَعٍ صَغيرَةٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ حُمامٌ: مَن كَسَرَ الجَرَّةَ؟",
+   "caption": "قالَ حُمامٌ: مَن\\Nكَسَرَ الجَرَّةَ؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لَم أَكُن أَنا.",
+   "caption": "قالَ عادِلٌ: لَم\\Nأَكُن أَنا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.333333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَليمٌ: أَنا رَأَيتُ الكُرَةَ تَجيءُ مِن عِندِكَ.",
+   "caption": "قالَ سَليمٌ: أَنا رَأَيتُ\\Nالكُرَةَ تَجيءُ مِن عِندِكَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.958333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الكُرَةُ لَم تَكُن كُرَتي.",
+   "caption": "قالَ عادِلٌ: الكُرَةُ\\Nلَم تَكُن كُرَتي."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ الأَولادُ إِلى بَعضِهِم وَسَكَتوا.",
+   "caption": "نَظَرَ الأَولادُ إِلى\\Nبَعضِهِم وَسَكَتوا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ الجَدُّ وَرَأى الشِّظايا عَلى الأَرضِ.",
+   "caption": "جاءَ الجَدُّ وَرَأى\\Nالشِّظايا عَلى الأَرضِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.25,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الجَرَّةُ كانَت لِلجارِ يا عادِل.",
+   "caption": "قالَ الجَدُّ: الجَرَّةُ\\Nكانَت لِلجارِ يا عادِل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "خَجِلَ عادِلٌ وَنَظَرَ إِلى الأَرضِ.",
+   "caption": "خَجِلَ عادِلٌ\\Nوَنَظَرَ إِلى الأَرضِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَساءِ جَلَسَ عادِلٌ وَحدَهُ.",
+   "caption": "في المَساءِ جَلَسَ\\Nعادِلٌ وَحدَهُ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.208333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: أَنا كَسَرتُها وَأَنا كَذَبتُ.",
+   "caption": "قالَ لِنَفسِهِ: أَنا\\Nكَسَرتُها وَأَنا كَذَبتُ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قامَ وَمَشى إِلى بَيتِ الجارِ.",
+   "caption": "قامَ وَمَشى\\Nإِلى بَيتِ الجارِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الفِناءِ كانَ الجيرانُ مُجتَمِعينَ.",
+   "caption": "في الفِناءِ كانَ\\Nالجيرانُ مُجتَمِعينَ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.291666666666666,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا كَسَرتُ الجَرَّةَ يا جيراني.",
+   "caption": "قالَ عادِلٌ: أَنا كَسَرتُ\\Nالجَرَّةَ يا جيراني."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.125,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُّ: لِماذا لَم تَقُل ذَلِكَ أَوَّلًا؟",
+   "caption": "قالَ الجارُّ: لِماذا\\Nلَم تَقُل ذَلِكَ أَوَّلًا؟"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.458333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: خِفتُ، وَالكَذِبُ زادَ الخَوفَ.",
+   "caption": "قالَ عادِلٌ: خِفتُ، وَالكَذِبُ\\Nزادَ الخَوفَ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.833333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الاِعتِرافُ أَولى مِنَ الكَذِبِ.",
+   "caption": "قالَ الجَدُّ: الاِعتِرافُ\\Nأَولى مِنَ الكَذِبِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.0,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: سَأُصلِحُ ما كَسَرتُ بِيَدي.",
+   "caption": "قالَ عادِلٌ: سَأُصلِحُ\\Nما كَسَرتُ بِيَدي."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَمَعَ الشِّظايا وَحَمَلَها في سَلَّةٍ.",
+   "caption": "جَمَعَ الشِّظايا\\Nوَحَمَلَها في سَلَّةٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.791666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ بِجَرَّةٍ جَديدَةٍ مِنَ السّوقِ.",
+   "caption": "في الغَدِ جاءَ بِجَرَّةٍ\\Nجَديدَةٍ مِنَ السّوقِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.791666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُّ: شُكرًا لِصِدقِكَ يا عادِل.",
+   "caption": "قالَ الجارُّ: شُكرًا\\Nلِصِدقِكَ يا عادِل."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.208333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ حُمامٌ: لَيتَني قُلتُ الحَقيقَةَ مِثلَكَ.",
+   "caption": "قالَ حُمامٌ: لَيتَني\\Nقُلتُ الحَقيقَةَ مِثلَكَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.875,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الكَذِبُ يَكسِرُ الثِّقَةَ أَكثَرَ مِنَ الجَرَّةِ.",
+   "caption": "قالَ عادِلٌ: الكَذِبُ يَكسِرُ\\Nالثِّقَةَ أَكثَرَ مِنَ الجَرَّةِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الجيرانُ وَصَفَّقوا لَهُ.",
+   "caption": "ضَحِكَ الجيرانُ\\Nوَصَفَّقوا لَهُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الاِعتِرافَ بِالخَطَأِ أَولى مِنَ الكَذِبِ.",
+   "caption": "لِأَنَّ الاِعتِرافَ بِالخَطَأِ\\Nأَولى مِنَ الكَذِبِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep66_s01.mp3",
+   "audio/ep66_s02.mp3",
+   "audio/ep66_s03.mp3",
+   "audio/ep66_s04.mp3",
+   "audio/ep66_s05.mp3",
+   "audio/ep66_s06.mp3",
+   "audio/ep66_s07.mp3",
+   "audio/ep66_s08.mp3",
+   "audio/ep66_s09.mp3",
+   "audio/ep66_s10.mp3",
+   "audio/ep66_s11.mp3",
+   "audio/ep66_s12.mp3",
+   "audio/ep66_s13.mp3",
+   "audio/ep66_s14.mp3",
+   "audio/ep66_s15.mp3",
+   "audio/ep66_s16.mp3",
+   "audio/ep66_s17.mp3",
+   "audio/ep66_s18.mp3",
+   "audio/ep66_s19.mp3",
+   "audio/ep66_s20.mp3",
+   "audio/ep66_s21.mp3",
+   "audio/ep66_s22.mp3",
+   "audio/ep66_s23.mp3",
+   "audio/ep66_s24.mp3",
+   "audio/ep66_s25.mp3",
+   "audio/ep66_s26.mp3",
+   "audio/ep66_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "episode": {
+  "id": "ep63",
+  "slug": "almuhafaza_ala_almiah",
+  "title": "قَطرَةٌ تُهِمّ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن المُحافَظَةِ عَلى الماءِ",
+  "moral": "الماءُ نِعمَةٌ نَحفَظُها وَلا نُضيِعُها",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.708333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَغسِلُ يَدَيهِ وَالصُّنبورُ مَفتوحٌ.",
+   "caption": "عادِلٌ يَغسِلُ يَدَيهِ\\Nوَالصُّنبورُ مَفتوحٌ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "الماءُ يَجري عَلى الأَرضِ وَعادِلٌ يَلعَبُ.",
+   "caption": "الماءُ يَجري عَلى\\Nالأَرضِ وَعادِلٌ يَلعَبُ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: عادِل، أَغلِقِ الصُّنبورَ.",
+   "caption": "قالَت أُمُّهُ: عادِل، أَغلِقِ\\Nالصُّنبورَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.541666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: الماءُ كَثيرٌ يا أُمّي.",
+   "caption": "قالَ عادِلٌ: الماءُ\\Nكَثيرٌ يا أُمّي."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: تَعالَ أُريكَ شَيئًا.",
+   "caption": "قالَ الجَدُّ: تَعالَ\\Nأُريكَ شَيئًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.166666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَشَيا إِلى البِئرِ وَالدَّلوُ يَخرُجُ نِصفُهُ ماءٌ.",
+   "caption": "مَشَيا إِلى البِئرِ وَالدَّلوُ\\Nيَخرُجُ نِصفُهُ ماءٌ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.208333333333334,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: البِئرُ كانَ يَملَأُ عَشرَةَ دِلاوٍ.",
+   "caption": "قالَ الجَدُّ: البِئرُ كانَ\\Nيَملَأُ عَشرَةَ دِلاوٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.625,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: وَلِماذا نَقَصَ يا جَدّي؟",
+   "caption": "قالَ عادِلٌ: وَلِماذا\\Nنَقَصَ يا جَدّي؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.125,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: لِأَنَّنا فَتَحنا الصُّنبورَ كَثيرًا.",
+   "caption": "قالَ الجَدُّ: لِأَنَّنا فَتَحنا\\Nالصُّنبورَ كَثيرًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَرضِ وَسَكَتَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nالأَرضِ وَسَكَتَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مَشَيا إِلى حَقلِ الجارِ الصَّغيرِ.",
+   "caption": "مَشَيا إِلى حَقلِ\\Nالجارِ الصَّغيرِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.625,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُّ: أَسقي كُلَّ يَومٍ وَلَكِنَّ الماءَ قَليلٌ.",
+   "caption": "قالَ الجارُّ: أَسقي كُلَّ\\Nيَومٍ وَلَكِنَّ الماءَ قَليلٌ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَأُساعِدُكَ يا عَمّي.",
+   "caption": "قالَ عادِلٌ: سَأُساعِدُكَ\\Nيا عَمّي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.666666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَلَأَ عادِلٌ إِناءً صَغيرًا وَسَقى الشَّتلَ.",
+   "caption": "مَلَأَ عادِلٌ إِناءً صَغيرًا\\Nوَسَقى الشَّتلَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.125,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُّ: قَليلٌ يَكفي إِن وَصَلَ لِلجَذرِ.",
+   "caption": "قالَ الجارُّ: قَليلٌ يَكفي\\Nإِن وَصَلَ لِلجَذرِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.666666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَجَعَ عادِلٌ إِلى البَيتِ وَأَغلَقَ الصُّنبورَ.",
+   "caption": "رَجَعَ عادِلٌ إِلى البَيتِ\\Nوَأَغلَقَ الصُّنبورَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "غَسَلَ يَدَيهِ بِماءٍ قَليلٍ.",
+   "caption": "غَسَلَ يَدَيهِ\\Nبِماءٍ قَليلٍ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: أَحسَنتَ يا عادِل.",
+   "caption": "قالَت أُمُّهُ: أَحسَنتَ\\Nيا عادِل."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَمَعَ الماءَ الَّذي سالَ في سَطلٍ.",
+   "caption": "جَمَعَ الماءَ الَّذي\\Nسالَ في سَطلٍ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَقى بِهِ نَبتَ الحَوشِ.",
+   "caption": "سَقى بِهِ نَبتَ\\Nالحَوشِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الماءُ نِعمَةٌ لا نُضيِعُها.",
+   "caption": "قالَ الجَدُّ: الماءُ\\Nنِعمَةٌ لا نُضيِعُها."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ حُمامٌ وَفَتَحَ الصُّنبورَ.",
+   "caption": "في الغَدِ جاءَ حُمامٌ\\Nوَفَتَحَ الصُّنبورَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَغلِقهُ يا حُمام.",
+   "caption": "قالَ عادِلٌ: أَغلِقهُ\\Nيا حُمام."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ حُمامٌ: وَلِماذا أُغلِقُهُ يا عادِل؟",
+   "caption": "قالَ حُمامٌ: وَلِماذا\\Nأُغلِقُهُ يا عادِل؟"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.791666666666667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لِأَنَّ البِئرَ لا تَملَأُ نَفسَها.",
+   "caption": "قالَ عادِلٌ: لِأَنَّ\\Nالبِئرَ لا تَملَأُ نَفسَها."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.166666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَغلَقَ حُمامٌ الصُّنبورَ وَقالَ: لَم أَكُن أَعرِفُ.",
+   "caption": "أَغلَقَ حُمامٌ الصُّنبورَ\\Nوَقالَ: لَم أَكُن أَعرِفُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الماءَ نِعمَةٌ نَحفَظُها لِكُلِّ بَيتٍ.",
+   "caption": "لِأَنَّ الماءَ نِعمَةٌ\\Nنَحفَظُها لِكُلِّ بَيتٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep63_s01.mp3",
+   "audio/ep63_s02.mp3",
+   "audio/ep63_s03.mp3",
+   "audio/ep63_s04.mp3",
+   "audio/ep63_s05.mp3",
+   "audio/ep63_s06.mp3",
+   "audio/ep63_s07.mp3",
+   "audio/ep63_s08.mp3",
+   "audio/ep63_s09.mp3",
+   "audio/ep63_s10.mp3",
+   "audio/ep63_s11.mp3",
+   "audio/ep63_s12.mp3",
+   "audio/ep63_s13.mp3",
+   "audio/ep63_s14.mp3",
+   "audio/ep63_s15.mp3",
+   "audio/ep63_s16.mp3",
+   "audio/ep63_s17.mp3",
+   "audio/ep63_s18.mp3",
+   "audio/ep63_s19.mp3",
+   "audio/ep63_s20.mp3",
+   "audio/ep63_s21.mp3",
+   "audio/ep63_s22.mp3",
+   "audio/ep63_s23.mp3",
+   "audio/ep63_s24.mp3",
+   "audio/ep63_s25.mp3",
+   "audio/ep63_s26.mp3",
+   "audio/ep63_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

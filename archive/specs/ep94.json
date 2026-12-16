@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep94",
+  "slug": "alssidq-filtijara",
+  "title": "الصِّدقُ في التِّجارَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن دِرهَمٍ زائِدٍ",
+  "moral": "الصِّدقُ يَجلِبُ الزَّبونَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 97
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.02,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ذَهَبَ عادِلٌ إِلى دُكّانِ جَدِّهِ في الصَّباحِ.",
+   "caption": "ذَهَبَ عادِلٌ إِلى دُكّانِ\\Nجَدِّهِ في الصَّباحِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.33,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَضَعَ التَّمرَ في صُندوقٍ صَغيرٍ.",
+   "caption": "وَضَعَ التَّمرَ\\Nفي صُندوقٍ صَغيرٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.19,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَتِ امرَأَةٌ وَقالَت: أُريدُ تَمرًا.",
+   "caption": "جاءَتِ امرَأَةٌ\\Nوَقالَت: أُريدُ تَمرًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.3,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَعطاها عادِلٌ التَّمرَ الجَيِّدَ.",
+   "caption": "أَعطاها عادِلٌ\\Nالتَّمرَ الجَيِّدَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.31,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَتِ امرَأَةٌ أُخرى: أُريدُ نِصفَ كيلو.",
+   "caption": "قالَتِ امرَأَةٌ أُخرى: أُريدُ\\Nنِصفَ كيلو."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.35,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَزَنَ عادِلٌ وَزادَ قَليلًا.",
+   "caption": "وَزَنَ عادِلٌ\\Nوَزادَ قَليلًا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.88,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الزِّيادَةُ لِلزَّبونِ.",
+   "caption": "قالَ الجَدُّ: الزِّيادَةُ\\Nلِلزَّبونِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.35,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَساءِ عَدَّ عادِلٌ النُّقودَ.",
+   "caption": "في المَساءِ عَدَّ\\Nعادِلٌ النُّقودَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 6.89,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَجَدَ دِرهَمًا زائِدًا.",
+   "caption": "وَجَدَ دِرهَمًا\\Nزائِدًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.47,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: سَآخُذُهُ لِنَفسي.",
+   "caption": "قالَ: سَآخُذُهُ\\Nلِنَفسي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 6.97,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ تَذَكَّرَ كَلامَ جَدِّهِ.",
+   "caption": "ثُمَّ تَذَكَّرَ\\Nكَلامَ جَدِّهِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 6.94,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: هَذَا لَيسَ لي.",
+   "caption": "قالَ: هَذَا\\Nلَيسَ لي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.88,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الغَدِ جاءَ رَجُلٌ يَبحَثُ عَن دِرهَمٍ.",
+   "caption": "في الغَدِ جاءَ رَجُلٌ\\Nيَبحَثُ عَن دِرهَمٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.04,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: هُوَ هَذَا.",
+   "caption": "قالَ عادِلٌ: هُوَ\\Nهَذَا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.33,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الرَّجُلُ: أَنتَ أَمينٌ.",
+   "caption": "قالَ الرَّجُلُ: أَنتَ\\Nأَمينٌ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.81,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الصَّدقُ رَأْسُ التِّجارَةِ.",
+   "caption": "قالَ الجَدُّ: الصَّدقُ\\Nرَأْسُ التِّجارَةِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.85,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بَعدَ أُسبوعٍ عادَتِ النّاسُ إِلى الدُّكّانِ.",
+   "caption": "بَعدَ أُسبوعٍ عادَتِ\\Nالنّاسُ إِلى الدُّكّانِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.78,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَتِ امرَأَةٌ: هَذَا الوَلَدُ لا يَغُشُّ.",
+   "caption": "قالَتِ امرَأَةٌ: هَذَا\\Nالوَلَدُ لا يَغُشُّ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.09,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرِحَ عادِلٌ بِكَلِمَتِها.",
+   "caption": "فَرِحَ عادِلٌ\\Nبِكَلِمَتِها."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.19,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ لِجَدِّهِ: صارَ الدُّكّانُ مُمتَلِئًا.",
+   "caption": "قالَ لِجَدِّهِ: صارَ\\Nالدُّكّانُ مُمتَلِئًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.09,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: الصِّدقُ يَجلِبُ الزَّبونَ.",
+   "caption": "قالَ الجَدُّ: الصِّدقُ\\Nيَجلِبُ الزَّبونَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.76,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ وَلَدٌ يَشتَري تَمرًا.",
+   "caption": "في الغَدِ جاءَ\\Nوَلَدٌ يَشتَري تَمرًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.37,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَعطاهُ عادِلٌ وَزْنًا كامِلًا.",
+   "caption": "أَعطاهُ عادِلٌ\\Nوَزْنًا كامِلًا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.49,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ: شُكرًا يا عادِل.",
+   "caption": "قالَ الوَلَدُ: شُكرًا\\Nيا عادِل."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.64,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الوَزنُ حَقٌّ لَكَ.",
+   "caption": "قالَ عادِلٌ: الوَزنُ\\Nحَقٌّ لَكَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.14,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ عَلى بابِ الدُّكّانِ.",
+   "caption": "في المَغرِبِ جَلَسَ\\Nعادِلٌ عَلى بابِ الدُّكّانِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.29,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: لَن أَخُذَ دِرهَمًا لَيسَ لي.",
+   "caption": "قالَ لِنَفسِهِ: لَن أَخُذَ\\Nدِرهَمًا لَيسَ لي."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep94_s01.mp3",
+   "audio/ep94_s02.mp3",
+   "audio/ep94_s03.mp3",
+   "audio/ep94_s04.mp3",
+   "audio/ep94_s05.mp3",
+   "audio/ep94_s06.mp3",
+   "audio/ep94_s07.mp3",
+   "audio/ep94_s08.mp3",
+   "audio/ep94_s09.mp3",
+   "audio/ep94_s10.mp3",
+   "audio/ep94_s11.mp3",
+   "audio/ep94_s12.mp3",
+   "audio/ep94_s13.mp3",
+   "audio/ep94_s14.mp3",
+   "audio/ep94_s15.mp3",
+   "audio/ep94_s16.mp3",
+   "audio/ep94_s17.mp3",
+   "audio/ep94_s18.mp3",
+   "audio/ep94_s19.mp3",
+   "audio/ep94_s20.mp3",
+   "audio/ep94_s21.mp3",
+   "audio/ep94_s22.mp3",
+   "audio/ep94_s23.mp3",
+   "audio/ep94_s24.mp3",
+   "audio/ep94_s25.mp3",
+   "audio/ep94_s26.mp3",
+   "audio/ep94_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}
