@@ -70,7 +70,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep110.mp4",
    "duration_s": 18.0,
    "size_bytes": 1773371,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep110-35s"
   },
   {
    "slug": "short-kz-ep109",
@@ -128,7 +130,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep104.mp4",
    "duration_s": 18.0,
    "size_bytes": 2278091,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep104-35s"
   },
   {
    "slug": "short-kz-ep103",
@@ -136,7 +140,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep103.mp4",
    "duration_s": 18.0,
    "size_bytes": 2031953,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep103-35s"
   },
   {
    "slug": "short-kz-ep102",
@@ -144,7 +150,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep102.mp4",
    "duration_s": 18.0,
    "size_bytes": 2256774,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep102-35s"
   },
   {
    "slug": "short-kz-ep101",
@@ -152,7 +160,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep101.mp4",
    "duration_s": 18.0,
    "size_bytes": 2207896,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep101-35s"
   },
   {
    "slug": "short-kz-ep100",
@@ -160,7 +170,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep100.mp4",
    "duration_s": 18.0,
    "size_bytes": 2592454,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep100-35s"
   },
   {
    "slug": "short-kz-ep99",
@@ -168,7 +180,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep99.mp4",
    "duration_s": 18.0,
    "size_bytes": 2361331,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep99-35s"
   },
   {
    "slug": "short-kz-ep98",
@@ -176,7 +190,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep98.mp4",
    "duration_s": 18.0,
    "size_bytes": 2727473,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep98-35s"
   },
   {
    "slug": "short-kz-ep97",
@@ -2266,6 +2282,70 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep97-35s.mp4",
    "duration_s": 32.75,
    "size_bytes": 7905518,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep98-35s",
+   "title": "الكُرَةُ مَعًا | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep98-35s.mp4",
+   "duration_s": 32.75,
+   "size_bytes": 8523546,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep99-35s",
+   "title": "أَنتَظِرُ دَوري | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep99-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7860593,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep100-35s",
+   "title": "أَعبُرُ الشّارِعَ بِأَمان | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep100-35s.mp4",
+   "duration_s": 36.5,
+   "size_bytes": 4996320,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep101-35s",
+   "title": "أُحافِظُ عَلى كِتابي | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep101-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 5493818,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep102-35s",
+   "title": "آدابُ الطَّعام | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep102-35s.mp4",
+   "duration_s": 35.0,
+   "size_bytes": 5624064,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep103-35s",
+   "title": "نَظافَةُ الحَيِّ | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep103-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 8024160,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep104-35s",
+   "title": "هُدوءُ اللَّيل | الكرتون زمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep104-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 6591563,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep110-35s",
+   "title": "شورت الحلقة 110: زيارة الجار المريض",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep110-35s.mp4",
+   "duration_s": 35.5,
+   "size_bytes": 6645700,
    "tag": "cartoon-shorts"
   }
  ]
