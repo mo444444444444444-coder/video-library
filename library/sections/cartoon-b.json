@@ -658,8 +658,16 @@
    "duration_s": 173.083,
    "size_bytes": 53939314,
    "tag": "cartoon-2",
-   "status": "hold",
-   "note": "cardgate REJECT: kz card on a hikayat episode (ink h58, expected 86..130). NOT ready for publishing; awaiting the hikayat card template."
+   "status": "superseded",
+   "superseded_by": "hikayat-ep124-r2"
+  },
+  {
+   "slug": "hikayat-ep124-r2",
+   "title": "قَلبٌ لا يَحسُد",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/hikayat-ep124-r2.mp4",
+   "duration_s": 173.083,
+   "size_bytes": 53357450,
+   "tag": "cartoon-2"
   }
  ]
 }
