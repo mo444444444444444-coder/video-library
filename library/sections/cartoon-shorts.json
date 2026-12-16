@@ -392,7 +392,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep72.mp4",
    "duration_s": 36.5,
    "size_bytes": 2541994,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep72-35s"
   },
   {
    "slug": "short-kz-ep71",
@@ -400,7 +402,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep71.mp4",
    "duration_s": 36.5,
    "size_bytes": 2483327,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep71-35s"
   },
   {
    "slug": "short-kz-ep70",
@@ -408,7 +412,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep70.mp4",
    "duration_s": 36.5,
    "size_bytes": 2504560,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep70-35s"
   },
   {
    "slug": "short-kz-ep69",
@@ -2026,6 +2032,30 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep69-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 7580984,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep70-35s",
+   "title": "شورت الصِّدقُ مَعَ الجار",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep70-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 8427399,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep71-35s",
+   "title": "شورت الحِفاظُ عَلى الوَقتِ في المَدرَسَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep71-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7428906,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep72-35s",
+   "title": "شورت مُساعَدَةُ كَبيرِ السِّنّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep72-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 6533946,
    "tag": "cartoon-shorts"
   }
  ]
