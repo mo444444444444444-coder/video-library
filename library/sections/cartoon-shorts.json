@@ -232,7 +232,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep91.mp4",
    "duration_s": 18.0,
    "size_bytes": 2238022,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep91-35s"
   },
   {
    "slug": "short-kz-ep90",
@@ -240,7 +242,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep90.mp4",
    "duration_s": 18.0,
    "size_bytes": 2368263,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep90-35s"
   },
   {
    "slug": "short-kz-ep89",
@@ -248,7 +252,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep89.mp4",
    "duration_s": 18.0,
    "size_bytes": 1700956,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep89-35s"
   },
   {
    "slug": "short-kz-ep88",
@@ -2176,6 +2182,30 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep88-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 9314416,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep89-35s",
+   "title": "شورت أَدَبُ المَسجِدِ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep89-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 6287141,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep90-35s",
+   "title": "شورت حَديقَةُ عادِل",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep90-35s.mp4",
+   "duration_s": 35.0,
+   "size_bytes": 6444398,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep91-35s",
+   "title": "شورت أَسمَعُ جَيِّدًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep91-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 5666263,
    "tag": "cartoon-shorts"
   }
  ]
