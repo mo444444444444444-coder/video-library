@@ -600,7 +600,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep34.mp4",
    "duration_s": 36.5,
    "size_bytes": 2504800,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep34-35s"
   },
   {
    "slug": "short-kz-ep32",
@@ -752,7 +754,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep33-r2.mp4",
    "duration_s": 36.5,
    "size_bytes": 2545195,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep33-35s"
   },
   {
    "slug": "short-kz-ep14",
@@ -1766,6 +1770,22 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep32-35s.mp4",
    "duration_s": 35.542,
    "size_bytes": 7576771,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep33-35s",
+   "title": "شورت بَيتُ النَّملِ المُهدَّم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep33-35s.mp4",
+   "duration_s": 32.5,
+   "size_bytes": 8143386,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep34-35s",
+   "title": "شورت الطَّريقُ الَّذي أَصلَحَهُ الحَي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep34-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7756745,
    "tag": "cartoon-shorts"
   }
  ]
