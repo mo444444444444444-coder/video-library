@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep98",
+  "slug": "alkura-ma3an",
+  "title": "الكُرَةُ مَعًا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَخٍ صَغيرٍ",
+  "moral": "الرِّفْقُ بِالصَّغيرِ يُكَبِّرُ القَلبَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.85,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ أَخو عادِلٍ الصَّغيرُ إِلى غُرفتِهِ.",
+   "caption": "جاءَ أَخو عادِلٍ\\Nالصَّغيرُ إِلى غُرفتِهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.32,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَلعَبُ مَعَكَ بِالكُرَةِ.",
+   "caption": "قالَ: أَلعَبُ\\Nمَعَكَ بِالكُرَةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.82,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لا، الكُرَةُ لي.",
+   "caption": "قالَ عادِلٌ: لا، الكُرَةُ\\Nلي."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.51,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "خَرَجَ الأَخُ الصَّغيرُ وَهُوَ يَبكي.",
+   "caption": "خَرَجَ الأَخُ الصَّغيرُ\\Nوَهُوَ يَبكي."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.37,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَمِعَت أُمُّهُ البُكاءَ فَخَرَجَت.",
+   "caption": "سَمِعَت أُمُّهُ\\Nالبُكاءَ فَخَرَجَت."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: لِماذا تَبكي يا حَبيبي؟",
+   "caption": "قالَت: لِماذا\\Nتَبكي يا حَبيبي؟"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.97,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الصَّغيرُ: عادِلٌ لا يُشارِكُني.",
+   "caption": "قالَ الصَّغيرُ: عادِلٌ\\Nلا يُشارِكُني."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.02,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ لِعادِلٍ: الكُرَةُ لِلَّعبِ لا لِلحِفظِ.",
+   "caption": "قالَت أُمُّهُ لِعادِلٍ: الكُرَةُ\\Nلِلَّعبِ لا لِلحِفظِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.75,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَخافُ أَن يُضيِّعَها.",
+   "caption": "قالَ عادِلٌ: أَخافُ\\Nأَن يُضيِّعَها."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.63,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: عَلِّمهُ كَيفَ يَلعَبُ.",
+   "caption": "قالَت أُمُّهُ: عَلِّمهُ\\Nكَيفَ يَلعَبُ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 6.72,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ ناداهُ عادِلٌ.",
+   "caption": "في الغَدِ\\Nناداهُ عادِلٌ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.29,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: هَيّا نَلعَبُ مَعًا.",
+   "caption": "قالَ: هَيّا\\Nنَلعَبُ مَعًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.39,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرِحَ الصَّغيرُ وَجَرى إِلى السّاحَةِ.",
+   "caption": "فَرِحَ الصَّغيرُ\\Nوَجَرى إِلى السّاحَةِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.51,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَلَّمَهُ عادِلٌ كَيفَ يَرفُسُ الكُرَةَ.",
+   "caption": "عَلَّمَهُ عادِلٌ كَيفَ\\Nيَرفُسُ الكُرَةَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.46,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مَرَّةً وَمَرَّتَينِ ثُمَّ ثَلاثًا.",
+   "caption": "مَرَّةً وَمَرَّتَينِ\\Nثُمَّ ثَلاثًا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 6.84,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَخَطَأَ الصَّغيرُ في البِدايَةِ.",
+   "caption": "أَخَطَأَ الصَّغيرُ\\Nفي البِدايَةِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.63,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ضَحِكَ عادِلٌ وَقالَ: لا بَأْسَ.",
+   "caption": "ضَحِكَ عادِلٌ\\Nوَقالَ: لا بَأْسَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعدَ قَليلٍ صارَ يَرفُسُها جَيِّدًا.",
+   "caption": "بَعدَ قَليلٍ صارَ\\Nيَرفُسُها جَيِّدًا."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.58,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الصَّغيرُ: أَنا أَعرِفُ الآنَ.",
+   "caption": "قالَ الصَّغيرُ: أَنا\\Nأَعرِفُ الآنَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.68,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنتَ سَريعُ التَّعَلُّمِ.",
+   "caption": "قالَ عادِلٌ: أَنتَ\\Nسَريعُ التَّعَلُّمِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.41,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَغرِبِ جَلَسا عَلى دَرَجِ البَيتِ.",
+   "caption": "في المَغرِبِ جَلَسا\\Nعَلى دَرَجِ البَيتِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.44,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الصَّغيرُ: شُكرًا يا أَخي.",
+   "caption": "قالَ الصَّغيرُ: شُكرًا\\Nيا أَخي."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.06,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الكُرَةُ لِلَّعبِ مَعًا.",
+   "caption": "قالَ عادِلٌ: الكُرَةُ\\Nلِلَّعبِ مَعًا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.37,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَت أُمُّهُما وَقالَت: أَسمَعُ ضَحِكًا.",
+   "caption": "جاءَت أُمُّهُما\\Nوَقالَت: أَسمَعُ ضَحِكًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.58,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الصَّغيرُ: عادِلٌ عَلَّمَني.",
+   "caption": "قالَ الصَّغيرُ: عادِلٌ\\Nعَلَّمَني."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ لَعِبا مَعَ أَولادِ الحَيِّ.",
+   "caption": "في الغَدِ لَعِبا\\Nمَعَ أَولادِ الحَيِّ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.16,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ لِنَفسِهِ: اللَّعبُ مَعًا أَحلى.",
+   "caption": "قالَ عادِلٌ لِنَفسِهِ: اللَّعبُ\\Nمَعًا أَحلى."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep98_s01.mp3",
+   "audio/ep98_s02.mp3",
+   "audio/ep98_s03.mp3",
+   "audio/ep98_s04.mp3",
+   "audio/ep98_s05.mp3",
+   "audio/ep98_s06.mp3",
+   "audio/ep98_s07.mp3",
+   "audio/ep98_s08.mp3",
+   "audio/ep98_s09.mp3",
+   "audio/ep98_s10.mp3",
+   "audio/ep98_s11.mp3",
+   "audio/ep98_s12.mp3",
+   "audio/ep98_s13.mp3",
+   "audio/ep98_s14.mp3",
+   "audio/ep98_s15.mp3",
+   "audio/ep98_s16.mp3",
+   "audio/ep98_s17.mp3",
+   "audio/ep98_s18.mp3",
+   "audio/ep98_s19.mp3",
+   "audio/ep98_s20.mp3",
+   "audio/ep98_s21.mp3",
+   "audio/ep98_s22.mp3",
+   "audio/ep98_s23.mp3",
+   "audio/ep98_s24.mp3",
+   "audio/ep98_s25.mp3",
+   "audio/ep98_s26.mp3",
+   "audio/ep98_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

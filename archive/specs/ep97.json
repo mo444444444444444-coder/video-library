@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep97",
+  "slug": "alam-assinn",
+  "title": "أَلَمُ السِّنِّ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن زِيارَةِ الطَّبيبِ",
+  "moral": "الصَّبرُ يُخَفِّفُ الأَلَمَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 105
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.63,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في اللَّيلِ أَحَسَّ عادِلٌ بِأَلَمٍ في سِنِّهِ.",
+   "caption": "في اللَّيلِ أَحَسَّ\\Nعادِلٌ بِأَلَمٍ في سِنِّهِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.22,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ لِأُمِّهِ: سِنّي يُؤلِمُني.",
+   "caption": "قالَ لِأُمِّهِ: سِنّي\\Nيُؤلِمُني."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.92,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: نَذهَبُ إِلى الطَّبيبِ غَدًا.",
+   "caption": "قالَت أُمُّهُ: نَذهَبُ\\Nإِلى الطَّبيبِ غَدًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.44,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "خافَ عادِلٌ وَقالَ: لا أُريدُ.",
+   "caption": "خافَ عادِلٌ\\Nوَقالَ: لا أُريدُ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.34,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ مَشَيا إِلى عِيادَةِ الطَّبيبِ.",
+   "caption": "في الصَّباحِ مَشَيا\\Nإِلى عِيادَةِ الطَّبيبِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.11,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ يَنتَظِرُ وَيَدُهُ عَلى خَدِّهِ.",
+   "caption": "جَلَسَ عادِلٌ يَنتَظِرُ\\Nوَيَدُهُ عَلى خَدِّهِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الطَّبيبُ: اِجلِس هُنا يا بَطَل.",
+   "caption": "قالَ الطَّبيبُ: اِجلِس\\Nهُنا يا بَطَل."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.49,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَدَواتِ فَخافَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nالأَدَواتِ فَخافَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الطَّبيبُ: لَن يُؤلِمَكَ كَثيرًا.",
+   "caption": "قالَ الطَّبيبُ: لَن\\Nيُؤلِمَكَ كَثيرًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.13,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَغمَضَ عادِلٌ عَينَيهِ وَصَبَرَ.",
+   "caption": "أَغمَضَ عادِلٌ\\Nعَينَيهِ وَصَبَرَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.87,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الطَّبيبُ وَهُوَ يَبتَسِمُ: انْتَهَيتُ.",
+   "caption": "قالَ الطَّبيبُ وَهُوَ\\Nيَبتَسِمُ: انْتَهَيتُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَتَحَ عادِلٌ عَينَيهِ وَقالَ: هَكَذا فَقَط؟",
+   "caption": "فَتَحَ عادِلٌ عَينَيهِ\\Nوَقالَ: هَكَذا فَقَط؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.34,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ضَحِكَ الطَّبيبُ وَقالَ: نَعَم.",
+   "caption": "ضَحِكَ الطَّبيبُ\\Nوَقالَ: نَعَم."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.11,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: كُنتُ خائِفًا مِن غَيرِ شَيءٍ.",
+   "caption": "قالَ عادِلٌ: كُنتُ\\Nخائِفًا مِن غَيرِ شَيءٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.94,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الطَّبيبُ: الخَوفُ أَكبَرُ مِنَ الأَلَمِ.",
+   "caption": "قالَ الطَّبيبُ: الخَوفُ\\Nأَكبَرُ مِنَ الأَلَمِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.23,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الطَّريقِ قالَ عادِلٌ لِأُمِّهِ: كانَ سَهلاً.",
+   "caption": "في الطَّريقِ قالَ عادِلٌ\\Nلِأُمِّهِ: كانَ سَهلاً."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.15,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: لِأَنَّكَ صَبَرتَ.",
+   "caption": "قالَت أُمُّهُ: لِأَنَّكَ\\Nصَبَرتَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.34,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ صالِحٌ يَشكو مِن سِنِّهِ.",
+   "caption": "في الغَدِ جاءَ صالِحٌ\\Nيَشكو مِن سِنِّهِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.22,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: اِذهَب إِلى الطَّبيبِ.",
+   "caption": "قالَ عادِلٌ: اِذهَب\\Nإِلى الطَّبيبِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.75,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ صالِحٌ بِصَوتٍ خافِتٍ: أَخافُ.",
+   "caption": "قالَ صالِحٌ بِصَوتٍ\\Nخافِتٍ: أَخافُ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.92,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا كُنتُ خائِفًا مِثلَكَ.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nكُنتُ خائِفًا مِثلَكَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.08,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ صالِحٌ: وَماذا فَعَلتَ؟",
+   "caption": "قالَ صالِحٌ: وَماذا\\Nفَعَلتَ؟"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.85,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَغمَضتُ عَينَيَّ وَصَبَرتُ.",
+   "caption": "قالَ عادِلٌ: أَغمَضتُ\\Nعَينَيَّ وَصَبَرتُ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.37,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جاءَ صالِحٌ مُبتَسِمًا.",
+   "caption": "في المَغرِبِ جاءَ\\Nصالِحٌ مُبتَسِمًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 6.96,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: كانَ سَهلاً جِدًّا.",
+   "caption": "قالَ: كانَ\\Nسَهلاً جِدًّا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.58,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ عادِلٌ وَقالَ: قُلتُ لَكَ.",
+   "caption": "ضَحِكَ عادِلٌ\\Nوَقالَ: قُلتُ لَكَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.11,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ في السّاحَةِ مُرتاحًا.",
+   "caption": "في المَغرِبِ جَلَسَ عادِلٌ\\Nفي السّاحَةِ مُرتاحًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep97_s01.mp3",
+   "audio/ep97_s02.mp3",
+   "audio/ep97_s03.mp3",
+   "audio/ep97_s04.mp3",
+   "audio/ep97_s05.mp3",
+   "audio/ep97_s06.mp3",
+   "audio/ep97_s07.mp3",
+   "audio/ep97_s08.mp3",
+   "audio/ep97_s09.mp3",
+   "audio/ep97_s10.mp3",
+   "audio/ep97_s11.mp3",
+   "audio/ep97_s12.mp3",
+   "audio/ep97_s13.mp3",
+   "audio/ep97_s14.mp3",
+   "audio/ep97_s15.mp3",
+   "audio/ep97_s16.mp3",
+   "audio/ep97_s17.mp3",
+   "audio/ep97_s18.mp3",
+   "audio/ep97_s19.mp3",
+   "audio/ep97_s20.mp3",
+   "audio/ep97_s21.mp3",
+   "audio/ep97_s22.mp3",
+   "audio/ep97_s23.mp3",
+   "audio/ep97_s24.mp3",
+   "audio/ep97_s25.mp3",
+   "audio/ep97_s26.mp3",
+   "audio/ep97_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

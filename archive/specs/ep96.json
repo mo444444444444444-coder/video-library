@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep96",
+  "slug": "jaruna-alsaqf",
+  "title": "سَطحُ جارِنا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن ثَقبٍ في السَّطحِ",
+  "moral": "مَن ساعَدَ جارَهُ ساعَدَ نَفسَهُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.68,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَمِعَ عادِلٌ صَوتَ مَطَرٍ في اللَّيلِ.",
+   "caption": "سَمِعَ عادِلٌ صَوتَ\\Nمَطَرٍ في اللَّيلِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.31,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: جارُنا سَطحُهُ مَكسورٌ.",
+   "caption": "قالَ الجَدُّ: جارُنا\\Nسَطحُهُ مَكسورٌ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.44,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الصَّباحِ ذَهَبا إِلى بابِ الجارِ.",
+   "caption": "في الصَّباحِ ذَهَبا\\Nإِلى بابِ الجارِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.93,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَتَحَ الجارُ وَقالَ: الماءُ يَنزِلُ عَلى سَريري.",
+   "caption": "فَتَحَ الجارُ وَقالَ: الماءُ\\Nيَنزِلُ عَلى سَريري."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.37,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجَدُّ: أَصلَحُهُ اليَومَ.",
+   "caption": "قالَ الجَدُّ: أَصلَحُهُ\\Nاليَومَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.16,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "صَعِدا إِلى السَّطحِ بِأَلواحٍ.",
+   "caption": "صَعِدا إِلى\\Nالسَّطحِ بِأَلواحٍ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.44,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَينَ المَكسورُ؟",
+   "caption": "قالَ عادِلٌ: أَينَ\\Nالمَكسورُ؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.35,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَشارَ الجارُ إِلى ثَقبٍ صَغيرٍ.",
+   "caption": "أَشارَ الجارُ إِلى\\Nثَقبٍ صَغيرٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.18,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَضَعَ الجَدُّ لَوحًا عَلى الثَّقبِ.",
+   "caption": "وَضَعَ الجَدُّ لَوحًا\\Nعَلى الثَّقبِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.56,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَمَلَ عادِلٌ لَوحًا آخَرَ لِلجَدِّ.",
+   "caption": "حَمَلَ عادِلٌ\\Nلَوحًا آخَرَ لِلجَدِّ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.11,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثَبَّتا اللَّوحَ بِمِسمارَينِ.",
+   "caption": "ثَبَّتا اللَّوحَ\\Nبِمِسمارَينِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.32,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَزَلَ عادِلٌ وَجاءَ بِالطِّينِ.",
+   "caption": "نَزَلَ عادِلٌ\\Nوَجاءَ بِالطِّينِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.08,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَدَّ الجَدُّ الشُّقوقَ بِالطِّينِ.",
+   "caption": "سَدَّ الجَدُّ\\Nالشُّقوقَ بِالطِّينِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.61,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجارُ: كُنتُ أَخافُ المَطَرَ.",
+   "caption": "قالَ الجارُ: كُنتُ\\Nأَخافُ المَطَرَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.21,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لَن يَدخُلَ الماءُ بَعدَ اليَومِ.",
+   "caption": "قالَ عادِلٌ: لَن يَدخُلَ\\Nالماءُ بَعدَ اليَومِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.47,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جاءَ مَطَرٌ قَليلٌ.",
+   "caption": "في المَغرِبِ\\Nجاءَ مَطَرٌ قَليلٌ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.59,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ الجارُ يَنظُرُ إِلى السَّقفِ.",
+   "caption": "جَلَسَ الجارُ يَنظُرُ\\Nإِلى السَّقفِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.85,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: لَم يَدخُل قَطرَةٌ واحِدَةٌ.",
+   "caption": "قالَ: لَم يَدخُل\\Nقَطرَةٌ واحِدَةٌ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.9,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرِحَ عادِلٌ وَقالَ: نَجَحنا.",
+   "caption": "فَرِحَ عادِلٌ\\Nوَقالَ: نَجَحنا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.13,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "دَعاهُمُ الجارُ إِلى العَشاءِ.",
+   "caption": "دَعاهُمُ الجارُ\\Nإِلى العَشاءِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.71,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: أَنتُم أَهلُ خَيرٍ.",
+   "caption": "قالَ الجارُ: أَنتُم\\Nأَهلُ خَيرٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.49,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الجَدُّ: الجارُ لِلجارِ.",
+   "caption": "قالَ الجَدُّ: الجارُ\\Nلِلجارِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.61,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ جاءَ الجارُ بِطَبَقِ خُبزٍ.",
+   "caption": "في الغَدِ جاءَ\\Nالجارُ بِطَبَقِ خُبزٍ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.71,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَم نَطلُب شَيئًا.",
+   "caption": "قالَ عادِلٌ: لَم\\Nنَطلُب شَيئًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.71,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: هَذَا شُكرٌ لَكُما.",
+   "caption": "قالَ الجارُ: هَذَا\\Nشُكرٌ لَكُما."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.64,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جَلَسَ عادِلٌ عَلى بابِهِ.",
+   "caption": "في المَغرِبِ جَلَسَ\\Nعادِلٌ عَلى بابِهِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.14,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ لِنَفسِهِ: الجارُ القَريبُ كَالأَخِ.",
+   "caption": "قالَ لِنَفسِهِ: الجارُ\\Nالقَريبُ كَالأَخِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep96_s01.mp3",
+   "audio/ep96_s02.mp3",
+   "audio/ep96_s03.mp3",
+   "audio/ep96_s04.mp3",
+   "audio/ep96_s05.mp3",
+   "audio/ep96_s06.mp3",
+   "audio/ep96_s07.mp3",
+   "audio/ep96_s08.mp3",
+   "audio/ep96_s09.mp3",
+   "audio/ep96_s10.mp3",
+   "audio/ep96_s11.mp3",
+   "audio/ep96_s12.mp3",
+   "audio/ep96_s13.mp3",
+   "audio/ep96_s14.mp3",
+   "audio/ep96_s15.mp3",
+   "audio/ep96_s16.mp3",
+   "audio/ep96_s17.mp3",
+   "audio/ep96_s18.mp3",
+   "audio/ep96_s19.mp3",
+   "audio/ep96_s20.mp3",
+   "audio/ep96_s21.mp3",
+   "audio/ep96_s22.mp3",
+   "audio/ep96_s23.mp3",
+   "audio/ep96_s24.mp3",
+   "audio/ep96_s25.mp3",
+   "audio/ep96_s26.mp3",
+   "audio/ep96_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

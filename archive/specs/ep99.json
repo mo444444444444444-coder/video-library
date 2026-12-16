@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep99",
+  "slug": "antazir-dawri",
+  "title": "أَنتَظِرُ دَوري",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن النِّظامِ وَالصَّبرِ",
+  "moral": "مَنِ انتَظَرَ دَورَهُ نالَ حَقَّهُ بِراحَةٍ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 94
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.82,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ عادِلٌ أَخاهُ الصَّغيرَ إِلى الفُرنِ.",
+   "caption": "أَخَذَ عادِلٌ أَخاهُ\\Nالصَّغيرَ إِلى الفُرنِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.27,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "طابورُ الخُبزِ طَويلٌ جِدًّا.",
+   "caption": "طابورُ الخُبزِ\\Nطَويلٌ جِدًّا."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.51,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "تَقَدَّمَ عادِلٌ إِلى أَوَّلِ الطّابورِ.",
+   "caption": "تَقَدَّمَ عادِلٌ إِلى\\Nأَوَّلِ الطّابورِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.73,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الخَبّازُ: الطّابورُ لَهُ نِظامٌ يا وَلَدي.",
+   "caption": "قالَ الخَبّازُ: الطّابورُ\\Nلَهُ نِظامٌ يا وَلَدي."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.42,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ رَجُلٌ كَبيرٌ: أَنتَظِرُ مُنذُ الفَجرِ.",
+   "caption": "قالَ رَجُلٌ كَبيرٌ: أَنتَظِرُ\\Nمُنذُ الفَجرِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.55,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَرضِ وَخَجِلَ.",
+   "caption": "نَظَرَ عادِلٌ إِلى\\Nالأَرضِ وَخَجِلَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.48,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عادَ إِلى آخِرِ الطّابورِ بِهُدوءٍ.",
+   "caption": "عادَ إِلى آخِرِ\\Nالطّابورِ بِهُدوءٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.48,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "عَدَّ الَّذينَ أَمامَهُ: خَمسَةٌ.",
+   "caption": "عَدَّ الَّذينَ\\Nأَمامَهُ: خَمسَةٌ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.67,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "يَتَقَدَّمُ الطّابورُ واحِدًا واحِدًا.",
+   "caption": "يَتَقَدَّمُ الطّابورُ\\Nواحِدًا واحِدًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.29,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قَفَزَ وَلَدٌ أَمامَ عادِلٍ.",
+   "caption": "قَفَزَ وَلَدٌ\\Nأَمامَ عادِلٍ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.77,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الطّابورُ لِلجَميعِ.",
+   "caption": "قالَ عادِلٌ: الطّابورُ\\Nلِلجَميعِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.51,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ذَهَبَ الوَلَدُ إِلى الآخِرِ خَجِلًا.",
+   "caption": "ذَهَبَ الوَلَدُ إِلى\\Nالآخِرِ خَجِلًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.15,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "اِبتَسَمَ الخَبّازُ لِعادِلٍ.",
+   "caption": "اِبتَسَمَ الخَبّازُ\\Nلِعادِلٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.1,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَصَلَ عادِلٌ إِلى الخَبّازِ.",
+   "caption": "وَصَلَ عادِلٌ\\Nإِلى الخَبّازِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.65,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ناوَلَهُ الخَبّازُ خُبزًا ساخِنًا.",
+   "caption": "ناوَلَهُ الخَبّازُ\\Nخُبزًا ساخِنًا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.11,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: الصَّبرُ جاءَكَ بِخُبزٍ دافِئٍ.",
+   "caption": "قالَ: الصَّبرُ جاءَكَ\\Nبِخُبزٍ دافِئٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.07,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَعطى أَوَّلَ رَغيفٍ لِأَخيهِ.",
+   "caption": "أَعطى أَوَّلَ\\Nرَغيفٍ لِأَخيهِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.65,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في السّاحَةِ الأَولادُ يَلعَبونَ بِالكُرَةِ.",
+   "caption": "في السّاحَةِ الأَولادُ\\Nيَلعَبونَ بِالكُرَةِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.19,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ وَلَدٌ الكُرَةَ وَجَرى.",
+   "caption": "أَخَذَ وَلَدٌ\\Nالكُرَةَ وَجَرى."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.67,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَقَفَ عادِلٌ يَنتَظِرُ عَلى الطَّرَفِ.",
+   "caption": "وَقَفَ عادِلٌ يَنتَظِرُ\\Nعَلى الطَّرَفِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.89,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سالِمٌ: أَلَن تَأخُذَها مِنهُ؟",
+   "caption": "قالَ سالِمٌ: أَلَن\\Nتَأخُذَها مِنهُ؟"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.43,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: دَوري سَيَأتي.",
+   "caption": "قالَ عادِلٌ: دَوري\\Nسَيَأتي."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.31,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَصَلَتِ الكُرَةُ إِلى قَدَمَيهِ.",
+   "caption": "وَصَلَتِ الكُرَةُ\\Nإِلى قَدَمَيهِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.77,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَفَسَها قَوِيًّا فَدَخَلَتِ الهَدَفَ.",
+   "caption": "رَفَسَها قَوِيًّا\\Nفَدَخَلَتِ الهَدَفَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.39,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "هَتَفَ الأَولادُ وَنادَوهُ بِاسمِهِ.",
+   "caption": "هَتَفَ الأَولادُ\\Nوَنادَوهُ بِاسمِهِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.43,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ حَكى لِأُمِّهِ ما حَدَثَ.",
+   "caption": "في المَغرِبِ حَكى\\Nلِأُمِّهِ ما حَدَثَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.37,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: مَنِ انتَظَرَ دَورَهُ اِرتاحَ قَلبُهُ.",
+   "caption": "قالَت: مَنِ انتَظَرَ\\Nدَورَهُ اِرتاحَ قَلبُهُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep99_s01.mp3",
+   "audio/ep99_s02.mp3",
+   "audio/ep99_s03.mp3",
+   "audio/ep99_s04.mp3",
+   "audio/ep99_s05.mp3",
+   "audio/ep99_s06.mp3",
+   "audio/ep99_s07.mp3",
+   "audio/ep99_s08.mp3",
+   "audio/ep99_s09.mp3",
+   "audio/ep99_s10.mp3",
+   "audio/ep99_s11.mp3",
+   "audio/ep99_s12.mp3",
+   "audio/ep99_s13.mp3",
+   "audio/ep99_s14.mp3",
+   "audio/ep99_s15.mp3",
+   "audio/ep99_s16.mp3",
+   "audio/ep99_s17.mp3",
+   "audio/ep99_s18.mp3",
+   "audio/ep99_s19.mp3",
+   "audio/ep99_s20.mp3",
+   "audio/ep99_s21.mp3",
+   "audio/ep99_s22.mp3",
+   "audio/ep99_s23.mp3",
+   "audio/ep99_s24.mp3",
+   "audio/ep99_s25.mp3",
+   "audio/ep99_s26.mp3",
+   "audio/ep99_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}
