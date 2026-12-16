@@ -416,7 +416,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep69.mp4",
    "duration_s": 36.5,
    "size_bytes": 2554380,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep69-35s"
   },
   {
    "slug": "short-kz-ep68",
@@ -424,7 +426,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep68.mp4",
    "duration_s": 36.5,
    "size_bytes": 2450152,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep68-35s"
   },
   {
    "slug": "short-kz-ep67",
@@ -432,7 +436,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep67.mp4",
    "duration_s": 36.5,
    "size_bytes": 2510733,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep67-35s"
   },
   {
    "slug": "short-kz-ep66",
@@ -1996,6 +2002,30 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep66-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 9113421,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep67-35s",
+   "title": "شورت رَتِّب قَبلَ النَّوم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep67-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 5628617,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep68-35s",
+   "title": "شورت لا نُضيِعُ الكَهرباء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep68-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 6663524,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep69-35s",
+   "title": "شورت الصَّمتُ عِندَما يَتَكَلَّمُ الكَبير",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep69-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7580984,
    "tag": "cartoon-shorts"
   }
  ]
