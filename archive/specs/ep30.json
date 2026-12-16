@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep30",
+  "slug": "almizan_aladl",
+  "title": "الميزانُ العَدل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانَةِ في الكَيل",
+  "moral": "العَدلُ في الميزانِ رِبحٌ يَبقى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "دُكّانٌ صَغيرٌ لِعَمِّ رَشيد، يَبيعُ التَّمرَ وَالزَّبيب.",
+   "caption": "دُكّانٌ صَغيرٌ لِعَمِّ رَشيد،\\Nيَبيعُ التَّمرَ وَالزَّبيب."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.1,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَلى الطّاوِلَةِ ميزانٌ نُحاسِيٌّ قَديمٌ، بِكَفَّينِ صَغيرَين.",
+   "caption": "عَلى الطّاوِلَةِ ميزانٌ نُحاسِيٌّ قَديمٌ،\\Nبِكَفَّينِ صَغيرَين."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيد لِسَليم: إِذا وَزَنتَ لِلنّاسِ فَوَزِّن بِالعَدل.",
+   "caption": "قالَ عَمُّ رَشيد لِسَليم:\\Nإِذا وَزَنتَ لِلنّاسِ فَوَزِّن بِالعَدل."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.9,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَفي يَومٍ جاءَت عَجوزٌ، تَطلُبُ رِطلَ تَمرٍ لِأَولادِها.",
+   "caption": "وَفي يَومٍ جاءَت عَجوزٌ،\\Nتَطلُبُ رِطلَ تَمرٍ لِأَولادِها."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.8,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَزَنَ سَليمٌ التَّمرَ، ثُمَّ ضَغَطَ الكَفَّ بِإِصبَعِه لِيَزيدَ قَليلًا.",
+   "caption": "وَزَنَ سَليمٌ التَّمرَ،\\Nثُمَّ ضَغَطَ الكَفَّ بِإِصبَعِه لِيَزيدَ قَليلًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأَتِ العَجوزُ الإِصبَعَ، وَلكِنَّها لَم تَقُل شَيئًا.",
+   "caption": "رَأَتِ العَجوزُ الإِصبَعَ،\\Nوَلكِنَّها لَم تَقُل شَيئًا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ لِنَفسِه: أَنا أُحسِنُ إِلَيها، فَلِماذا تَغضَب؟",
+   "caption": "قالَ سَليمٌ لِنَفسِه:\\Nأَنا أُحسِنُ إِلَيها، فَلِماذا تَغضَب؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ جاءَ رَجُلٌ، يَشتَري لِأَهلِه كيسَ تَمر.",
+   "caption": "في الغَدِ جاءَ رَجُلٌ،\\Nيَشتَري لِأَهلِه كيسَ تَمر."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَزَنَ سَليمٌ، وَلكِنَّ الإِصبَعَ زَلَّ هَذِه المَرَّة، فَنَقَصَ الميزان.",
+   "caption": "وَزَنَ سَليمٌ،\\Nوَلكِنَّ الإِصبَعَ زَلَّ هَذِه المَرَّة،\\Nفَنَقَصَ الميزان."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُل: هَذَا أَقَلُّ مِن حَقّي يا سَليم.",
+   "caption": "قالَ الرَّجُل:\\Nهَذَا أَقَلُّ مِن حَقّي يا سَليم."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "اِحتَدَّ سَليمٌ وَقال: أَنا لا أَغُشُّ أَحَدًا.",
+   "caption": "اِحتَدَّ سَليمٌ وَقال:\\Nأَنا لا أَغُشُّ أَحَدًا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.6,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَمِعَ عَمُّ رَشيد الصَّوتَ، فَخَرَجَ مِنَ الدُّكّان.",
+   "caption": "سَمِعَ عَمُّ رَشيد الصَّوتَ،\\Nفَخَرَجَ مِنَ الدُّكّان."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.4,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ إِلى الميزانِ، ثُمَّ نَظَرَ إِلى إِصبَعِ سَليم.",
+   "caption": "نَظَرَ إِلى الميزانِ،\\Nثُمَّ نَظَرَ إِلى إِصبَعِ سَليم."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ بِهُدوءٍ: أَعِدِ الوَزنَ أَمامَ الرَّجُل، وَلا تَلمَسِ الكَفّ.",
+   "caption": "قالَ بِهُدوءٍ: أَعِدِ الوَزنَ أَمامَ الرَّجُل،\\Nوَلا تَلمَسِ الكَفّ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَزَنَ سَليمٌ مِن جَديدٍ، فَصارَ الوزنُ كامِلًا.",
+   "caption": "وَزَنَ سَليمٌ مِن جَديدٍ،\\Nفَصارَ الوزنُ كامِلًا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "خَجِلَ سَليمٌ وَقال: أَنا الَّذي أَخطَأتُ، وَأَنا أُعيدُ الحَقّ.",
+   "caption": "خَجِلَ سَليمٌ وَقال:\\Nأَنا الَّذي أَخطَأتُ، وَأَنا أُعيدُ الحَقّ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخرَجَ مِن جَيبِه تَمرًا، وَزادَهُ لِلرَّجُلِ اعتِذارًا.",
+   "caption": "أَخرَجَ مِن جَيبِه تَمرًا،\\Nوَزادَهُ لِلرَّجُلِ اعتِذارًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.6,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُل: ما أُريدُ زِيادَةً، أُريدُ عَدلًا.",
+   "caption": "قالَ الرَّجُل:\\Nما أُريدُ زِيادَةً، أُريدُ عَدلًا."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.7,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقَفَ سَليمٌ عِندَ الميزانِ يَومًا، يَتَعَلَّمُ العَدل.",
+   "caption": "وَقَفَ سَليمٌ عِندَ الميزانِ يَومًا،\\Nيَتَعَلَّمُ العَدل."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ لَهُ عَمُّ رَشيد: الميزانُ لا يَعرِفُ صَديقًا وَلا غَريبًا.",
+   "caption": "قالَ لَهُ عَمُّ رَشيد:\\Nالميزانُ لا يَعرِفُ صَديقًا وَلا غَريبًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.7,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَصارَ سَليمٌ يَزِنُ لِكُلِّ واحِدٍ، وَلا يَلمَسُ غَيرَ التَّمر.",
+   "caption": "وَصارَ سَليمٌ يَزِنُ لِكُلِّ واحِدٍ،\\Nوَلا يَلمَسُ غَيرَ التَّمر."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.3,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَتِ العَجوزُ مَرَّةً أُخرى، فَوَزَنَ لَها وَزادَ حَبَّةً واحِدَةً فَقَط.",
+   "caption": "جاءَتِ العَجوزُ مَرَّةً أُخرى،\\Nفَوَزَنَ لَها وَزادَ حَبَّةً واحِدَةً فَقَط."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: هَذَا عَدلٌ وَزِيادَةٌ صَغيرَةٌ، بارَكَ اللهُ فيك.",
+   "caption": "قالَت: هَذَا عَدلٌ وَزِيادَةٌ صَغيرَةٌ،\\Nبارَكَ اللهُ فيك."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.7,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَتَعَلَّمَ أَهلُ الحَيِّ، أَنَّ ميزانَ عَمِّ رَشيدٍ أَمين.",
+   "caption": "وَتَعَلَّمَ أَهلُ الحَيِّ،\\Nأَنَّ ميزانَ عَمِّ رَشيدٍ أَمين."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.6,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صارَ النّاسُ يَأتونَ مِن كُلِّ مَكان، لِيَشتَروا مِنه.",
+   "caption": "صارَ النّاسُ يَأتونَ مِن كُلِّ مَكان،\\Nلِيَشتَروا مِنه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَقالَ عَمُّ رَشيد: الرِّبحُ الحَقيقِيُّ أَن يَثِقَ بِكَ النّاس.",
+   "caption": "وَقالَ عَمُّ رَشيد:\\Nالرِّبحُ الحَقيقِيُّ أَن يَثِقَ بِكَ النّاس."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.7,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لأَنَّ العَدلَ في الميزانِ، رِبحٌ يَبقى سَنَوات.",
+   "caption": "لأَنَّ العَدلَ في الميزانِ،\\Nرِبحٌ يَبقى سَنَوات."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep30_s01.mp3",
+   "audio/ep30_s02.mp3",
+   "audio/ep30_s03.mp3",
+   "audio/ep30_s04.mp3",
+   "audio/ep30_s05.mp3",
+   "audio/ep30_s06.mp3",
+   "audio/ep30_s07.mp3",
+   "audio/ep30_s08.mp3",
+   "audio/ep30_s09.mp3",
+   "audio/ep30_s10.mp3",
+   "audio/ep30_s11.mp3",
+   "audio/ep30_s12.mp3",
+   "audio/ep30_s13.mp3",
+   "audio/ep30_s14.mp3",
+   "audio/ep30_s15.mp3",
+   "audio/ep30_s16.mp3",
+   "audio/ep30_s17.mp3",
+   "audio/ep30_s18.mp3",
+   "audio/ep30_s19.mp3",
+   "audio/ep30_s20.mp3",
+   "audio/ep30_s21.mp3",
+   "audio/ep30_s22.mp3",
+   "audio/ep30_s23.mp3",
+   "audio/ep30_s24.mp3",
+   "audio/ep30_s25.mp3",
+   "audio/ep30_s26.mp3",
+   "audio/ep30_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

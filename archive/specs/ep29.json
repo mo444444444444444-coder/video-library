@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep29",
+  "slug": "aljarra_walajala",
+  "title": "الجَرَّةُ وَالعَجَلَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصَّبر",
+  "moral": "العَجَلَةُ تَكسِرُ ما بَناهُ الصَّبر",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عَمُّ رَشيد يَصنَعُ الجِرارَ مِنَ الطّينِ في ساحَةِ بَيتِه.",
+   "caption": "عَمُّ رَشيد يَصنَعُ الجِرارَ\\Nمِنَ الطّينِ في ساحَةِ بَيتِه."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَليمٌ: عَلِّمني يا عَمّي كَيفَ تَصنَعُ جَرَّةً.",
+   "caption": "قالَ سَليمٌ: عَلِّمني يا\\Nعَمّي كَيفَ تَصنَعُ جَرَّةً."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيد: أَوَّلًا نَجيءُ بِالطّينِ مِن حافَةِ الوادي.",
+   "caption": "قالَ عَمُّ رَشيد: أَوَّلًا نَجيءُ\\Nبِالطّينِ مِن حافَةِ الوادي."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ذَهَبا مَعًا وَمَلَآ السَّلَّةَ طينًا لَيِّنًا.",
+   "caption": "ذَهَبا مَعًا وَمَلَآ\\Nالسَّلَّةَ طينًا لَيِّنًا."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادَ وَوَضَعَ عَمُّ رَشيد الطّينَ عَلى العَجَلَةِ وَبَدَأَ يَلفُّه.",
+   "caption": "عادَ وَوَضَعَ عَمُّ رَشيد الطّينَ\\Nعَلى العَجَلَةِ وَبَدَأَ يَلفُّه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: اضرِبْ بِرِفقٍ، فَإِنَّ الطّينَ يَسمَعُ يَدَك.",
+   "caption": "قالَ: اضرِبْ بِرِفقٍ،\\Nفَإِنَّ الطّينَ يَسمَعُ يَدَك."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صَنَعَ سَليمٌ جَرَّةً صَغيرَةً، وَكانَ فَخورًا بِها.",
+   "caption": "صَنَعَ سَليمٌ جَرَّةً صَغيرَةً،\\Nوَكانَ فَخورًا بِها."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ رَشيد: الآنَ نَترُكُها في الظِّلِّ ثَلاثَةَ أَيّام.",
+   "caption": "قالَ عَمُّ رَشيد: الآنَ نَترُكُها\\Nفي الظِّلِّ ثَلاثَةَ أَيّام."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ: ثَلاثَةَ أَيّام؟ أَنا أُريدُها الآن.",
+   "caption": "قالَ سَليمٌ: ثَلاثَةَ أَيّام؟\\Nأَنا أُريدُها الآن."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ حَمَلَ سَليمٌ جَرَّتَه إِلى الشَّمسِ لِتَجِفَّ بِسُرعَة.",
+   "caption": "في الصَّباحِ حَمَلَ سَليمٌ جَرَّتَه\\Nإِلى الشَّمسِ لِتَجِفَّ بِسُرعَة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّه: لا تَعجَل، الشَّمسُ تَكسِرُ الطّينَ الرَّطب.",
+   "caption": "قالَت أُمُّه: لا تَعجَل،\\Nالشَّمسُ تَكسِرُ الطّينَ الرَّطب."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "لَم يَسمَع سَليمٌ، وَتَرَكَ الجَرَّةَ تَحتَ الشَّمسِ طُولَ النَّهار.",
+   "caption": "لَم يَسمَع سَليمٌ، وَتَرَكَ الجَرَّةَ\\Nتَحتَ الشَّمسِ طُولَ النَّهار."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في العَصرِ سَمِعَ صَوتَ طَقطَقَةٍ صَغيرَةٍ مِنَ الجَرَّة.",
+   "caption": "في العَصرِ سَمِعَ صَوتَ\\Nطَقطَقَةٍ صَغيرَةٍ مِنَ الجَرَّة."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَجَدَ شَقًّا رَقيقًا يَمشي عَلى بَطنِها مِثلَ خَيط.",
+   "caption": "وَجَدَ شَقًّا رَقيقًا يَمشي\\Nعَلى بَطنِها مِثلَ خَيط."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "حَمَلَها إِلى عَمِّ رَشيد وَوَضَعاها في الأَرض.",
+   "caption": "حَمَلَها إِلى عَمِّ رَشيد\\Nوَوَضَعاها في الأَرض."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ رَشيد: الطّينُ لَم يَكسِرهُ شَيءٌ، العَجَلَةُ كَسَرَتها.",
+   "caption": "قالَ عَمُّ رَشيد: الطّينُ لَم\\Nيَكسِرهُ شَيءٌ، العَجَلَةُ كَسَرَتها."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ: أُريدُ أُخرى، وَلكِن بِصَبرٍ هَذِه المَرَّة.",
+   "caption": "قالَ سَليمٌ: أُريدُ أُخرى،\\Nوَلكِن بِصَبرٍ هَذِه المَرَّة."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عادَ إِلى العَجَلَةِ وَقالَ: ثَلاثَةُ أَيّامٍ في الظِّلّ.",
+   "caption": "عادَ إِلى العَجَلَةِ وَقالَ:\\Nثَلاثَةُ أَيّامٍ في الظِّلّ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي كُلِّ صَباحٍ كانَ يَلمَسُ الجَرَّةَ بِيَدِه لِيَعرِفَ إِذا جَفَّت.",
+   "caption": "وَفي كُلِّ صَباحٍ كانَ يَلمَسُ\\Nالجَرَّةَ بِيَدِه لِيَعرِفَ إِذا جَفَّت."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في اليَومِ الثّالِثِ صارَت جافَّةً وَخَفيفَةً مِثلَ الرِّيش.",
+   "caption": "في اليَومِ الثّالِثِ صارَت\\Nجافَّةً وَخَفيفَةً مِثلَ الرِّيش."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ وَضَعَها عَمُّ رَشيد في التَّنّورِ، فَصارَت حَمراء.",
+   "caption": "ثُمَّ وَضَعَها عَمُّ رَشيد في\\Nالتَّنّورِ، فَصارَت حَمراء."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَخرَجَها وَقَرَعَها بِإِصبَعِه، فَرَنَّت رَنينًا صافِيًا.",
+   "caption": "أَخرَجَها وَقَرَعَها بِإِصبَعِه،\\Nفَرَنَّت رَنينًا صافِيًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيد: اسمَع، هَذَا صَوتُ الصَّبر.",
+   "caption": "قالَ عَمُّ رَشيد: اسمَع،\\Nهَذَا صَوتُ الصَّبر."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَلَأَ سَليمٌ الجَرَّةَ ماءً وَحَمَلَها إِلى أُمِّه.",
+   "caption": "مَلَأَ سَليمٌ الجَرَّةَ ماءً\\Nوَحَمَلَها إِلى أُمِّه."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "شَرِبَ الحَيُّ مِنها يَومَ العيد، وَلَم يَشُقَّها شَيء.",
+   "caption": "شَرِبَ الحَيُّ مِنها يَومَ\\Nالعيد، وَلَم يَشُقَّها شَيء."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَتَعَلَّمَ سَليمٌ أَنَّ العَجَلَةَ تُكسِبُ يَومًا، وَالصَّبرُ يُكسِبُ سَنَة.",
+   "caption": "وَتَعَلَّمَ سَليمٌ أَنَّ العَجَلَةَ تُكسِبُ\\Nيَومًا، وَالصَّبرُ يُكسِبُ سَنَة."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لأَنَّ الطّينَ الَّذي يَجِفُّ بِهُدوءٍ يَحمِلُ الماءَ سَنَوات.",
+   "caption": "لأَنَّ الطّينَ الَّذي يَجِفُّ\\Nبِهُدوءٍ يَحمِلُ الماءَ سَنَوات."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep29_s01.mp3",
+   "audio/ep29_s02.mp3",
+   "audio/ep29_s03.mp3",
+   "audio/ep29_s04.mp3",
+   "audio/ep29_s05.mp3",
+   "audio/ep29_s06.mp3",
+   "audio/ep29_s07.mp3",
+   "audio/ep29_s08.mp3",
+   "audio/ep29_s09.mp3",
+   "audio/ep29_s10.mp3",
+   "audio/ep29_s11.mp3",
+   "audio/ep29_s12.mp3",
+   "audio/ep29_s13.mp3",
+   "audio/ep29_s14.mp3",
+   "audio/ep29_s15.mp3",
+   "audio/ep29_s16.mp3",
+   "audio/ep29_s17.mp3",
+   "audio/ep29_s18.mp3",
+   "audio/ep29_s19.mp3",
+   "audio/ep29_s20.mp3",
+   "audio/ep29_s21.mp3",
+   "audio/ep29_s22.mp3",
+   "audio/ep29_s23.mp3",
+   "audio/ep29_s24.mp3",
+   "audio/ep29_s25.mp3",
+   "audio/ep29_s26.mp3",
+   "audio/ep29_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

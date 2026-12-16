@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep46",
+  "slug": "aatadhir_hina_ukhti",
+  "title": "أَعتَذِرُ حينَ أُخطِئ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الاِعتِذارِ الصّادِق",
+  "moral": "الاِعتِذارُ الصّادِقُ يُصلِحُ أَكثَرَ مِن جَرَّةٍ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 111
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَلعَبُ بِالكُرَةِ قُربَ حَوشِ الفَخّارِ.",
+   "caption": "عادِلٌ يَلعَبُ بِالكُرَةِ\\Nقُربَ حَوشِ الفَخّارِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِرتَطَمَتِ الكُرَةُ بِرَفٍّ عَلَيهِ جِرارٌ طازَجَةٌ.",
+   "caption": "اِرتَطَمَتِ الكُرَةُ بِرَفٍّ\\Nعَلَيهِ جِرارٌ طازَجَةٌ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقَعَت جَرَّةٌ وَتَكَسَّرَت إِلى قِطَعٍ عَلى الأَرضِ.",
+   "caption": "وَقَعَت جَرَّةٌ وَتَكَسَّرَت\\Nإِلى قِطَعٍ عَلى الأَرضِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ حَولَهُ فَلَم يَرَ أَحَدًا.",
+   "caption": "نَظَرَ عادِلٌ حَولَهُ\\Nفَلَم يَرَ أَحَدًا."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَ الكُرَةَ وَجَرى إِلى البَيتِ بِلا كَلامٍ.",
+   "caption": "أَخَذَ الكُرَةَ وَجَرى\\Nإِلى البَيتِ بِلا كَلامٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في البَيتِ جَلَسَ صامِتًا وَقَلبُهُ يَخفِقُ.",
+   "caption": "في البَيتِ جَلَسَ\\Nصامِتًا وَقَلبُهُ يَخفِقُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: لِماذا لا تَلعَبُ في الشَّارِعِ يا عادِل؟",
+   "caption": "قالَت أُمُّهُ: لِماذا لا تَلعَبُ\\Nفي الشَّارِعِ يا عادِل؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: أَنا مُتْعَبٌ اليَومَ يا أُمّي.",
+   "caption": "قالَ: أَنا مُتْعَبٌ\\Nاليَومَ يا أُمّي."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الغَدِ مَرَّ عادِلٌ بِحَوشِ الفَخّارِ.",
+   "caption": "في الغَدِ مَرَّ عادِلٌ\\Nبِحَوشِ الفَخّارِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَجَدَ الأُستاذَ رَشيدًا يَجمَعُ القِطَعَ عَنِ الأَرضِ.",
+   "caption": "وَجَدَ الأُستاذَ رَشيدًا يَجمَعُ\\Nالقِطَعَ عَنِ الأَرضِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الأُستاذُ رَشيدٌ: مَن كَسَرَها لَم يَقُل شَيئًا.",
+   "caption": "قالَ الأُستاذُ رَشيدٌ: مَن\\Nكَسَرَها لَم يَقُل شَيئًا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.0,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "اِبتَعَدَ عادِلٌ خُطوَةً وَقالَ في نَفسِهِ: لَستُ أَنا.",
+   "caption": "اِبتَعَدَ عادِلٌ خُطوَةً\\Nوَقالَ في نَفسِهِ: لَستُ أَنا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.583333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: رَأَيتُ الكُرَةَ عِندَ الرَّفِّ يا عادِل.",
+   "caption": "قالَ هُمامٌ: رَأَيتُ الكُرَةَ\\Nعِندَ الرَّفِّ يا عادِل."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِحمَرَّ وَجهُ عادِلٍ وَلَم يُجِب.",
+   "caption": "اِحمَرَّ وَجهُ\\Nعادِلٍ وَلَم يُجِب."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في اللَّيلِ لَم يَنَم عادِلٌ مِن كَثرَةِ التَّفكيرِ.",
+   "caption": "في اللَّيلِ لَم يَنَم عادِلٌ\\Nمِن كَثرَةِ التَّفكيرِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ في نَفسِهِ: الكِذبَةُ أَثقَلُ مِنَ الجَرَّةِ.",
+   "caption": "قالَ في نَفسِهِ: الكِذبَةُ\\Nأَثقَلُ مِنَ الجَرَّةِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ ذَهَبَ إِلى حَوشِ الفَخّارِ.",
+   "caption": "في الصَّباحِ ذَهَبَ\\Nإِلى حَوشِ الفَخّارِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.625,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا كَسَرتُ الجَرَّةَ يا أُستاذُ، وَأَنا آسِفٌ.",
+   "caption": "قالَ عادِلٌ: أَنا كَسَرتُ الجَرَّةَ\\Nيا أُستاذُ، وَأَنا آسِفٌ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ الأُستاذُ رَشيدٌ إِلَيهِ طَويلًا ثُمَّ اِبتَسَمَ.",
+   "caption": "نَظَرَ الأُستاذُ رَشيدٌ\\Nإِلَيهِ طَويلًا ثُمَّ اِبتَسَمَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: الصِّدقُ أَثمَنُ مِن كُلِّ جَرَّةٍ في الحَوشِ.",
+   "caption": "قالَ: الصِّدقُ أَثمَنُ مِن\\Nكُلِّ جَرَّةٍ في الحَوشِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.291666666666666,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أُريدُ أَن أُساعِدَكَ في صُنعِ واحِدَةٍ جَديدَةٍ.",
+   "caption": "قالَ عادِلٌ: أُريدُ أَن أُساعِدَكَ\\Nفي صُنعِ واحِدَةٍ جَديدَةٍ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.833333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ عِندَ الدَّولابِ وَبَينَ يَدَيهِ طِينٌ رَطبٌ.",
+   "caption": "جَلَسَ عادِلٌ عِندَ الدَّولابِ\\Nوَبَينَ يَدَيهِ طِينٌ رَطبٌ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "دارَ الدَّولابُ وَالطِّينُ يَتَشَكَّلُ بَينَ أَصابِعِهِ.",
+   "caption": "دارَ الدَّولابُ وَالطِّينُ\\Nيَتَشَكَّلُ بَينَ أَصابِعِهِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الأُستاذُ: صارَت جَرَّةً جَديدَةً بِيَدِكَ.",
+   "caption": "قالَ الأُستاذُ: صارَت\\Nجَرَّةً جَديدَةً بِيَدِكَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَأَنا تَعَلَّمتُ أَن أَعتَذِرَ سَريعًا.",
+   "caption": "قالَ عادِلٌ: وَأَنا تَعَلَّمتُ\\Nأَن أَعتَذِرَ سَريعًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.541666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ وَالجَرَّةُ الجَديدَةُ بِجانِبِ عادِلٍ.",
+   "caption": "غَرَبَتِ الشَّمسُ وَالجَرَّةُ\\Nالجَديدَةُ بِجانِبِ عادِلٍ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الاِعتِذارَ الصّادِقَ يُصلِحُ أَكثَرَ مِن جَرَّةٍ.",
+   "caption": "لِأَنَّ الاِعتِذارَ الصّادِقَ\\Nيُصلِحُ أَكثَرَ مِن جَرَّةٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep46_s01.mp3",
+   "audio/ep46_s02.mp3",
+   "audio/ep46_s03.mp3",
+   "audio/ep46_s04.mp3",
+   "audio/ep46_s05.mp3",
+   "audio/ep46_s06.mp3",
+   "audio/ep46_s07.mp3",
+   "audio/ep46_s08.mp3",
+   "audio/ep46_s09.mp3",
+   "audio/ep46_s10.mp3",
+   "audio/ep46_s11.mp3",
+   "audio/ep46_s12.mp3",
+   "audio/ep46_s13.mp3",
+   "audio/ep46_s14.mp3",
+   "audio/ep46_s15.mp3",
+   "audio/ep46_s16.mp3",
+   "audio/ep46_s17.mp3",
+   "audio/ep46_s18.mp3",
+   "audio/ep46_s19.mp3",
+   "audio/ep46_s20.mp3",
+   "audio/ep46_s21.mp3",
+   "audio/ep46_s22.mp3",
+   "audio/ep46_s23.mp3",
+   "audio/ep46_s24.mp3",
+   "audio/ep46_s25.mp3",
+   "audio/ep46_s26.mp3",
+   "audio/ep46_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

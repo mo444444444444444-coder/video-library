@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep40",
+  "slug": "alsabr_yunbit",
+  "title": "الصَّبرُ يُنبِتُ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصَّبرِ وَالسِّقايَة",
+  "moral": "الصَّبرُ يُنبِتُ ما لا تَراهُ اليَومَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.542,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَزْرَعُ بَذْرَةً صَغيرَةً في حَديقَةِ البَيتِ.",
+   "caption": "عادِلٌ يَزْرَعُ بَذْرَةً صَغيرَةً\\Nفي حَديقَةِ البَيتِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كُلَّ صَباحٍ يَسْقيها بِماءٍ قَليلٍ.",
+   "caption": "كُلَّ صَباحٍ يَسْقيها\\Nبِماءٍ قَليلٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "بَعدَ ثَلاثَةِ أَيّامٍ نَظَرَ إِلى التُّرابِ: لا شَيءَ.",
+   "caption": "بَعدَ ثَلاثَةِ أَيّامٍ نَظَرَ إِلى التُّرابِ:\\Nلا شَيءَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.958,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ صَديقُهُ هُمامٌ: لِماذا تَسْقي وَلا شَيءَ يَظْهَرُ؟",
+   "caption": "قالَ صَديقُهُ هُمامٌ:\\Nلِماذا تَسْقي وَلا شَيءَ يَظْهَرُ؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: البَذْرَةُ تَحتاجُ وَقتًا.",
+   "caption": "قالَ عادِلٌ:\\Nالبَذْرَةُ تَحتاجُ وَقتًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.042,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: كُلُّ شَيءٍ كَبيرٍ يَبْدو صَغيرًا في البِدايَةِ.",
+   "caption": "قالَت أُمُّهُ: كُلُّ شَيءٍ كَبيرٍ\\Nيَبْدو صَغيرًا في البِدايَةِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.917,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "يَوْمٌ بَعدَ يَومٍ، وَعادِلٌ يَسْقي وَلا يَتَوَقَّفُ.",
+   "caption": "يَوْمٌ بَعدَ يَومٍ،\\Nوَعادِلٌ يَسْقي وَلا يَتَوَقَّفُ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَ قِطٌّ وَحَفَرَ في التُّرابِ، فَأَصلَحَ عادِلٌ المَكانَ.",
+   "caption": "جاءَ قِطٌّ وَحَفَرَ في التُّرابِ،\\Nفَأَصلَحَ عادِلٌ المَكانَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَهَبَّتْ رِيحٌ فَقَلَبَتْ تُرابَ البَذْرَةِ.",
+   "caption": "وَهَبَّتْ رِيحٌ فَقَلَبَتْ\\Nتُرابَ البَذْرَةِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَضَعَ عادِلٌ سِياجًا صَغيرًا حَولَ البَذْرَةِ.",
+   "caption": "وَضَعَ عادِلٌ سِياجًا\\Nصَغيرًا حَولَ البَذْرَةِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَجاءَ هُمامٌ يُساعِدُهُ في السِّقايَةِ كُلَّ يَومٍ.",
+   "caption": "وَجاءَ هُمامٌ يُساعِدُهُ في\\Nالسِّقايَةِ كُلَّ يَومٍ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَرَّ أُسبوعٌ كامِلٌ عَلى ذَلِكَ.",
+   "caption": "مَرَّ أُسبوعٌ كامِلٌ\\Nعَلى ذَلِكَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.583,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ ظَهَرَتْ وَرَقَةٌ خَضراءُ صَغيرَةٌ مِنَ التُّرابِ.",
+   "caption": "ثُمَّ ظَهَرَتْ وَرَقَةٌ خَضراءُ\\Nصَغيرَةٌ مِنَ التُّرابِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرِحَ عادِلٌ وَنادى أُمَّهُ بِصَوتٍ عالٍ.",
+   "caption": "فَرِحَ عادِلٌ وَنادى أُمَّهُ\\Nبِصَوتٍ عالٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَتْ أُمُّهُ وَنَظَرَتْ وَابْتَسَمَتْ.",
+   "caption": "جاءَتْ أُمُّهُ\\Nوَنَظَرَتْ وَابْتَسَمَتْ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَكَبُرَ النَّباتُ يَومًا بَعدَ يَومٍ.",
+   "caption": "وَكَبُرَ النَّباتُ يَومًا\\Nبَعدَ يَومٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَجاءَ أَطفالُ الحَيِّ لِيَرَوُا النَّباتَ.",
+   "caption": "وَجاءَ أَطفالُ الحَيِّ\\Nلِيَرَوُا النَّباتَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عَجوزٌ: هَذَا سَيَصيرُ شَجَرَةً كَبيرَةً.",
+   "caption": "قالَ عَجوزٌ:\\Nهَذَا سَيَصيرُ شَجَرَةً كَبيرَةً."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا لَنْ أَتَوَقَّفَ عَنِ السِّقايَةِ.",
+   "caption": "قالَ عادِلٌ:\\Nأَنا لَنْ أَتَوَقَّفَ عَنِ السِّقايَةِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ جاءَ الصَّيفُ وَالشَّمسُ حارَّةٌ جِدًّا.",
+   "caption": "ثُمَّ جاءَ الصَّيفُ\\Nوَالشَّمسُ حارَّةٌ جِدًّا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَبَقِيَ عادِلٌ يَسْقي كُلَّ يَومٍ حَتّى في الحَرِّ.",
+   "caption": "وَبَقِيَ عادِلٌ يَسْقي كُلَّ\\Nيَومٍ حَتّى في الحَرِّ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَصارَ النَّباتُ شُجَيْرَةً صَغيرَةً بِفُروعٍ.",
+   "caption": "وَصارَ النَّباتُ شُجَيْرَةً\\Nصَغيرَةً بِفُروعٍ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: كُنْتَ تَسْقي وَلا شَيءَ يُرى.",
+   "caption": "قالَ هُمامٌ:\\Nكُنْتَ تَسْقي وَلا شَيءَ يُرى."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: الصَّبرُ يُنبِتُ ما لا نَراهُ اليَومَ.",
+   "caption": "قالَ عادِلٌ:\\Nالصَّبرُ يُنبِتُ ما لا نَراهُ اليَومَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَجاءَتِ الطُّيورُ وَجَلَسَتْ عَلى الشُّجَيْرَةِ.",
+   "caption": "وَجاءَتِ الطُّيورُ\\Nوَجَلَسَتْ عَلى الشُّجَيْرَةِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ، وَالظِّلُّ تَحْتَ الشَّجَرَةِ صارَ كَبيرًا.",
+   "caption": "غَرَبَتِ الشَّمسُ،\\Nوَالظِّلُّ تَحْتَ الشَّجَرَةِ صارَ كَبيرًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الصَّبرَ يُنبِتُ ما لا تَراهُ اليَومَ.",
+   "caption": "لِأَنَّ الصَّبرَ يُنبِتُ ما\\Nلا تَراهُ اليَومَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep40_s01.mp3",
+   "audio/ep40_s02.mp3",
+   "audio/ep40_s03.mp3",
+   "audio/ep40_s04.mp3",
+   "audio/ep40_s05.mp3",
+   "audio/ep40_s06.mp3",
+   "audio/ep40_s07.mp3",
+   "audio/ep40_s08.mp3",
+   "audio/ep40_s09.mp3",
+   "audio/ep40_s10.mp3",
+   "audio/ep40_s11.mp3",
+   "audio/ep40_s12.mp3",
+   "audio/ep40_s13.mp3",
+   "audio/ep40_s14.mp3",
+   "audio/ep40_s15.mp3",
+   "audio/ep40_s16.mp3",
+   "audio/ep40_s17.mp3",
+   "audio/ep40_s18.mp3",
+   "audio/ep40_s19.mp3",
+   "audio/ep40_s20.mp3",
+   "audio/ep40_s21.mp3",
+   "audio/ep40_s22.mp3",
+   "audio/ep40_s23.mp3",
+   "audio/ep40_s24.mp3",
+   "audio/ep40_s25.mp3",
+   "audio/ep40_s26.mp3",
+   "audio/ep40_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

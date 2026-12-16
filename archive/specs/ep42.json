@@ -1,0 +1,309 @@
+{
+ "episode": {
+  "id": "ep42",
+  "slug": "naoud_asadqaa",
+  "title": "نَعودُ أَصدِقاء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصُّلحِ بَينَ الصَّديقَين",
+  "moral": "كَلِمَةٌ واحِدَةٌ تُرجِعُ الصَّديقَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 122
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ وَهُمامٌ يَلْعَبانِ بِالكُرةِ في الطَّريقِ.",
+   "caption": "عادِلٌ وَهُمامٌ يَلْعَبانِ\\Nبِالكُرةِ في الطَّريقِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "طَفَرَتِ الكُرةُ مِن بَينِهِما وَوَقَعَتْ في بِئْرٍ قَديمٍ.",
+   "caption": "طَفَرَتِ الكُرةُ مِن بَينِهِما\\Nوَوَقَعَتْ في بِئْرٍ قَديمٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنتَ الَّذي رَماها بَعيدًا!",
+   "caption": "قالَ عادِلٌ: أَنتَ الَّذي رَماها\\Nبَعيدًا!"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: لا، أَنتَ الَّذي لَمْ يُمْسِكْها!",
+   "caption": "قالَ هُمامٌ: لا، أَنتَ الَّذي لَمْ\\Nيُمْسِكْها!"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "غَضِبَ الاثنانِ وَمَشى كُلُّ واحِدٍ في طَريقٍ.",
+   "caption": "غَضِبَ الاثنانِ وَمَشى كُلُّ\\Nواحِدٍ في طَريقٍ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في البَيتِ جَلَسَ عادِلٌ وَحْدَهُ صامِتًا.",
+   "caption": "في البَيتِ جَلَسَ\\Nعادِلٌ وَحْدَهُ صامِتًا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَتْ أُمُّهُ: أَينَ هُمامٌ يا عادِل؟",
+   "caption": "قالَتْ أُمُّهُ: أَينَ\\Nهُمامٌ يا عادِل؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا أُريدُ أَن أُكَلِّمَهُ اليَومَ.",
+   "caption": "قالَ عادِلٌ: لا أُريدُ\\Nأَن أُكَلِّمَهُ اليَومَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَتْ أُمُّهُ: الغَضَبُ يَأخُذُ الصَّديقَ بَعيدًا.",
+   "caption": "قالَتْ أُمُّهُ: الغَضَبُ\\Nيَأخُذُ الصَّديقَ بَعيدًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ رَأى عادِلٌ هُمامًا يَمْشي وَحْدَهُ.",
+   "caption": "في الصَّباحِ رَأى عادِلٌ\\Nهُمامًا يَمْشي وَحْدَهُ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَرادَ أَن يَقولَ شَيئًا ثُمَّ لَمْ يَقُلْ.",
+   "caption": "أَرادَ أَن يَقولَ\\Nشَيئًا ثُمَّ لَمْ يَقُلْ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ تَذَكَّرَ كَم لَعِبا مَعًا في هَذَا الطَّريقِ.",
+   "caption": "ثُمَّ تَذَكَّرَ كَم لَعِبا\\Nمَعًا في هَذَا الطَّريقِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.75,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَتَذَكَّرَ يَومَ ساعَدَهُ هُمامٌ في سِقايَةِ الشُّجَيْرَةِ.",
+   "caption": "وَتَذَكَّرَ يَومَ ساعَدَهُ\\Nهُمامٌ في سِقايَةِ الشُّجَيْرَةِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.792,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ في نَفسِهِ: الكُرةُ أَهْوَنُ مِن صَديقٍ.",
+   "caption": "قالَ عادِلٌ في نَفسِهِ: الكُرةُ\\Nأَهْوَنُ مِن صَديقٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ذَهَبَ إِلى البِئْرِ وَنَظَرَ إِلى الكُرةِ في الماءِ.",
+   "caption": "ذَهَبَ إِلى البِئْرِ\\Nوَنَظَرَ إِلى الكُرةِ في الماءِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَجاءَ هُمامٌ إِلى البِئْرِ لِنَفسِ السَّبَبِ.",
+   "caption": "وَجاءَ هُمامٌ إِلى البِئْرِ\\Nلِنَفسِ السَّبَبِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَوَقَفا وَجْهًا لِوَجْهٍ وَلا أَحَدٌ يَتَكَلَّمُ.",
+   "caption": "وَوَقَفا وَجْهًا لِوَجْهٍ\\Nوَلا أَحَدٌ يَتَكَلَّمُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَنا آسِفٌ يا هُمام.",
+   "caption": "قالَ عادِلٌ: أَنا\\Nآسِفٌ يا هُمام."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: وَأَنا آسِفٌ يا عادِل.",
+   "caption": "قالَ هُمامٌ: وَأَنا\\Nآسِفٌ يا عادِل."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ جَلَسا عَلى الأَرضِ وَضَحِكا مَعًا.",
+   "caption": "ثُمَّ جَلَسا عَلى الأَرضِ\\Nوَضَحِكا مَعًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ عَمُّ سالِمٍ بِحَبلٍ طَويلٍ وَأَخرَجَ الكُرةَ.",
+   "caption": "جاءَ عَمُّ سالِمٍ بِحَبلٍ\\Nطَويلٍ وَأَخرَجَ الكُرةَ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.708,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: الكُرةُ تُخرَجُ بِحَبلٍ وَالصَّديقُ يُرجَعُ بِكَلِمَةٍ.",
+   "caption": "قالَ: الكُرةُ تُخرَجُ بِحَبلٍ\\Nوَالصَّديقُ يُرجَعُ بِكَلِمَةٍ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَلَعِبا مَعًا في الطَّريقِ مِن جَديدٍ.",
+   "caption": "وَلَعِبا\\Nمَعًا في الطَّريقِ مِن جَديدٍ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَأَتْهُما أُمُّ عادِلٍ مِن الشُّبّاكِ فَابْتَسَمَتْ.",
+   "caption": "رَأَتْهُما أُمُّ\\Nعادِلٍ مِن الشُّبّاكِ فَابْتَسَمَتْ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَتْ: وَجَدْتَ صَديقَك يا عادِل؟",
+   "caption": "قالَتْ: وَجَدْتَ صَديقَك\\Nيا عادِل؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: وَجَدتُهُ وَوَجَدتُ نَفسي مَعَهُ.",
+   "caption": "قالَ عادِلٌ: وَجَدتُهُ\\Nوَوَجَدتُ نَفسي مَعَهُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ كَلِمَةً واحِدَةً تُرجِعُ الصَّديقَ.",
+   "caption": "لِأَنَّ كَلِمَةً واحِدَةً\\Nتُرجِعُ الصَّديقَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep42_s01.mp3",
+   "audio/ep42_s02.mp3",
+   "audio/ep42_s03.mp3",
+   "audio/ep42_s04.mp3",
+   "audio/ep42_s05.mp3",
+   "audio/ep42_s06.mp3",
+   "audio/ep42_s07.mp3",
+   "audio/ep42_s08.mp3",
+   "audio/ep42_s09.mp3",
+   "audio/ep42_s10.mp3",
+   "audio/ep42_s11.mp3",
+   "audio/ep42_s12.mp3",
+   "audio/ep42_s13.mp3",
+   "audio/ep42_s14.mp3",
+   "audio/ep42_s15.mp3",
+   "audio/ep42_s16.mp3",
+   "audio/ep42_s17.mp3",
+   "audio/ep42_s18.mp3",
+   "audio/ep42_s19.mp3",
+   "audio/ep42_s20.mp3",
+   "audio/ep42_s21.mp3",
+   "audio/ep42_s22.mp3",
+   "audio/ep42_s23.mp3",
+   "audio/ep42_s24.mp3",
+   "audio/ep42_s25.mp3",
+   "audio/ep42_s26.mp3",
+   "audio/ep42_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ],
+ "title_fs": 122
+}

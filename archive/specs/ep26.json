@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep26",
+  "slug": "qindil_alhay",
+  "title": "قِنديلُ الحَيِّ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن إِصلاحِ ما أَفسَدناه",
+  "moral": "النُّورُ الَّذي نُشارِكُهُ لا يَنطَفِئ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ في حَيِّنا قِنديلٌ عَلى عَمودٍ، يُضيءُ الطَّريقَ لِكُلِّ مارّ.",
+   "caption": "كانَ في حَيِّنا قِنديلٌ عَلى عَمودٍ،\\Nيُضيءُ الطَّريقَ لِكُلِّ مارّ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ سَليمٌ يَراهُ كُلَّ لَيلَةٍ مِن نافِذَةِ غُرفتِه.",
+   "caption": "وَكانَ سَليمٌ يَراهُ كُلَّ لَيلَةٍ مِن نافِذَةِ غُرفتِه."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في لَيلَةٍ عاصِفَةٍ هَبَّتِ الرِّيحُ، فَانطَفَأَ القِنديل.",
+   "caption": "في لَيلَةٍ عاصِفَةٍ هَبَّتِ الرِّيحُ،\\Nفَانطَفَأَ القِنديل."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَصارَ الطَّريقُ مُظلِمًا، وَتَعَثَّرَ عَمُّ رَشيدٍ في الطَّريق.",
+   "caption": "فَصارَ الطَّريقُ مُظلِمًا،\\Nوَتَعَثَّرَ عَمُّ رَشيدٍ في الطَّريق."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ لِنَفسِه: أَنا الَّذي رَمى الحَجَرَ، وَأَنا الَّذي أَطفَأَهُ.",
+   "caption": "قالَ سَليمٌ لِنَفسِه: أَنا الَّذي رَمى الحَجَرَ،\\Nوَأَنا الَّذي أَطفَأَهُ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَم يَقُلْ لِأَحَدٍ، وَلكِنَّهُ لَم يَنَمْ تِلكَ اللَّيلَة.",
+   "caption": "لَم يَقُلْ لِأَحَدٍ،\\Nوَلكِنَّهُ لَم يَنَمْ تِلكَ اللَّيلَة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الصَّباحِ أَخَذَ مِصباحَهُ الصَّغيرَ وَخَرَجَ.",
+   "caption": "في الصَّباحِ أَخَذَ مِصباحَهُ الصَّغيرَ وَخَرَجَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَقَفَ تَحتَ العَمودِ وَرَفَعَ المِصباحَ عالِيًا.",
+   "caption": "وَقَفَ تَحتَ العَمودِ وَرَفَعَ المِصباحَ عالِيًا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَرَّتْ جارَتُنا أُمُّ خالِدٍ، فَقالَت: شُكرًا يا سَليم، الطَّريقُ كانَ مُظلِمًا.",
+   "caption": "مَرَّتْ جارَتُنا أُمُّ خالِدٍ،\\Nفَقالَت: شُكرًا يا سَليم، الطَّريقُ كانَ مُظلِمًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ جاءَ عَمُّ رَشيدٍ يَمشي بِعَصاهُ.",
+   "caption": "ثُمَّ جاءَ عَمُّ رَشيدٍ يَمشي بِعَصاهُ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سَليم: يا عَمّي، أَنا الَّذي أَطفَأَ القِنديل، سامِحني.",
+   "caption": "قالَ سَليم: يا عَمّي،\\Nأَنا الَّذي أَطفَأَ القِنديل، سامِحني."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عَمُّ رَشيدٍ إِلَيهِ طَويلًا.",
+   "caption": "نَظَرَ عَمُّ رَشيدٍ إِلَيهِ طَويلًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ قال: الصِّدقُ أَضاءَ أَكثَرَ مِنَ القِنديل.",
+   "caption": "ثُمَّ قال: الصِّدقُ أَضاءَ أَكثَرَ مِنَ القِنديل."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَحضَرَ عَمُّ رَشيدٍ زُجاجَةً جَديدَةً وَسُلَّمًا.",
+   "caption": "أَحضَرَ عَمُّ رَشيدٍ زُجاجَةً جَديدَةً وَسُلَّمًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقال: تَعالَ، نُصلِحُهُ مَعًا قَبلَ أَن يَأتيَ اللَّيل.",
+   "caption": "وَقال: تَعالَ،\\Nنُصلِحُهُ مَعًا قَبلَ أَن يَأتيَ اللَّيل."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "صَعِدَ سَليمٌ الدَّرَجَةَ الأُولى، وَيَدُهُ تَرتَعِش.",
+   "caption": "صَعِدَ سَليمٌ الدَّرَجَةَ الأُولى،\\Nوَيَدُهُ تَرتَعِش."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيد: لا تَخَف، أَنا أُمسِكُ السُّلَّم.",
+   "caption": "قالَ عَمُّ رَشيد: لا تَخَف،\\Nأَنا أُمسِكُ السُّلَّم."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَكَّ سَليمٌ الزُّجاجَةَ المَكسورَةَ بِهُدوء.",
+   "caption": "فَكَّ سَليمٌ الزُّجاجَةَ\\Nالمَكسورَةَ بِهُدوء."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَثَبَّتَ الجَديدَةَ في مَكانِها.",
+   "caption": "وَثَبَّتَ الجَديدَةَ في مَكانِها."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ أَشعَلَ الفَتيلَ، فَأَضاءَ القِنديل.",
+   "caption": "ثُمَّ أَشعَلَ الفَتيلَ،\\Nفَأَضاءَ القِنديل."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرِحَ الأَولادُ في الحَيِّ وَاِجتَمَعوا تَحتَ النُّور.",
+   "caption": "فَرِحَ الأَولادُ في الحَيِّ وَاِجتَمَعوا تَحتَ النُّور."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَتْ أُمُّه: يا سَليم، مَن أَصلَحَ ما أَفسَدَ فَهُوَ شُجاع.",
+   "caption": "قالَتْ أُمُّه: يا سَليم،\\Nمَن أَصلَحَ ما أَفسَدَ فَهُوَ شُجاع."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَمِن يَومِها صارَ سَليمٌ يَحمي القِنديلَ وَلا يَرمي حَجَرًا.",
+   "caption": "وَمِن يَومِها صارَ سَليمٌ يَحمي القِنديلَ وَلا يَرمي حَجَرًا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَصارَ يَقولُ لِأَصحابِه: النُّورُ لِلجَميع.",
+   "caption": "وَصارَ يَقولُ لِأَصحابِه: النُّورُ لِلجَميع."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَمَن أَطفَأَ نُورًا، فَليُعِدْ إِشعالَه.",
+   "caption": "فَمَن أَطفَأَ نُورًا،\\Nفَليُعِدْ إِشعالَه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لِأَنَّ النُّورَ الَّذي نُشارِكُهُ لا يَنطَفِئ.",
+   "caption": "لِأَنَّ النُّورَ الَّذي نُشارِكُهُ لا يَنطَفِئ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَعَلَّمَ سَليمٌ أَصحابَهُ: مَن أَفسَدَ شَيئًا فَليُصلِحْه.",
+   "caption": "وَعَلَّمَ سَليمٌ أَصحابَهُ: مَن أَفسَدَ شَيئًا فَليُصلِحْه."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep26_s01.mp3",
+   "audio/ep26_s02.mp3",
+   "audio/ep26_s03.mp3",
+   "audio/ep26_s04.mp3",
+   "audio/ep26_s05.mp3",
+   "audio/ep26_s06.mp3",
+   "audio/ep26_s07.mp3",
+   "audio/ep26_s08.mp3",
+   "audio/ep26_s09.mp3",
+   "audio/ep26_s10.mp3",
+   "audio/ep26_s11.mp3",
+   "audio/ep26_s12.mp3",
+   "audio/ep26_s13.mp3",
+   "audio/ep26_s14.mp3",
+   "audio/ep26_s15.mp3",
+   "audio/ep26_s16.mp3",
+   "audio/ep26_s17.mp3",
+   "audio/ep26_s18.mp3",
+   "audio/ep26_s19.mp3",
+   "audio/ep26_s20.mp3",
+   "audio/ep26_s21.mp3",
+   "audio/ep26_s22.mp3",
+   "audio/ep26_s23.mp3",
+   "audio/ep26_s24.mp3",
+   "audio/ep26_s25.mp3",
+   "audio/ep26_s26.mp3",
+   "audio/ep26_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep43",
+  "slug": "uhawil_marratan_ukhra",
+  "title": "أُحاوِلُ مَرَّةً أُخْرى",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن المُحاوَلَةِ بَعدَ الخَطَأ",
+  "moral": "الَّذي يُحاوِلُ مَرَّةً أُخْرى هُوَ الَّذي يَصْنَعُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 100
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.083,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَحمِلُ خَشَبًا صَغيرًا إِلى النَّجّارِ في آخِرِ الطَّريقِ.",
+   "caption": "عادِلٌ يَحمِلُ خَشَبًا\\Nصَغيرًا إِلى النَّجّارِ في آخِرِ الطَّريقِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.625,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ النَّجّارُ: نَصْنَعُ رَفًّا صَغيرًا لِكُتُبِكَ.",
+   "caption": "قالَ النَّجّارُ: نَصْنَعُ\\Nرَفًّا صَغيرًا لِكُتُبِكَ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قاسَ النَّجّارُ الخَشَبَ وَعَلَّمَ عَلَيهِ بِقَلَمٍ.",
+   "caption": "قاسَ النَّجّارُ الخَشَبَ\\Nوَعَلَّمَ عَلَيهِ بِقَلَمٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ أَمْسَكَ عادِلٌ المِنْشارَ بِيَدَيهِ.",
+   "caption": "ثُمَّ أَمْسَكَ عادِلٌ\\Nالمِنْشارَ بِيَدَيهِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قَطَعَ عادِلٌ الخَشَبَ فَكانَ أَقصَرَ مِنَ العَلامَةِ.",
+   "caption": "قَطَعَ عادِلٌ الخَشَبَ فَكانَ\\Nأَقصَرَ مِنَ العَلامَةِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: أَفسَدتُ الخَشَبَ يا عَمّي.",
+   "caption": "قالَ عادِلٌ: أَفسَدتُ\\Nالخَشَبَ يا عَمّي."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.958,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ النَّجّارُ: كُلُّ صانِعٍ قَطَعَ مَرَّةً خاطِئَةً.",
+   "caption": "قالَ النَّجّارُ: كُلُّ صانِعٍ\\Nقَطَعَ مَرَّةً خاطِئَةً."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا أُريدُ أَن أُحاوِلَ مَرَّةً أُخرى.",
+   "caption": "قالَ عادِلٌ: لا أُريدُ\\Nأَن أُحاوِلَ مَرَّةً أُخرى."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.167,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ النَّجّارُ: إِن تَوَقَّفتَ الآنَ يَبقى الخَشَبُ قَصيرًا.",
+   "caption": "قالَ النَّجّارُ: إِن تَوَقَّفتَ\\Nالآنَ يَبقى الخَشَبُ قَصيرًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الخَشَبَةِ القَصيرَةِ طَويلًا.",
+   "caption": "نَظَرَ عادِلٌ إِلى الخَشَبَةِ\\Nالقَصيرَةِ طَويلًا."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ أَخَذَ قِطْعَةً جَديدَةً وَقاسَها بِنَفسِهِ.",
+   "caption": "ثُمَّ أَخَذَ قِطْعَةً\\Nجَديدَةً وَقاسَها بِنَفسِهِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَسَمَ العَلامَةَ بِقَلَمٍ ثُمَّ مَدَّ الخَطَّ طَويلًا.",
+   "caption": "رَسَمَ العَلامَةَ بِقَلَمٍ ثُمَّ مَدَّ\\Nالخَطَّ طَويلًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقَطَعَ المَرَّةَ الثّانِيَةَ بِهُدوءٍ وَتَأَنٍّ.",
+   "caption": "وَقَطَعَ المَرَّةَ الثّانِيَةَ\\Nبِهُدوءٍ وَتَأَنٍّ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ الطُّولُ مِثْلَ العَلامَةِ بِالضَّبْطِ.",
+   "caption": "وَكانَ الطُّولُ مِثْلَ\\Nالعَلامَةِ بِالضَّبْطِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ النَّجّارُ: أَحسَنتَ، هَذَا هُوَ العَمَلُ الجَيِّدُ.",
+   "caption": "قالَ النَّجّارُ: أَحسَنتَ، هَذَا\\Nهُوَ العَمَلُ الجَيِّدُ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ صَنَعا الرَّفَّ مَعًا بِمِسمارٍ وَمِطرَقَةٍ.",
+   "caption": "ثُمَّ صَنَعا الرَّفَّ\\Nمَعًا بِمِسمارٍ وَمِطرَقَةٍ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَحَمَلَ عادِلٌ الرَّفَّ إِلى البَيتِ بِيَدَيهِ.",
+   "caption": "وَحَمَلَ عادِلٌ\\Nالرَّفَّ إِلى البَيتِ بِيَدَيهِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَرَكَّبَ الرَّفَّ فَوقَ المَكْتَبِ في غُرفَتِهِ.",
+   "caption": "وَرَكَّبَ الرَّفَّ فَوقَ\\Nالمَكْتَبِ في غُرفَتِهِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ وَضَعَ كُتُبَهُ عَلَيهِ واحِدًا واحِدًا.",
+   "caption": "ثُمَّ وَضَعَ كُتُبَهُ\\Nعَلَيهِ واحِدًا واحِدًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَنَظَرَ إِلى الخَشَبَةِ القَصيرَةِ في زاوِيَةِ الغُرفَةِ.",
+   "caption": "وَنَظَرَ إِلى الخَشَبَةِ\\Nالقَصيرَةِ في زاوِيَةِ الغُرفَةِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.708,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: هَذِهِ الخَشَبَةُ هِيَ الَّتي عَلَّمَتْني.",
+   "caption": "قالَ عادِلٌ: هَذِهِ الخَشَبَةُ\\Nهِيَ الَّتي عَلَّمَتْني."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَجاءَ هُمامٌ وَرَأى الرَّفَّ وَالكُتُبَ عَلَيهِ.",
+   "caption": "وَجاءَ هُمامٌ وَرَأى\\Nالرَّفَّ وَالكُتُبَ عَلَيهِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: صَنَعْتَهُ مِن أَوَّلِ مَرَّةٍ؟",
+   "caption": "قالَ هُمامٌ: صَنَعْتَهُ مِن أَوَّلِ\\Nمَرَّةٍ؟"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.833,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا، صَنَعْتُهُ مِنَ المَرَّةِ الثّانِيَةِ.",
+   "caption": "قالَ عادِلٌ: لا، صَنَعْتُهُ\\Nمِنَ المَرَّةِ الثّانِيَةِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَضَحِكا وَرَتَّبا الكُتُبَ مَعًا عَلى الرَّفِّ.",
+   "caption": "فَضَحِكا وَرَتَّبا الكُتُبَ\\Nمَعًا عَلى الرَّفِّ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ وَالرَّفُّ مُمتَلِئٌ بِالكُتُبِ.",
+   "caption": "غَرَبَتِ الشَّمسُ وَالرَّفُّ\\Nمُمتَلِئٌ بِالكُتُبِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الَّذي يُحاوِلُ مَرَّةً أُخْرى هُوَ الَّذي يَصْنَعُ.",
+   "caption": "لِأَنَّ الَّذي يُحاوِلُ مَرَّةً\\Nأُخْرى هُوَ الَّذي يَصْنَعُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep43_s01.mp3",
+   "audio/ep43_s02.mp3",
+   "audio/ep43_s03.mp3",
+   "audio/ep43_s04.mp3",
+   "audio/ep43_s05.mp3",
+   "audio/ep43_s06.mp3",
+   "audio/ep43_s07.mp3",
+   "audio/ep43_s08.mp3",
+   "audio/ep43_s09.mp3",
+   "audio/ep43_s10.mp3",
+   "audio/ep43_s11.mp3",
+   "audio/ep43_s12.mp3",
+   "audio/ep43_s13.mp3",
+   "audio/ep43_s14.mp3",
+   "audio/ep43_s15.mp3",
+   "audio/ep43_s16.mp3",
+   "audio/ep43_s17.mp3",
+   "audio/ep43_s18.mp3",
+   "audio/ep43_s19.mp3",
+   "audio/ep43_s20.mp3",
+   "audio/ep43_s21.mp3",
+   "audio/ep43_s22.mp3",
+   "audio/ep43_s23.mp3",
+   "audio/ep43_s24.mp3",
+   "audio/ep43_s25.mp3",
+   "audio/ep43_s26.mp3",
+   "audio/ep43_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

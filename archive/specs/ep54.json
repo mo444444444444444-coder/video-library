@@ -1,0 +1,311 @@
+{
+ "episode": {
+  "id": "ep54",
+  "slug": "alnazafa_fi_makanina",
+  "title": "نُحافِظُ عَلى مَكانِنا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن نَظافَةِ الحارَة",
+  "moral": "النَّظافَةُ عادَةٌ تَبدَأُ بِيَدِ واحِدٍ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ]
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.958333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَمشي في حارَتِهِ صَباحًا وَيَنظُرُ إِلى الأَرضِ.",
+   "caption": "عادِلٌ يَمشي في حارَتِهِ\\Nصَباحًا وَيَنظُرُ إِلى الأَرضِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.541666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَلى جانِبِ الطَّريقِ أَكياسٌ وَوَرَقٌ وَقِشورٌ.",
+   "caption": "عَلى جانِبِ الطَّريقِ\\Nأَكياسٌ وَوَرَقٌ وَقِشورٌ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.875,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: الحارَةُ لَم تَكُن هَكَذا مِن قَبلُ.",
+   "caption": "قالَ عادِلٌ: الحارَةُ لَم\\Nتَكُن هَكَذا مِن قَبلُ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَأى هُمامًا يَرمي قِشرَ مَوزٍ عَلى الأَرضِ.",
+   "caption": "رَأى هُمامًا يَرمي قِشرَ\\Nمَوزٍ عَلى الأَرضِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لِماذا تَرميهِ هُنا يا هُمام؟",
+   "caption": "قالَ عادِلٌ: لِماذا\\Nتَرميهِ هُنا يا هُمام؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: كُلُّ النّاسِ تَرمي، وَأَنا مِثلُهُم.",
+   "caption": "قالَ هُمامٌ: كُلُّ النّاسِ\\Nتَرمي، وَأَنا مِثلُهُم."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَلَكِنَّ الحارَةَ صارَت قَبيحَةً.",
+   "caption": "قالَ عادِلٌ: وَلَكِنَّ\\Nالحارَةَ صارَت قَبيحَةً."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ هُمامٌ وَنَظَرَ إِلى الوَرَقِ حَولَهُ.",
+   "caption": "سَكَتَ هُمامٌ وَنَظَرَ\\Nإِلى الوَرَقِ حَولَهُ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.541666666666667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ العَمُّ سالِمٌ وَمَعَهُ مِكنَسَةٌ كَبيرَةٌ.",
+   "caption": "جاءَ العَمُّ سالِمٌ\\Nوَمَعَهُ مِكنَسَةٌ كَبيرَةٌ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: مَن يُساعِدُني في تَنظيفِ الحارَةِ اليَومَ؟",
+   "caption": "قالَ: مَن يُساعِدُني في\\Nتَنظيفِ الحارَةِ اليَومَ؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا أَوَّلُ واحِدٍ يا عَمّي.",
+   "caption": "قالَ عادِلٌ: أَنا أَوَّلُ\\Nواحِدٍ يا عَمّي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: وَأَنا مَعَهُ، أَنا الَّذي رَمى.",
+   "caption": "قالَ هُمامٌ: وَأَنا\\Nمَعَهُ، أَنا الَّذي رَمى."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَمَعَ الاثنانِ الأَكياسَ في كيسٍ كَبيرٍ.",
+   "caption": "جَمَعَ الاثنانِ الأَكياسَ\\Nفي كيسٍ كَبيرٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَنَسا الأَرضَ حَتّى رَجَعَ لَونُها.",
+   "caption": "كَنَسا الأَرضَ\\Nحَتّى رَجَعَ لَونُها."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.875,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ العَمُّ: الآنَ نَحتاجُ صُندوقًا لِلقِمامَةِ.",
+   "caption": "قالَ العَمُّ: الآنَ نَحتاجُ\\Nصُندوقًا لِلقِمامَةِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَحضَرَ عادِلٌ صُندوقًا خَشَبِيًّا قَديمًا.",
+   "caption": "أَحضَرَ عادِلٌ صُندوقًا\\Nخَشَبِيًّا قَديمًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كَتَبَ عَلَيهِ بِخَطٍّ واضِحٍ: قِمامَةٌ.",
+   "caption": "كَتَبَ عَلَيهِ بِخَطٍّ\\Nواضِحٍ: قِمامَةٌ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَضَعَهُ العَمُّ عَلى جانِبِ الطَّريقِ.",
+   "caption": "وَضَعَهُ العَمُّ\\Nعَلى جانِبِ الطَّريقِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الغَدِ رَأى عادِلٌ رَجُلًا يَحمِلُ كيسًا.",
+   "caption": "في الغَدِ رَأى عادِلٌ\\Nرَجُلًا يَحمِلُ كيسًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُلُ: أَينَ أَضَعُ هَذَا الكيس؟",
+   "caption": "قالَ الرَّجُلُ: أَينَ\\Nأَضَعُ هَذَا الكيس؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَأَشارَ عادِلٌ إِلى الصُّندوقِ وَقالَ: هُنا.",
+   "caption": "فَأَشارَ عادِلٌ إِلى\\Nالصُّندوقِ وَقالَ: هُنا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَمى الرَّجُلُ الكيسَ في الصُندوقِ وَشَكَرَهُ.",
+   "caption": "رَمى الرَّجُلُ الكيسَ\\Nفي الصُندوقِ وَشَكَرَهُ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: صارَت الحارَةُ أَنظَفَ مِن قَبلُ.",
+   "caption": "قالَ هُمامٌ: صارَت\\Nالحارَةُ أَنظَفَ مِن قَبلُ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.583333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: وَلَم يَرمِ أَحَدٌ شَيئًا عَلى الأَرضِ.",
+   "caption": "قالَ عادِلٌ: وَلَم يَرمِ\\Nأَحَدٌ شَيئًا عَلى الأَرضِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ الأَولادُ عَلى الدَّرجِ وَالحارَةُ نَظيفَةٌ.",
+   "caption": "جَلَسَ الأَولادُ عَلى\\Nالدَّرجِ وَالحارَةُ نَظيفَةٌ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.458333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ عادِلٌ إِلى الشَّارِعِ وَقالَ: هَذَا بَيتُنا كُلُّنا.",
+   "caption": "نَظَرَ عادِلٌ إِلى الشَّارِعِ\\Nوَقالَ: هَذَا بَيتُنا كُلُّنا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ النَّظافَةَ عادَةٌ تَبدَأُ بِيَدِ واحِدٍ.",
+   "caption": "لِأَنَّ النَّظافَةَ عادَةٌ\\Nتَبدَأُ بِيَدِ واحِدٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep54_s01.mp3",
+   "audio/ep54_s02.mp3",
+   "audio/ep54_s03.mp3",
+   "audio/ep54_s04.mp3",
+   "audio/ep54_s05.mp3",
+   "audio/ep54_s06.mp3",
+   "audio/ep54_s07.mp3",
+   "audio/ep54_s08.mp3",
+   "audio/ep54_s09.mp3",
+   "audio/ep54_s10.mp3",
+   "audio/ep54_s11.mp3",
+   "audio/ep54_s12.mp3",
+   "audio/ep54_s13.mp3",
+   "audio/ep54_s14.mp3",
+   "audio/ep54_s15.mp3",
+   "audio/ep54_s16.mp3",
+   "audio/ep54_s17.mp3",
+   "audio/ep54_s18.mp3",
+   "audio/ep54_s19.mp3",
+   "audio/ep54_s20.mp3",
+   "audio/ep54_s21.mp3",
+   "audio/ep54_s22.mp3",
+   "audio/ep54_s23.mp3",
+   "audio/ep54_s24.mp3",
+   "audio/ep54_s25.mp3",
+   "audio/ep54_s26.mp3",
+   "audio/ep54_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

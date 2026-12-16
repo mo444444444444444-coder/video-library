@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep17",
+  "slug": "asafir_alshita",
+  "title": "عَصافيرُ الشِّتاء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الرَّحمَة",
+  "moral": "الرَّحمَةُ تُقاسُ بِالقَلب",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في صَباحٍ بارِدٍ، ذَهَبَ سَليمٌ إِلى حَقلِ القَمح مَعَ جَدِّه.",
+   "caption": "في صَباحٍ بارِد،\\Nذَهَبَ سَليمٌ إِلى بَيدَرِ القَمح مَعَ جَدِّه."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَأى عَصافيرَ صَغيرَةً تَقفِزُ عَلى التُّراب، تَبحَثُ عَن طَعام.",
+   "caption": "فَرَأى عَصافيرَ صَغيرَة تَقفِزُ عَلى التُّراب،\\Nتَبحَثُ عَن طَعام."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: يا جَدّي، العَصافيرُ جائِعَةٌ.",
+   "caption": "فَقالَ سَليم: يا جَدّي،\\Nالعَصافيرُ جائِعَة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ الجَدُّ: الشِّتاءُ طَويلٌ، وَالحَبُّ قَليلٌ.",
+   "caption": "فَقالَ الجَدُّ: الشِّتاءُ طَويل،\\Nوَالحَبُّ قَليل."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَأَخرَجَ سَليمٌ رَغيفَه، وَفَتَّتَ مِنهُ قِطَعًا صَغيرَةً.",
+   "caption": "فَأَخرَجَ سَليمٌ رَغيفَه،\\Nوَفَتَّتَ مِنهُ قِطعًا صَغيرَة."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَنَزَلَتِ العَصافيرُ إِلى الأَرض، وَأَكَلَت بِسُرعَةٍ.",
+   "caption": "فَنَزَلَتِ العَصافيرُ إِلى الأَرض،\\Nوَأَكَلَت بِسُرعَة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الجَدُّ: إِن أَعطَيتَها كُلَّ يَومٍ، صارَت صَديقَةَ الحَقل.",
+   "caption": "فَقالَ الجَدُّ: إِن أَعطَيتَها كُلَّ يَوم،\\Nصارَت صَديقَةَ الحَقل."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَبَنى سَليمٌ صينِيَّةً صَغيرَةً مِن خَشَبٍ قَديمٍ.",
+   "caption": "فَبَنى سَليمٌ صينِيَّةً صَغيرَة مِن خَشَبٍ قَديم."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَوَضَعَها عَلى سَطحِ البَيتِ، قُربَ النَّافِذَةِ.",
+   "caption": "وَوَضَعَها عَلى سَطحِ البَيت،\\Nقُربَ النَّافِذَة."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي الصَّباحِ التّالي، وَجَدَ الصينِيَّةَ فارِغَةً.",
+   "caption": "وَفي الصَّباح التّالي،\\Nوَجَدَ الصينِيَّةَ فارِغَة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفَرِحَ، وَقالَ: جاءَتِ العَصافيرُ إِلى بَيتي.",
+   "caption": "فَفَرِحَ،\\Nوَقالَ: جاءَتِ العَصافيرُ إِلى بَيتي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت أُمُّه: وَماذا تُعطيهِم غَدًا؟",
+   "caption": "فَقالَت أُمُّه: وَماذا تُعطيهِم غَدًا؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: أَبحَثُ عَن فُتاتِ الخُبزِ في كُلِّ بَيتٍ.",
+   "caption": "فَقالَ سَليم: أَبحَثُ عَن فُتاتِ الخُبزِ في كُلِّ بَيت."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجَمَعَ مِنَ الجيرانِ كيسًا صَغيرًا مِنَ الفُتات.",
+   "caption": "فَجَمَعَ مِنَ الجيرانِ كيسًا صَغيرًا مِنَ الفُتات."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الجارُ العَجوز: خُذ، عِندي كَثيرٌ.",
+   "caption": "فَقالَ الجارُ العَجوز: خُذ،\\Nعِندي كَثير."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَفي الأُسبوعِ التّالي، جاءَت عَصافيرُ أَكثَرُ.",
+   "caption": "وَفي الأُسبوعِ التّالي،\\Nجاءَت عَصافيرُ أَكثَر."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ الجَدُّ: اِنظُر إِلى الحَقل، الطُّيورُ تَأكُلُ الحَشَرات الَّتي تُؤذي القَمحَ.",
+   "caption": "فَقالَ الجَدُّ: اِنظُر إِلى الحَقل،\\Nالطُّيورُ تَأكُلُ الحَشَرات."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: إِذًا هِيَ تُساعِدُنا أَيضًا.",
+   "caption": "فَقالَ سَليم: إِذًا هِيَ تُساعِدُنا أَيضًا."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَ الرَّبيع، وَالقَمحُ طَويلٌ وَأَخضَرُ.",
+   "caption": "فَجاءَ الرَّبيع،\\Nوَالقَمحُ طَويلٌ وَأَخضَر."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ الجَدُّ: الخَيرُ الَّذي أَعطَيتَه، رَجَعَ سُنبُلَةً.",
+   "caption": "فَقالَ الجَدُّ: الحَبُّ الَّذي أَعطَيتَه،\\Nرَجَعَ سُنبُلَة."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: أَنا لَم أُعطِ كَثيرًا.",
+   "caption": "فَقالَ سَليم: أَنا لَم أُعطِ كَثيرًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ الجَدُّ: الرَّحمَةُ لا تُقاسُ بِالكَثير، تُقاسُ بِالقَلب.",
+   "caption": "فَقالَ الجَدُّ: الرَّحمَةُ لا تُقاسُ بِالكَثير،\\Nتُقاسُ بِالقَلب."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي يَومِ الحَصاد، جاءَ أَولادُ الحَيِّ لِيُساعِدوا.",
+   "caption": "وَفي يَومِ الحَصاد،\\Nجاءَ أَولادُ الحَيِّ لِيُساعِدوا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَوَقَفَتِ العَصافيرُ عَلى السِّياج، تَنظُرُ إِلَينا.",
+   "caption": "فَوَقَفَتِ العَصافيرُ عَلى السِّياج،\\Nتَنظُرُ إِلَينا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ وَلَدٌ صَغيرٌ: لِماذا هِيَ هُنا؟",
+   "caption": "فَقالَ وَلَدٌ صَغير: لِماذا هِيَ هُنا؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: لِأَنَّها صَديقَتُنا مِنَ الشِّتاء.",
+   "caption": "فَقالَ سَليم: لِأَنَّها صَديقَتُنا مِنَ الشِّتاء."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي كُلِّ شِتاءٍ بَعدَها، صارَ لِكُلِّ بَيتٍ صينِيَّةٌ صَغيرَةٌ لِلعَصافير.",
+   "caption": "فَمِن ذٰلِكَ الحَول،\\Nصارَ لِكُلِّ بَيتٍ صينِيَّةٌ صَغيرَة لِلعَصافير."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep17_s01.mp3",
+   "audio/ep17_s02.mp3",
+   "audio/ep17_s03.mp3",
+   "audio/ep17_s04.mp3",
+   "audio/ep17_s05.mp3",
+   "audio/ep17_s06.mp3",
+   "audio/ep17_s07.mp3",
+   "audio/ep17_s08.mp3",
+   "audio/ep17_s09.mp3",
+   "audio/ep17_s10.mp3",
+   "audio/ep17_s11.mp3",
+   "audio/ep17_s12.mp3",
+   "audio/ep17_s13.mp3",
+   "audio/ep17_s14.mp3",
+   "audio/ep17_s15.mp3",
+   "audio/ep17_s16.mp3",
+   "audio/ep17_s17.mp3",
+   "audio/ep17_s18.mp3",
+   "audio/ep17_s19.mp3",
+   "audio/ep17_s20.mp3",
+   "audio/ep17_s21.mp3",
+   "audio/ep17_s22.mp3",
+   "audio/ep17_s23.mp3",
+   "audio/ep17_s24.mp3",
+   "audio/ep17_s25.mp3",
+   "audio/ep17_s26.mp3",
+   "audio/ep17_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

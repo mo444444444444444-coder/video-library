@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep32",
+  "slug": "alshama_allati_shareknaha",
+  "title": "الشَّمعَةُ الَّتي شارَكناها",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَطاء",
+  "moral": "النُّورُ لا يَنقُصُ إِذا شارَكناه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "night_blue",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في لَيلَةٍ بارِدَةٍ، اِنقَطَعَ زَيتُ القِنديلِ في بَيتِ سَليم.",
+   "caption": "في لَيلَةٍ بارِدَةٍ،\\Nاِنقَطَعَ زَيتُ القِنديلِ في بَيتِ سَليم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَقِيَ في يَدِهِ شَمعَةٌ صَغيرَةٌ، وَحيدَةٌ لا غَيرُها.",
+   "caption": "بَقِيَ في يَدِهِ شَمعَةٌ صَغيرَةٌ،\\Nوَحيدَةٌ لا غَيرُها."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: جارَتُنا العَجوزُ، بَيتُها مُظلِمٌ اللَّيلَة.",
+   "caption": "قالَت أُمُّهُ:\\Nجارَتُنا العَجوزُ، بَيتُها مُظلِمٌ اللَّيلَة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.4,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ سَليمٌ إِلى الشَّمعَةِ، وَقالَ: لَو أَعطَيتُها، أَبقى في الظَّلام.",
+   "caption": "نَظَرَ سَليمٌ إِلى الشَّمعَةِ،\\Nوَقالَ: لَو أَعطَيتُها، أَبقى في الظَّلام."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.1,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "طَرَقَ البابَ، فَوَقَفَ عَمُّ رَشيد، بِمِصباحٍ في يَدِه.",
+   "caption": "طَرَقَ البابَ،\\Nفَوَقَفَ عَمُّ رَشيد، بِمِصباحٍ في يَدِه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.1,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَنتَ تَخافُ أَن يَنقُصَ النُّورُ، إِذا أَعطَيتَ مِنه.",
+   "caption": "قالَ: أَنتَ تَخافُ أَن يَنقُصَ النُّورُ،\\Nإِذا أَعطَيتَ مِنه."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ الشَّمعَةَ، وَأَشعَلَ مِنها فَتيلًا آخَر.",
+   "caption": "أَخَذَ الشَّمعَةَ،\\Nوَأَشعَلَ مِنها فَتيلًا آخَر."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَالشَّمعَةُ الأُولى، لَم يَنقُص مِنها شَيء.",
+   "caption": "وَالشَّمعَةُ الأُولى،\\Nلَم يَنقُص مِنها شَيء."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيد: النُّورُ لا يَقسِمُهُ العَطاءُ، بَل يَزيد.",
+   "caption": "قالَ عَمُّ رَشيد:\\Nالنُّورُ لا يَقسِمُهُ العَطاءُ، بَل يَزيد."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.6,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَشى سَليمٌ إِلى بَيتِ الجارَةِ، وَالشَّمعَتانِ في يَدِه.",
+   "caption": "مَشى سَليمٌ إِلى بَيتِ الجارَةِ،\\Nوَالشَّمعَتانِ في يَدِه."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.1,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَتِ العَجوزُ البابَ، وَوَجهُها في الظُّلمَة.",
+   "caption": "فَتَحَتِ العَجوزُ البابَ،\\Nوَوَجهُها في الظُّلمَة."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.8,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ الشَّمعَةَ عَلى الطّاوِلَةِ، فَأَضاءَتِ الغُرفَةَ كُلَّها.",
+   "caption": "وَضَعَ الشَّمعَةَ عَلى الطّاوِلَةِ،\\Nفَأَضاءَتِ الغُرفَةَ كُلَّها."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.9,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: كُنتُ أَجلِسُ في العَتَمَةِ، وَأَسمَعُ الرِّيحَ وَحدي.",
+   "caption": "قالَت: كُنتُ أَجلِسُ في العَتَمَةِ،\\Nوَأَسمَعُ الرِّيحَ وَحدي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.9,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَجَعَ سَليمٌ إِلى بَيتِه، وَفي يَدِه شَمعَةٌ مُشتَعِلَةٌ.",
+   "caption": "رَجَعَ سَليمٌ إِلى بَيتِه،\\Nوَفي يَدِه شَمعَةٌ مُشتَعِلَةٌ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.4,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الطَّريقِ رَأى وَلَدًا، يَحمِلُ كِتابًا وَقِنديلًا بِلا ضَوء.",
+   "caption": "في الطَّريقِ رَأى وَلَدًا،\\Nيَحمِلُ كِتابًا وَقِنديلًا بِلا ضَوء."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَدنى الشَّمعَةَ مِنهُ، فَأَشعَلَ لَه فَتيلًا صَغيرًا.",
+   "caption": "أَدنى الشَّمعَةَ مِنهُ،\\Nفَأَشعَلَ لَه فَتيلًا صَغيرًا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.3,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صارَ في الطَّريقِ ثَلاثَةُ أَنوارٍ، مِن شَمعَةٍ واحِدَةٍ.",
+   "caption": "صارَ في الطَّريقِ ثَلاثَةُ أَنوارٍ،\\Nمِن شَمعَةٍ واحِدَةٍ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.7,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَصَلَ البَيتَ، فَوَجَدَ أُمَّهُ تَنتَظِرُهُ عَلى الباب.",
+   "caption": "وَصَلَ البَيتَ،\\Nفَوَجَدَ أُمَّهُ تَنتَظِرُهُ عَلى الباب."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.8,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: الشَّمعَةُ ما زالَت مُشتَعِلَةً، كَيفَ ذَلِك؟",
+   "caption": "قالَت: الشَّمعَةُ ما زالَت مُشتَعِلَةً،\\Nكَيفَ ذَلِك؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: كُلُّ واحِدٍ أَخَذَ مِنها قَليلًا، وَهيَ لَم تَنقُص.",
+   "caption": "قالَ: كُلُّ واحِدٍ أَخَذَ مِنها قَليلًا،\\Nوَهيَ لَم تَنقُص."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.4,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ جاءَتِ العَجوزُ، وَمَعَها رَغيفٌ سُخُنٌ.",
+   "caption": "في الصَّباحِ جاءَتِ العَجوزُ،\\Nوَمَعَها رَغيفٌ سُخُنٌ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَجاءَ الوَلَدُ، وَمَعَهُ وَرَقَةٌ كَتَبَ عَلَيها شُكرًا.",
+   "caption": "وَجاءَ الوَلَدُ،\\Nوَمَعَهُ وَرَقَةٌ كَتَبَ عَلَيها شُكرًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيد: العَطاءُ لا يَكسِرُ صاحِبَه، بَل يَزيدُهُ.",
+   "caption": "قالَ عَمُّ رَشيد:\\Nالعَطاءُ لا يَكسِرُ صاحِبَه، بَل يَزيدُهُ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَصارَ أَهلُ الحَيِّ، يَتَشارَكونَ الزَّيتَ وَالشَّمع.",
+   "caption": "وَصارَ أَهلُ الحَيِّ،\\Nيَتَشارَكونَ الزَّيتَ وَالشَّمع."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.4,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في كُلِّ لَيلَةٍ، كانَ في نافِذَةٍ ضَوءٌ لِجار.",
+   "caption": "في كُلِّ لَيلَةٍ،\\Nكانَ في نافِذَةٍ ضَوءٌ لِجار."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.8,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَليمٌ: كُنتُ أَخافُ الظُّلمَةَ، فَصارَ في الحَيِّ أَكثَرُ مِن شَمعَةٍ.",
+   "caption": "قالَ سَليمٌ: كُنتُ أَخافُ الظُّلمَةَ،\\Nفَصارَ في الحَيِّ أَكثَرُ مِن شَمعَةٍ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.9,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لأَنَّ النُّورَ الَّذي يُشارَكُ، لا يَنقُصُ بَل يَنمو.",
+   "caption": "لأَنَّ النُّورَ الَّذي يُشارَكُ،\\Nلا يَنقُصُ بَل يَنمو."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep32_s01.mp3",
+   "audio/ep32_s02.mp3",
+   "audio/ep32_s03.mp3",
+   "audio/ep32_s04.mp3",
+   "audio/ep32_s05.mp3",
+   "audio/ep32_s06.mp3",
+   "audio/ep32_s07.mp3",
+   "audio/ep32_s08.mp3",
+   "audio/ep32_s09.mp3",
+   "audio/ep32_s10.mp3",
+   "audio/ep32_s11.mp3",
+   "audio/ep32_s12.mp3",
+   "audio/ep32_s13.mp3",
+   "audio/ep32_s14.mp3",
+   "audio/ep32_s15.mp3",
+   "audio/ep32_s16.mp3",
+   "audio/ep32_s17.mp3",
+   "audio/ep32_s18.mp3",
+   "audio/ep32_s19.mp3",
+   "audio/ep32_s20.mp3",
+   "audio/ep32_s21.mp3",
+   "audio/ep32_s22.mp3",
+   "audio/ep32_s23.mp3",
+   "audio/ep32_s24.mp3",
+   "audio/ep32_s25.mp3",
+   "audio/ep32_s26.mp3",
+   "audio/ep32_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep21",
+  "slug": "shajarat_alimun",
+  "title": "شَجَرَةُ اللَّيمون",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن التَّهذيب",
+  "moral": "اِنظُر قَبلَ أَن تَقطَع",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في بُستانِ الجَدَّة، شَجَرَةُ لَيمونٍ واحِدَة، وَثَمَرُها قَليل.",
+   "caption": "في بُستانِ الجَدَّة،\\Nشَجَرَةُ لَيمونٍ واحِدَة، وَثَمَرُها قَليل."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: لِماذا لا تُعطينا هٰذِه الشَّجَرَةُ لَيمونًا كَثيرًا؟",
+   "caption": "فَقالَ سَليم: لِماذا لا تُعطينا هٰذِه الشَّجَرَةُ لَيمونًا كَثيرًا؟"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: لِأَنَّ أَغصانَها مُتَزاحِمَة، وَالشَّمسُ لا تَصِلُ إِلى الدّاخِل.",
+   "caption": "فَقالَتِ الجَدَّة: لِأَنَّ أَغصانَها مُتَزاحِمَة،\\Nوَالشَّمسُ لا تَصِلُ إِلى الدّاخِل."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: إِذًا نَقطَعُ الأَغصانَ كُلَّها.",
+   "caption": "فَقالَ سَليم: إِذًا نَقطَعُ الأَغصانَ كُلَّها."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: لا، نُهَذِّبُها فَقَط.",
+   "caption": "فَقالَتِ الجَدَّة: لا،\\Nنُهَذِّبُها فَقَط."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجاءَ عَمُّ سَليمٍ بِمِقصٍّ كَبير، وَقالَ: اِنظُر جَيِّدًا قَبلَ أَن تَقطَع.",
+   "caption": "فَجاءَ عَمُّ سَليمٍ بِمِقصٍّ كَبير،\\Nوَقالَ: اِنظُر جَيِّدًا قَبلَ أَن تَقطَع."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَأَشارَتِ الجَدَّةُ إِلى غُصنٍ يابِسٍ في الوَسَط.",
+   "caption": "فَأَشارَتِ الجَدَّةُ إِلى غُصنٍ يابِسٍ في الوَسَط."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقَطَعَ سَليمٌ الغُصنَ اليابِسَ بِهُدوء.",
+   "caption": "فَقَطَعَ سَليمٌ الغُصنَ اليابِسَ بِهُدوء."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَدَخَلَتِ الشَّمسُ إِلى قَلبِ الشَّجَرَة.",
+   "caption": "فَدَخَلَتِ الشَّمسُ إِلى قَلبِ الشَّجَرَة."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ أَشارَتِ الجَدَّةُ إِلى غُصنَينِ يَتَلامَسان.",
+   "caption": "ثُمَّ أَشارَتِ الجَدَّةُ إِلى غُصنَينِ يَتَلامَسان."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقَطَعَ سَليمٌ غُصنًا واحِدًا فَقَط، وَتَرَكَ الآخَر.",
+   "caption": "فَقَطَعَ سَليمٌ غُصنًا واحِدًا فَقَط،\\Nوَتَرَكَ الآخَر."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: لِماذا لا نَقطَعُ الاثنَين؟",
+   "caption": "فَقالَ: لِماذا لا نَقطَعُ الاثنَين؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: لِأَنَّ كُلَّ غُصنٍ يُعطينا لَيمونًا.",
+   "caption": "فَقالَت: لِأَنَّ كُلَّ غُصنٍ يُعطينا لَيمونًا."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَنَظَرَ سَليمٌ إِلى الشَّجَرَة، فَرَأى نُورًا بَينَ الأَوراق.",
+   "caption": "فَنَظَرَ سَليمٌ إِلى الشَّجَرَة،\\Nفَرَأى نُورًا بَينَ الأَوراق."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ: الشَّمسُ وَصَلَت!",
+   "caption": "فَقالَ: الشَّمسُ وَصَلَت!"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: نَعَم، وَالشَّجَرَةُ سَتَشكُرُنا في الصَّيف.",
+   "caption": "فَقالَتِ الجَدَّة: نَعَم،\\Nوَالشَّجَرَةُ سَتَشكُرُنا في الصَّيف."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسَقى سَليمٌ الشَّجَرَةَ ماءً قَليلًا، لا كَثيرًا.",
+   "caption": "فَسَقى سَليمٌ الشَّجَرَةَ ماءً قَليلًا،\\Nلا كَثيرًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ عَمُّه: الماءُ الكَثيرُ يُغرِقُ الجُذور.",
+   "caption": "فَقالَ عَمُّه: الماءُ الكَثيرُ يُغرِقُ الجُذور."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَمَشَيا إِلى بَيتِ الجَدَّة، وَالشَّمسُ تَغرُب.",
+   "caption": "وَمَشَيا إِلى بَيتِ الجَدَّة،\\Nوَالشَّمسُ تَغرُب."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: كُنتُ أُريدُ أَن أَقطَعَ كُلَّ شَيء.",
+   "caption": "فَقالَ سَليم: كُنتُ أُريدُ أَن أَقطَعَ كُلَّ شَيء."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ عَمُّه: وَالتَّهذيبُ أَفضَلُ مِنَ القَطع.",
+   "caption": "فَقالَ عَمُّه: وَالتَّهذيبُ أَفضَلُ مِنَ القَطع."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي الصَّيف، عادَ سَليمٌ إِلى البُستان.",
+   "caption": "وَفي الصَّيف،\\Nعادَ سَليمٌ إِلى البُستان."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَوَجَدَ الشَّجَرَةَ مَملوءَةً بِلَيمونٍ أَصفَر.",
+   "caption": "فَوَجَدَ الشَّجَرَةَ مَملوءَةً بِلَيمونٍ أَصفَر."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَمَعَ سَلَّةً كامِلَة، وَأَعطى مِنهُ لِلجيران.",
+   "caption": "فَجَمَعَ سَلَّةً كامِلَة،\\Nوَأَعطى مِنهُ لِلجيران."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ جارُه: هٰذِه أَحلى لَيمونٍ في الحَيِّ.",
+   "caption": "فَقالَ جارُه: هٰذِه أَحلى لَيمونٍ في الحَيِّ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: هَذَا فَضلُ غُصنٍ قَطَعناه.",
+   "caption": "فَقالَ سَليم: هَذَا فَضلُ غُصنٍ قَطَعناه."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَمِن يَومِها، صارَ سَليمٌ يَنظُرُ قَبلَ أَن يَقطَع، في الشَّجَرَةِ وَفي الكَلام.",
+   "caption": "وَمِن يَومِها، صارَ سَليمٌ يَنظُرُ قَبلَ أَن يَقطَع،\\Nفي الشَّجَرَةِ وَفي الكَلام."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep21_s01.mp3",
+   "audio/ep21_s02.mp3",
+   "audio/ep21_s03.mp3",
+   "audio/ep21_s04.mp3",
+   "audio/ep21_s05.mp3",
+   "audio/ep21_s06.mp3",
+   "audio/ep21_s07.mp3",
+   "audio/ep21_s08.mp3",
+   "audio/ep21_s09.mp3",
+   "audio/ep21_s10.mp3",
+   "audio/ep21_s11.mp3",
+   "audio/ep21_s12.mp3",
+   "audio/ep21_s13.mp3",
+   "audio/ep21_s14.mp3",
+   "audio/ep21_s15.mp3",
+   "audio/ep21_s16.mp3",
+   "audio/ep21_s17.mp3",
+   "audio/ep21_s18.mp3",
+   "audio/ep21_s19.mp3",
+   "audio/ep21_s20.mp3",
+   "audio/ep21_s21.mp3",
+   "audio/ep21_s22.mp3",
+   "audio/ep21_s23.mp3",
+   "audio/ep21_s24.mp3",
+   "audio/ep21_s25.mp3",
+   "audio/ep21_s26.mp3",
+   "audio/ep21_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

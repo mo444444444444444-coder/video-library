@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep47",
+  "slug": "amanat_alsunduq",
+  "title": "أَحفَظُ الأَمانَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَمانَةِ الصُّندوق",
+  "moral": "الأَمانَةُ لا تَحتاجُ شُهودًا حَتّى تُحفَظَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 141
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَمُرُّ بِدُكّانِ العَمِّ سالِم في الصَّباحِ.",
+   "caption": "عادِلٌ يَمُرُّ بِدُكّانِ العَمِّ\\Nسالِم في الصَّباحِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ العَمُّ: اِنتَظِرني لَحظَةً في الدُّكّانِ.",
+   "caption": "قالَ العَمُّ: اِنتَظِرني\\Nلَحظَةً في الدُّكّانِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.583333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: حاضِرٌ يا عَمّي، أَنا هُنا.",
+   "caption": "قالَ عادِلٌ: حاضِرٌ\\Nيا عَمّي، أَنا هُنا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ صُندوقَهُ عَلى الطّاوِلَةِ وَخَرَجَ.",
+   "caption": "وَضَعَ صُندوقَهُ\\Nعَلى الطّاوِلَةِ وَخَرَجَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَتِ امرَأَةٌ وَقالَت: أُريدُ دَقيقًا.",
+   "caption": "جاءَتِ امرَأَةٌ\\Nوَقالَت: أُريدُ دَقيقًا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: تَفضَّلي يا خالَتي، الكيسُ بِخَمسَةٍ.",
+   "caption": "قالَ عادِلٌ: تَفضَّلي يا\\Nخالَتي، الكيسُ بِخَمسَةٍ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.083333333333334,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَعطَتهُ قِطعَةً كَبيرَةً وَقالَت: خُذِ الباقي لَكَ.",
+   "caption": "أَعطَتهُ قِطعَةً كَبيرَةً\\Nوَقالَت: خُذِ الباقي لَكَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.791666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: لا يا خالَتي، الباقي لِلعَمِّ سالِم.",
+   "caption": "قالَ: لا يا خالَتي، الباقي\\Nلِلعَمِّ سالِم."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.875,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عَدَّ عادِلٌ الباقيَ قِطعَةً قِطعَةً وَأَعطاهُ لَها.",
+   "caption": "عَدَّ عادِلٌ الباقيَ قِطعَةً\\Nقِطعَةً وَأَعطاهُ لَها."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ رَجُلٌ وَقالَ: أَنا ابنُ العَمِّ.",
+   "caption": "جاءَ رَجُلٌ\\Nوَقالَ: أَنا ابنُ العَمِّ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: العَمُّ لَم يَقُل لي شَيئًا عَنكَ.",
+   "caption": "قالَ عادِلٌ: العَمُّ لَم\\Nيَقُل لي شَيئًا عَنكَ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُلُ: أَعطِني الصُّندوقَ الآنَ.",
+   "caption": "قالَ الرَّجُلُ: أَعطِني\\Nالصُّندوقَ الآنَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.791666666666667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لا، أَنتَظِر حَتّى يَرجِعَ العَمُّ.",
+   "caption": "قالَ عادِلٌ: لا، أَنتَظِر\\Nحَتّى يَرجِعَ العَمُّ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَضِبَ الرَّجُلُ وَخَرَجَ مِنَ الدُّكّانِ.",
+   "caption": "غَضِبَ الرَّجُلُ\\Nوَخَرَجَ مِنَ الدُّكّانِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.833333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَجَعَ العَمُّ سالِمٌ وَسَأَلَ: كُلُّ شَيءٍ تَمام؟",
+   "caption": "رَجَعَ العَمُّ سالِمٌ\\Nوَسَأَلَ: كُلُّ شَيءٍ تَمام؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.333333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: رَجُلٌ قالَ إِنَّهُ ابنُكَ وَطَلَبَ الصُّندوقَ.",
+   "caption": "قالَ عادِلٌ: رَجُلٌ قالَ إِنَّهُ\\Nابنُكَ وَطَلَبَ الصُّندوقَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ العَمُّ: ذاكَ جارُنا، وَلَيسَ اِبني.",
+   "caption": "قالَ العَمُّ: ذاكَ\\Nجارُنا، وَلَيسَ اِبني."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.166666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَم أُعطِهِ شَيئًا، وَقُلتُ لَهُ اِنتَظِر.",
+   "caption": "قالَ عادِلٌ: لَم أُعطِهِ\\Nشَيئًا، وَقُلتُ لَهُ اِنتَظِر."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَ العَمُّ الصُّندوقَ وَعَدَّ ما فيهِ.",
+   "caption": "فَتَحَ العَمُّ الصُّندوقَ\\Nوَعَدَّ ما فيهِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ العَمُّ: كُلُّ شَيءٍ في مَكانِهِ تَمامًا.",
+   "caption": "قالَ العَمُّ: كُلُّ شَيءٍ\\Nفي مَكانِهِ تَمامًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَالباقي أَرجَعتُهُ لِلخالَةِ.",
+   "caption": "قالَ عادِلٌ: وَالباقي\\Nأَرجَعتُهُ لِلخالَةِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.125,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِبتَسَمَ العَمُّ وَقالَ: الأَمانَةُ أَثمَنُ مِنَ الصُّندوقِ.",
+   "caption": "اِبتَسَمَ العَمُّ وَقالَ: الأَمانَةُ\\Nأَثمَنُ مِنَ الصُّندوقِ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.541666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخرَجَ العَمُّ قِطعَةً وَقالَ: خُذها لِنَفسِكَ.",
+   "caption": "أَخرَجَ العَمُّ قِطعَةً\\Nوَقالَ: خُذها لِنَفسِكَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.458333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا يا عَمّي ما حَفِظتُهُ مِن أَجلِ قِطعَةٍ.",
+   "caption": "قالَ عادِلٌ: لا يا عَمّي\\Nما حَفِظتُهُ مِن أَجلِ قِطعَةٍ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ العَمُّ: هَذَا الكَلامُ أَحَبُّ إِلَيَّ مِن كُلِّ شَيءٍ.",
+   "caption": "قالَ العَمُّ: هَذَا الكَلامُ\\Nأَحَبُّ إِلَيَّ مِن كُلِّ شَيءٍ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.791666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَغلَقَ العَمُّ سالِمٌ دُكّانَهُ، وَعادِلٌ يَمشي بِجانِبِهِ في الشَّارِعِ.",
+   "caption": "أَغلَقَ العَمُّ سالِمٌ دُكّانَهُ، وَعادِلٌ\\Nيَمشي بِجانِبِهِ في الشَّارِعِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الأَمانَةَ لا تَحتاجُ شُهودًا حَتّى تُحفَظَ.",
+   "caption": "لِأَنَّ الأَمانَةَ لا تَحتاجُ\\Nشُهودًا حَتّى تُحفَظَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep47_s01.mp3",
+   "audio/ep47_s02.mp3",
+   "audio/ep47_s03.mp3",
+   "audio/ep47_s04.mp3",
+   "audio/ep47_s05.mp3",
+   "audio/ep47_s06.mp3",
+   "audio/ep47_s07.mp3",
+   "audio/ep47_s08.mp3",
+   "audio/ep47_s09.mp3",
+   "audio/ep47_s10.mp3",
+   "audio/ep47_s11.mp3",
+   "audio/ep47_s12.mp3",
+   "audio/ep47_s13.mp3",
+   "audio/ep47_s14.mp3",
+   "audio/ep47_s15.mp3",
+   "audio/ep47_s16.mp3",
+   "audio/ep47_s17.mp3",
+   "audio/ep47_s18.mp3",
+   "audio/ep47_s19.mp3",
+   "audio/ep47_s20.mp3",
+   "audio/ep47_s21.mp3",
+   "audio/ep47_s22.mp3",
+   "audio/ep47_s23.mp3",
+   "audio/ep47_s24.mp3",
+   "audio/ep47_s25.mp3",
+   "audio/ep47_s26.mp3",
+   "audio/ep47_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

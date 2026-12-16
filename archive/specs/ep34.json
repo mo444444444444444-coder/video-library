@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep34",
+  "slug": "altariq_alladhi_aslahahu_alhay",
+  "title": "الطَّريقُ الَّذي أَصلَحَهُ الحَي",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَمَلِ الجَماعي",
+  "moral": "نَفعُ الجَميعِ يَبدأُ مِن يَدٍ واحِدَة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "day_light",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في آخِرِ الحَيِّ، طَريقٌ مَلآنٌ بِالحُفَر.",
+   "caption": "في آخِرِ الحَيِّ،\\Nطَريقٌ مَلآنٌ بِالحُفَر."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.52,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كُلَّ يَومٍ يَمُرُّ النّاسُ مِنهُ، وَيَتَعَثَّرون.",
+   "caption": "كُلَّ يَومٍ يَمُرُّ النّاسُ مِنهُ،\\Nوَيَتَعَثَّرون."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَتِ الجارَةُ: هَذَا الطَّريقُ يُتعِبُ رِجلَيَّ.",
+   "caption": "قالَتِ الجارَةُ:\\Nهَذَا الطَّريقُ يُتعِبُ رِجلَيَّ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.52,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَقالَ بائِعُ الخُضارِ: عَجَلاتي تَكسِرُ فيهِ.",
+   "caption": "وَقالَ بائِعُ الخُضارِ:\\Nعَجَلاتي تَكسِرُ فيهِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقالَ سَليمٌ: لِماذا لا نُصلِحُهُ؟",
+   "caption": "وَقالَ سَليمٌ:\\Nلِماذا لا نُصلِحُهُ؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.52,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ رَجُلٌ مِن بَعيدٍ: هَذَا لَيسَ عَمَلي.",
+   "caption": "قالَ رَجُلٌ مِن بَعيدٍ:\\Nهَذَا لَيسَ عَمَلي."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.37,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَلَسَ سَليمٌ عَلى حَجَرٍ، وَنَظَرَ إِلى الحُفرَةِ الأَمامِيَّة.",
+   "caption": "فَجَلَسَ سَليمٌ عَلى حَجَرٍ،\\Nوَنَظَرَ إِلى الحُفرَةِ الأَمامِيَّة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.66,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ قامَ، وَجاءَ بِتُرابٍ مِن عِندِ الجِدارِ.",
+   "caption": "ثُمَّ قامَ،\\Nوَجاءَ بِتُرابٍ مِن عِندِ الجِدارِ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "دَفَنَ الحُفرَةَ الأُولى، وَسَوّى التُّرابَ بِيَدِه.",
+   "caption": "دَفَنَ الحُفرَةَ الأُولى،\\Nوَسَوّى التُّرابَ بِيَدِه."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.52,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَآهُ عَمُّ رَشيدٍ، فَجاءَ بِمِجرَفَةٍ.",
+   "caption": "رَآهُ عَمُّ رَشيدٍ،\\Nفَجاءَ بِمِجرَفَةٍ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.73,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ: وَحدَكَ لَن تَنتَهي، وَمَعي تَنتَهي.",
+   "caption": "قالَ: وَحدَكَ لَن تَنتَهي،\\Nوَمَعي تَنتَهي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.63,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَمَعا الحِجارَةَ الصَّغيرَةَ، وَرَصّاها في الطَّريق.",
+   "caption": "جَمَعا الحِجارَةَ الصَّغيرَةَ،\\Nوَرَصّاها في الطَّريق."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.8,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَأَتْهُما الجارَةُ العَجوزُ، فَجاءَت بِكوزِ ماءٍ.",
+   "caption": "رَأَتْهُما الجارَةُ العَجوزُ،\\Nفَجاءَت بِكوزِ ماءٍ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.73,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ جاءَ بائِعُ الخُضارِ، وَحَمَلَ مَعَهُم حَجَرًا.",
+   "caption": "ثُمَّ جاءَ بائِعُ الخُضارِ،\\Nوَحَمَلَ مَعَهُم حَجَرًا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.52,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صارَ في الطَّريقِ خَمسُ أَيدٍ، ثُمَّ عَشر.",
+   "caption": "صارَ في الطَّريقِ خَمسُ أَيدٍ،\\Nثُمَّ عَشر."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.52,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ رَجُلٌ: أَنا سَأُحضِرُ الرَّمل.",
+   "caption": "قالَ رَجُلٌ:\\Nأَنا سَأُحضِرُ الرَّمل."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقالَ آخَرُ: وَأَنا العَجَلَةَ.",
+   "caption": "وَقالَ آخَرُ:\\Nوَأَنا العَجَلَةَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.52,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عِندَ الظُّهرِ، لَم تَبقَ حُفرَةٌ واحِدَةٌ.",
+   "caption": "عِندَ الظُّهرِ،\\Nلَم تَبقَ حُفرَةٌ واحِدَةٌ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.85,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقَفَ الحَيُّ يَنظُرُ إِلى الطَّريقِ، وَكَأَنَّهُ جَديدٌ.",
+   "caption": "وَقَفَ الحَيُّ يَنظُرُ إِلى الطَّريقِ،\\Nوَكَأَنَّهُ جَديدٌ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.52,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَرَّت عَجَلاتُ الخُضارِيِّ، وَلَم تَكسِر.",
+   "caption": "مَرَّت عَجَلاتُ الخُضارِيِّ،\\Nوَلَم تَكسِر."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.52,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَشَتِ الجارَةُ العَجوزُ، وَلَم تَتَعَثَّر.",
+   "caption": "مَشَتِ الجارَةُ العَجوزُ،\\Nوَلَم تَتَعَثَّر."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.92,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ رَشيد: الطَّريقُ لِلجَميع، وَلِهَذَا يُصلِحُهُ الجَميع.",
+   "caption": "قالَ عَمُّ رَشيد: الطَّريقُ لِلجَميع،\\Nوَلِهَذَا يُصلِحُهُ الجَميع."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.08,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ: أَنا ظَنَنتُ أَنَّ يَدًا واحِدَةً لا تَكفي.",
+   "caption": "قالَ سَليمٌ: أَنا ظَنَنتُ\\Nأَنَّ يَدًا واحِدَةً لا تَكفي."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.58,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في المَغرِبِ جَلَسوا عَلى الحَجَرِ، يَشرَبونَ الشّاي.",
+   "caption": "في المَغرِبِ جَلَسوا عَلى الحَجَرِ،\\Nيَشرَبونَ الشّاي."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.85,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الخُضارِيُّ: مِنَ الغَدِ أَمُرُّ مِن هُنا كُلَّ يَومٍ.",
+   "caption": "قالَ الخُضارِيُّ: مِنَ الغَدِ\\Nأَمُرُّ مِن هُنا كُلَّ يَومٍ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.99,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "صارَ الطَّريقُ أَقرَبَ، وَالنّاسُ أَقرَبُ بَعضُهُم لِبَعض.",
+   "caption": "صارَ الطَّريقُ أَقرَبَ،\\Nوَالنّاسُ أَقرَبُ بَعضُهُم لِبَعض."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ نَفعَ الجَميعِ يَبدأُ مِن يَدٍ واحِدَةٍ.",
+   "caption": "لِأَنَّ نَفعَ الجَميعِ\\Nيَبدأُ مِن يَدٍ واحِدَةٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep34_s01.mp3",
+   "audio/ep34_s02.mp3",
+   "audio/ep34_s03.mp3",
+   "audio/ep34_s04.mp3",
+   "audio/ep34_s05.mp3",
+   "audio/ep34_s06.mp3",
+   "audio/ep34_s07.mp3",
+   "audio/ep34_s08.mp3",
+   "audio/ep34_s09.mp3",
+   "audio/ep34_s10.mp3",
+   "audio/ep34_s11.mp3",
+   "audio/ep34_s12.mp3",
+   "audio/ep34_s13.mp3",
+   "audio/ep34_s14.mp3",
+   "audio/ep34_s15.mp3",
+   "audio/ep34_s16.mp3",
+   "audio/ep34_s17.mp3",
+   "audio/ep34_s18.mp3",
+   "audio/ep34_s19.mp3",
+   "audio/ep34_s20.mp3",
+   "audio/ep34_s21.mp3",
+   "audio/ep34_s22.mp3",
+   "audio/ep34_s23.mp3",
+   "audio/ep34_s24.mp3",
+   "audio/ep34_s25.mp3",
+   "audio/ep34_s26.mp3",
+   "audio/ep34_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

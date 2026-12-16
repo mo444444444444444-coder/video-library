@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep51",
+  "slug": "alsidq_filbay",
+  "title": "الصِّدقُ في البَيع",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَمانَةِ التّاجِر",
+  "moral": "الصِّدقُ في البَيعِ يَجلِبُ زَبونًا لا يَنسى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 111
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يُساعِدُ أُمَّهُ في بَيعِ التَّمرِ في السّوقِ.",
+   "caption": "عادِلٌ يُساعِدُ أُمَّهُ في\\Nبَيعِ التَّمرِ في السّوقِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ خَلفَ السَّلَّةِ وَالنّاسُ تَمُرُّ أَمامَهُ.",
+   "caption": "جَلَسَ خَلفَ السَّلَّةِ\\Nوَالنّاسُ تَمُرُّ أَمامَهُ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ رَجُلٌ وَقالَ: بِكَمِ الكَيلُ يا وَلَدي؟",
+   "caption": "جاءَ رَجُلٌ وَقالَ: بِكَمِ\\Nالكَيلُ يا وَلَدي؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.958333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: بِدينارٍ يا عَمّي، وَالتَّمرُ حُلوٌ.",
+   "caption": "قالَ عادِلٌ: بِدينارٍ يا\\Nعَمّي، وَالتَّمرُ حُلوٌ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَدخَلَ عادِلٌ يَدَهُ فَوَجَدَ تَمرًا قَديمًا في الأَسفَلِ.",
+   "caption": "أَدخَلَ عادِلٌ يَدَهُ فَوَجَدَ\\Nتَمرًا قَديمًا في الأَسفَلِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ في نَفسِهِ: إِن رَآهُ لَن يَشتَرِيَ.",
+   "caption": "قالَ في نَفسِهِ: إِن رَآهُ\\Nلَن يَشتَرِيَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.041666666666666,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جاءَ رَجُلٌ آخَرُ يُريدُ السَّلَّةَ كُلَّها بِثَمَنٍ قَليلٍ.",
+   "caption": "جاءَ رَجُلٌ آخَرُ يُريدُ\\Nالسَّلَّةَ كُلَّها بِثَمَنٍ قَليلٍ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.208333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: فيها تَمرٌ قَديمٌ، لا آخُذُ ثَمَنَهُ.",
+   "caption": "قالَ عادِلٌ: فيها تَمرٌ\\Nقَديمٌ، لا آخُذُ ثَمَنَهُ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.375,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الرَّجُلُ: وَلِماذا تُخبِرُني؟ أَنا لا أَرى.",
+   "caption": "قالَ الرَّجُلُ: وَلِماذا\\Nتُخبِرُني؟ أَنا لا أَرى."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.583333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لَكِنّي أَرى، وَلا أَبيعُ ما لا أَرضاهُ لِنَفسي.",
+   "caption": "قالَ عادِلٌ: لَكِنّي أَرى، وَلا\\Nأَبيعُ ما لا أَرضاهُ لِنَفسي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "غَضِبَ الرَّجُلُ وَمَشى مِن عِندِ السَّلَّةِ.",
+   "caption": "غَضِبَ الرَّجُلُ وَمَشى\\Nمِن عِندِ السَّلَّةِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَت أُمُّ عادِلٍ فَسَأَلَت: بِعتَ يا عادِل؟",
+   "caption": "جاءَت أُمُّ عادِلٍ\\Nفَسَأَلَت: بِعتَ يا عادِل؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.916666666666667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: لا، أَخبَرتُهُ عَنِ التَّمرِ القَديمِ فَمَشى.",
+   "caption": "قالَ: لا، أَخبَرتُهُ عَنِ\\Nالتَّمرِ القَديمِ فَمَشى."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.958333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: أَحسَنتَ، هَذَا هُوَ الصِّدقُ في البَيعِ.",
+   "caption": "قالَت أُمُّهُ: أَحسَنتَ، هَذَا\\Nهُوَ الصِّدقُ في البَيعِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخرَجا التَّمرَ القَديمَ وَوَضَعاهُ جانِبًا.",
+   "caption": "أَخرَجا التَّمرَ القَديمَ\\Nوَوَضَعاهُ جانِبًا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَتَّبا السَّلَّةَ حَتّى صارَ الطَّيِّبُ فَوقَ.",
+   "caption": "رَتَّبا السَّلَّةَ حَتّى\\Nصارَ الطَّيِّبُ فَوقَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ الرَّجُلُ الأَوَّلُ فَرَأى السَّلَّةَ نَظيفَةً.",
+   "caption": "جاءَ الرَّجُلُ الأَوَّلُ\\Nفَرَأى السَّلَّةَ نَظيفَةً."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: هَذَا تَمرٌ جَيِّدٌ، أُريدُ كَيلَينِ.",
+   "caption": "قالَ: هَذَا تَمرٌ\\Nجَيِّدٌ، أُريدُ كَيلَينِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَعطاهُ عادِلٌ الكَيلَ كامِلًا وَزادَ حَبَّةً.",
+   "caption": "أَعطاهُ عادِلٌ الكَيلَ\\Nكامِلًا وَزادَ حَبَّةً."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الرَّجُلُ: لِماذا زِدتَ يا وَلَدي؟",
+   "caption": "قالَ الرَّجُلُ: لِماذا\\Nزِدتَ يا وَلَدي؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: لِأَنَّ الكَيلَ كانَ ناقِصًا قَليلًا.",
+   "caption": "قالَ عادِلٌ: لِأَنَّ الكَيلَ\\Nكانَ ناقِصًا قَليلًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الرَّجُلُ وَقالَ: هَذَا بَيعٌ يُشبِهُ أَهلَهُ.",
+   "caption": "ضَحِكَ الرَّجُلُ وَقالَ: هَذَا\\Nبَيعٌ يُشبِهُ أَهلَهُ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عادَ الرَّجُلُ الغاضِبُ في آخِرِ النَّهارِ.",
+   "caption": "عادَ الرَّجُلُ الغاضِبُ\\Nفي آخِرِ النَّهارِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.833333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: جِئتُ أَشتَرِي، سَمِعتُ أَنَّكَ صادِقٌ.",
+   "caption": "قالَ: جِئتُ أَشتَرِي، سَمِعتُ\\Nأَنَّكَ صادِقٌ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: الصِّدقُ رَأسُ مالِ التّاجِرِ.",
+   "caption": "قالَت أُمُّهُ: الصِّدقُ\\Nرَأسُ مالِ التّاجِرِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.791666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَجَعَ عادِلٌ وَأُمُّهُ إِلى البَيتِ وَالسَّلَّةُ فارِغَةٌ.",
+   "caption": "رَجَعَ عادِلٌ وَأُمُّهُ إِلى\\Nالبَيتِ وَالسَّلَّةُ فارِغَةٌ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الصِّدقَ في البَيعِ يَجلِبُ زَبونًا لا يَنسى.",
+   "caption": "لِأَنَّ الصِّدقَ في البَيعِ\\Nيَجلِبُ زَبونًا لا يَنسى."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep51_s01.mp3",
+   "audio/ep51_s02.mp3",
+   "audio/ep51_s03.mp3",
+   "audio/ep51_s04.mp3",
+   "audio/ep51_s05.mp3",
+   "audio/ep51_s06.mp3",
+   "audio/ep51_s07.mp3",
+   "audio/ep51_s08.mp3",
+   "audio/ep51_s09.mp3",
+   "audio/ep51_s10.mp3",
+   "audio/ep51_s11.mp3",
+   "audio/ep51_s12.mp3",
+   "audio/ep51_s13.mp3",
+   "audio/ep51_s14.mp3",
+   "audio/ep51_s15.mp3",
+   "audio/ep51_s16.mp3",
+   "audio/ep51_s17.mp3",
+   "audio/ep51_s18.mp3",
+   "audio/ep51_s19.mp3",
+   "audio/ep51_s20.mp3",
+   "audio/ep51_s21.mp3",
+   "audio/ep51_s22.mp3",
+   "audio/ep51_s23.mp3",
+   "audio/ep51_s24.mp3",
+   "audio/ep51_s25.mp3",
+   "audio/ep51_s26.mp3",
+   "audio/ep51_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "episode": {
+  "id": "ep44",
+  "slug": "asal_iza_lam_aarif",
+  "title": "أَسْأَلُ إِذا لَمْ أَعرِف",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن السُّؤالِ بِلا خَجَل",
+  "moral": "السُّؤالُ خُطوَةٌ إِلى الأَمامِ لا عَيبَ فيهِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "title_fs": 102
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.292,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ وَهُمامٌ يَمْشيانِ إِلى بَيتِ خالِ عادِلٍ في حَيٍّ آخَرَ.",
+   "caption": "عادِلٌ وَهُمامٌ يَمْشيانِ إِلى بَيتِ\\Nخالِ عادِلٍ في حَيٍّ آخَرَ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: أَتَعرِفُ الطَّريقَ يا عادِل؟",
+   "caption": "قالَ هُمامٌ: أَتَعرِفُ\\Nالطَّريقَ يا عادِل؟"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: نَعَم، أَعرِفُهُ جَيِّدًا.",
+   "caption": "قالَ عادِلٌ: نَعَم، أَعرِفُهُ\\Nجَيِّدًا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "الحَقيقَةُ أَنَّ عادِلًا لَمْ يَكُنْ يَعرِفُ الطَّريقَ.",
+   "caption": "الحَقيقَةُ أَنَّ عادِلًا لَمْ\\Nيَكُنْ يَعرِفُ الطَّريقَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "مَشَيا في شارِعٍ طَويلٍ ثُمَّ في شارِعٍ آخَرَ.",
+   "caption": "مَشَيا في شارِعٍ\\Nطَويلٍ ثُمَّ في شارِعٍ آخَرَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعدَ ساعَةٍ قالَ هُمامٌ: هَذَا المَكانُ لَيسَ هُوَ.",
+   "caption": "بَعدَ ساعَةٍ قالَ هُمامٌ: هَذَا\\Nالمَكانُ لَيسَ هُوَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ عادِلٌ حَولَهُ وَلَمْ يَقُلْ شَيئًا.",
+   "caption": "نَظَرَ عادِلٌ حَولَهُ\\Nوَلَمْ يَقُلْ شَيئًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.542,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: لِماذا لا نَسْأَلُ رَجُلًا في الطَّريقِ؟",
+   "caption": "قالَ هُمامٌ: لِماذا لا\\Nنَسْأَلُ رَجُلًا في الطَّريقِ؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَخافُ أَن يَقولوا إِنّي لا أَعرِفُ.",
+   "caption": "قالَ عادِلٌ: أَخافُ أَن\\Nيَقولوا إِنّي لا أَعرِفُ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.375,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: وَأَنا لا أَعرِفُ أَيضًا، وَلا خَجَلَ في ذَلِكَ.",
+   "caption": "قالَ هُمامٌ: وَأَنا لا أَعرِفُ\\Nأَيضًا، وَلا خَجَلَ في ذَلِكَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ وَقَفَ عادِلٌ عِندَ بائِعِ خُبْزٍ في الشَّارِعِ.",
+   "caption": "ثُمَّ وَقَفَ عادِلٌ عِندَ\\Nبائِعِ خُبْزٍ في الشَّارِعِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ: يا عَمّي، أَينَ بَيتُ خالي في هَذَا الحَيِّ؟",
+   "caption": "قالَ: يا عَمّي، أَينَ بَيتُ\\Nخالي في هَذَا الحَيِّ؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "اِبْتَسَمَ الرَّجُلُ وَأَشارَ إِلى آخِرِ الشَّارِعِ.",
+   "caption": "اِبْتَسَمَ الرَّجُلُ\\Nوَأَشارَ إِلى آخِرِ الشَّارِعِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِمْشِيا آخِرَ الشَّارِعِ ثُمَّ خُذا الشِّمالَ.",
+   "caption": "اِمْشِيا آخِرَ\\Nالشَّارِعِ ثُمَّ خُذا الشِّمالَ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "شَكَرَهُ عادِلٌ وَمَشى مَعَ هُمامٍ في الطَّريقِ.",
+   "caption": "شَكَرَهُ عادِلٌ\\Nوَمَشى مَعَ هُمامٍ في الطَّريقِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.583,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: سُؤالٌ واحِدٌ وَعَرَفْنا الطَّريقَ.",
+   "caption": "قالَ هُمامٌ: سُؤالٌ\\Nواحِدٌ وَعَرَفْنا الطَّريقَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: كانَ يَجِبُ أَن أَسْأَلَ مِنَ البِدايَةِ.",
+   "caption": "قالَ عادِلٌ: كانَ يَجِبُ\\Nأَن أَسْأَلَ مِنَ البِدايَةِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَوَصَلا إِلى بَيتِ الخالِ قَبلَ الغُروبِ.",
+   "caption": "وَوَصَلا إِلى بَيتِ\\Nالخالِ قَبلَ الغُروبِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَ الخالُ البابَ وَفَرِحَ بِهِما كَثيرًا.",
+   "caption": "فَتَحَ الخالُ البابَ\\Nوَفَرِحَ بِهِما كَثيرًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الخالُ: كَيفَ وَجَدتُما الطَّريقَ إِلى هُنا؟",
+   "caption": "قالَ الخالُ: كَيفَ وَجَدتُما\\Nالطَّريقَ إِلى هُنا؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سَأَلْنا يا خالي.",
+   "caption": "قالَ عادِلٌ: سَأَلْنا\\Nيا خالي."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.625,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ الخالُ وَقالَ: هَذَا أَذكى جَوابٍ سَمِعتُهُ.",
+   "caption": "ضَحِكَ الخالُ وَقالَ: هَذَا\\Nأَذكى جَوابٍ سَمِعتُهُ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في العَودَةِ مَرّا عَلى نَفسِ الرَّجُلِ عِندَ الفُرنِ.",
+   "caption": "في العَودَةِ مَرّا عَلى نَفسِ\\Nالرَّجُلِ عِندَ الفُرنِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "شُكْرًا يا عَمّي، سُؤالٌ واحِدٌ وَصَّلَنا.",
+   "caption": "شُكْرًا يا عَمّي، سُؤالٌ\\Nواحِدٌ وَصَّلَنا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الرَّجُلُ: كُلُّنا نَسْأَلُ يا وَلَدي.",
+   "caption": "قالَ الرَّجُلُ: كُلُّنا\\Nنَسْأَلُ يا وَلَدي."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ وَهُما يَمْشيانِ وَيَضْحَكانِ.",
+   "caption": "غَرَبَتِ الشَّمسُ وَهُما\\Nيَمْشيانِ وَيَضْحَكانِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ السُّؤالَ خُطوَةٌ إِلى الأَمامِ لا عَيبَ فيهِ.",
+   "caption": "لِأَنَّ السُّؤالَ خُطوَةٌ إِلى الأَمامِ\\Nلا عَيبَ فيهِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep44_s01.mp3",
+   "audio/ep44_s02.mp3",
+   "audio/ep44_s03.mp3",
+   "audio/ep44_s04.mp3",
+   "audio/ep44_s05.mp3",
+   "audio/ep44_s06.mp3",
+   "audio/ep44_s07.mp3",
+   "audio/ep44_s08.mp3",
+   "audio/ep44_s09.mp3",
+   "audio/ep44_s10.mp3",
+   "audio/ep44_s11.mp3",
+   "audio/ep44_s12.mp3",
+   "audio/ep44_s13.mp3",
+   "audio/ep44_s14.mp3",
+   "audio/ep44_s15.mp3",
+   "audio/ep44_s16.mp3",
+   "audio/ep44_s17.mp3",
+   "audio/ep44_s18.mp3",
+   "audio/ep44_s19.mp3",
+   "audio/ep44_s20.mp3",
+   "audio/ep44_s21.mp3",
+   "audio/ep44_s22.mp3",
+   "audio/ep44_s23.mp3",
+   "audio/ep44_s24.mp3",
+   "audio/ep44_s25.mp3",
+   "audio/ep44_s26.mp3",
+   "audio/ep44_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

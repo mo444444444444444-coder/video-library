@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep36",
+  "slug": "almiftah_alsaghir",
+  "title": "المِفتاحُ الصَّغير",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانَةِ في الصَّغيرِ",
+  "moral": "الصَّغيرُ الصّادِقُ يَفتَحُ الكَبيرَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في حَيٍّ قَديمٍ، طَلَعَتِ الشَّمسُ عَلى الأَسْطُحِ.",
+   "caption": "في حَيٍّ قَديمٍ،\\Nطَلَعَتِ الشَّمسُ عَلى الأَسْطُحِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَيفٌ وَلَدٌ صَغيرٌ يَجْمَعُ الحَصى في الطَّريقِ.",
+   "caption": "سَيفٌ وَلَدٌ صَغيرٌ\\Nيَجْمَعُ الحَصى في الطَّريقِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَأى شَيئًا يَلْمَعُ قُرْبَ البِئْرِ القَديمِ.",
+   "caption": "رَأى شَيئًا يَلْمَعُ\\Nقُرْبَ البِئْرِ القَديمِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "كانَ مِفتاحًا صَغيرًا أَصْفَرَ، في راحَةِ يَدِهِ.",
+   "caption": "كانَ مِفتاحًا صَغيرًا أَصْفَرَ،\\Nفي راحَةِ يَدِهِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.625,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: خُذْهُ، لا أَحَدَ يَعْرِفُ صاحِبَهُ.",
+   "caption": "قالَ هُمامٌ: خُذْهُ،\\Nلا أَحَدَ يَعْرِفُ صاحِبَهُ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَيفٌ: بَل صاحِبُهُ يَبْحَثُ عَنهُ الآنَ.",
+   "caption": "قالَ سَيفٌ: بَل صاحِبُهُ\\Nيَبْحَثُ عَنهُ الآنَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مَشى الصَّديقانِ في الحَيِّ يَسْأَلانِ النّاسَ.",
+   "caption": "مَشى الصَّديقانِ في الحَيِّ\\Nيَسْأَلانِ النّاسَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.958,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ بائِعُ الخُبْزِ: مِفتاحي كَبيرٌ، وَلَيسَ هَذَا.",
+   "caption": "قالَ بائِعُ الخُبْزِ:\\Nمِفتاحي كَبيرٌ، وَلَيسَ هَذَا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقالَ النَّجّارُ: لَيسَ هَذَا مِفتاحي.",
+   "caption": "وَقالَ النَّجّارُ:\\Nلَيسَ هَذَا مِفتاحي."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَتِ امْرَأَةٌ عَجوزٌ: رَجُلٌ يَبْحَثُ قُرْبَ المَسْجِدِ.",
+   "caption": "قالَتِ امْرَأَةٌ عَجوزٌ:\\Nرَجُلٌ يَبْحَثُ قُرْبَ المَسْجِدِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عِنْدَ بابِ المَسْجِدِ غُرْفَةٌ صَغيرَةٌ، وَعَلى بابِها قُفلٌ صَغيرٌ.",
+   "caption": "عِنْدَ بابِ المَسْجِدِ غُرْفَةٌ صَغيرَةٌ،\\Nوَعَلى بابِها قُفلٌ صَغيرٌ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "كانَ عَمُّ سالِمٍ يَبْحَثُ في التُّرابِ بِقَلَقٍ.",
+   "caption": "كانَ عَمُّ سالِمٍ يَبْحَثُ\\Nفي التُّرابِ بِقَلَقٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَيفٌ: أَتَبْحَثُ عَن شَيءٍ يا عَمّي؟",
+   "caption": "قالَ سَيفٌ: أَتَبْحَثُ عَن شَيءٍ\\Nيا عَمّي؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ سالِمٍ: أَبْحَثُ عَن مِفتاحٍ صَغيرٍ.",
+   "caption": "قالَ عَمُّ سالِمٍ:\\Nأَبْحَثُ عَن مِفتاحٍ صَغيرٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "بِدونِهِ لا أَجِدُ وَرَقَ الأَرضِ، وَالنّاسُ تَنْتَظِرُ أَوراقَها.",
+   "caption": "بِدونِهِ لا أَجِدُ وَرَقَ الأَرضِ،\\Nوَالنّاسُ تَنْتَظِرُ أَوراقَها."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.625,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَخْرَجَ سَيفٌ المِفتاحَ مِن جَيْبِهِ وَناوَلَهُ إِيّاهُ.",
+   "caption": "أَخْرَجَ سَيفٌ المِفتاحَ مِن جَيْبِهِ\\Nوَناوَلَهُ إِيّاهُ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.875,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرِحَ عَمُّ سالِمٍ وَقالَ: هُوَ هُوَ، هَذَا هُوَ!",
+   "caption": "فَرِحَ عَمُّ سالِمٍ وَقالَ:\\Nهُوَ هُوَ، هَذَا هُوَ!"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "مَشَيا إِلى الغُرفَةِ الصَّغيرَةِ.",
+   "caption": "مَشَيا إِلى\\Nالغُرفَةِ الصَّغيرَةِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "دارَ المِفتاحُ في القُفلِ بِسُهُولَةٍ.",
+   "caption": "دارَ المِفتاحُ في\\Nالقُفلِ بِسُهُولَةٍ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَانْفَتَحَ بابُ الغُرفَةِ بِصَوتٍ خَفيفٍ.",
+   "caption": "وَانْفَتَحَ بابُ الغُرفَةِ\\Nبِصَوتٍ خَفيفٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ وَرَقُ الأَرضِ داخِلَ الغُرفَةِ، لَمْ يَمْسَسْهُ شَيءٌ.",
+   "caption": "كانَ وَرَقُ الأَرضِ داخِلَ الغُرفَةِ،\\Nلَمْ يَمْسَسْهُ شَيءٌ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.417,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ سالِمٍ: مِفتاحٌ صَغيرٌ فَتَحَ بابًا كَبيرًا.",
+   "caption": "قالَ عَمُّ سالِمٍ:\\Nمِفتاحٌ صَغيرٌ فَتَحَ بابًا كَبيرًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ هُمامٌ إِلى سَيفٍ وَقالَ: كُنْتَ مُحِقًّا.",
+   "caption": "نَظَرَ هُمامٌ إِلى سَيفٍ وَقالَ:\\Nكُنْتَ مُحِقًّا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَعْطاهُ عَمُّ سالِمٍ قَلَمًا صَغيرًا هَدِيَّةً.",
+   "caption": "أَعْطاهُ عَمُّ سالِمٍ\\Nقَلَمًا صَغيرًا هَدِيَّةً."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَيفٌ: لَمْ أَفْعَلْ شَيئًا كَبيرًا.",
+   "caption": "قالَ سَيفٌ:\\Nلَمْ أَفْعَلْ شَيئًا كَبيرًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ عَلى الحَيِّ، وَالبابُ الكَبيرُ مَفتوحٌ.",
+   "caption": "غَرَبَتِ الشَّمسُ عَلى الحَيِّ،\\Nوَالبابُ الكَبيرُ مَفتوحٌ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الصَّغيرَ الصّادِقَ يَفتَحُ الكَبيرَ.",
+   "caption": "لِأَنَّ الصَّغيرَ الصّادِقَ\\Nيَفتَحُ الكَبيرَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep36_s01.mp3",
+   "audio/ep36_s02.mp3",
+   "audio/ep36_s03.mp3",
+   "audio/ep36_s04.mp3",
+   "audio/ep36_s05.mp3",
+   "audio/ep36_s06.mp3",
+   "audio/ep36_s07.mp3",
+   "audio/ep36_s08.mp3",
+   "audio/ep36_s09.mp3",
+   "audio/ep36_s10.mp3",
+   "audio/ep36_s11.mp3",
+   "audio/ep36_s12.mp3",
+   "audio/ep36_s13.mp3",
+   "audio/ep36_s14.mp3",
+   "audio/ep36_s15.mp3",
+   "audio/ep36_s16.mp3",
+   "audio/ep36_s17.mp3",
+   "audio/ep36_s18.mp3",
+   "audio/ep36_s19.mp3",
+   "audio/ep36_s20.mp3",
+   "audio/ep36_s21.mp3",
+   "audio/ep36_s22.mp3",
+   "audio/ep36_s23.mp3",
+   "audio/ep36_s24.mp3",
+   "audio/ep36_s25.mp3",
+   "audio/ep36_s26.mp3",
+   "audio/ep36_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

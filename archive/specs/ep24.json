@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep24",
+  "slug": "waad_salim",
+  "title": "وَعْدُ سَليم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الوَعْد",
+  "moral": "الوَعْدُ دَينٌ، وَمَن وَعَدَ فَلْيَفِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ عَمُّ حَسَن يَسقي شَتلاتِهِ كُلَّ صَباح قَبلَ أَن يَذهَبَ إِلى السّوق.",
+   "caption": "كانَ عَمُّ حَسَن يَسقي شَتلاتِهِ كُلَّ صَباح قَبلَ أَن يَذهَبَ إِلى السّوق."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي يَومٍ قالَ لِسَليم: سَأُسافِرُ ثَلاثَةَ أَيّام، فَاسقِ الشَّتلاتَ عَنّي.",
+   "caption": "وَفي يَومٍ قالَ لِسَليم: سَأُسافِرُ ثَلاثَةَ أَيّام،\\Nفَاسقِ الشَّتلاتَ عَنّي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سَليم: أَوعِدُكَ يا عَمّي، سَأَسقيها كُلَّ يَوم.",
+   "caption": "قالَ سَليم: أَوعِدُكَ يا عَمّي،\\Nسَأَسقيها كُلَّ يَوم."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَسافَرَ عَمُّ حَسَن، وَبَقِيَتِ الشَّتلاتُ الصَّغيرَةُ في الحَوش.",
+   "caption": "وَسافَرَ عَمُّ حَسَن،\\Nوَبَقِيَتِ الشَّتلاتُ الصَّغيرَةُ في الحَوش."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ الأَوَّلِ سَقى سَليمٌ الشَّتلاتِ، وَعَدَّها واحِدَةً واحِدَة.",
+   "caption": "في الصَّباحِ الأَوَّلِ سَقى سَليمٌ الشَّتلاتِ،\\Nوَعَدَّها واحِدَةً واحِدَة."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ سَمِعَ طُبولًا في الشّارِع: مَهرَجانُ القَريَةِ بَدَأَ اليَوم.",
+   "caption": "ثُمَّ سَمِعَ طُبولًا في الشّارِع: مَهرَجانُ القَريَةِ بَدَأَ اليَوم."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَسِيَ سَليمٌ الشَّتلاتَ، وَرَكَضَ نَحوَ الطُّبول.",
+   "caption": "نَسِيَ سَليمٌ الشَّتلاتَ،\\Nوَرَكَضَ نَحوَ الطُّبول."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "لَعِبَ مَعَ الأَولادِ حَتّى انتَصَفَ النَّهار.",
+   "caption": "لَعِبَ مَعَ الأَولادِ حَتّى انتَصَفَ النَّهار."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ جاءَ المَساء، وَبَقِيَ سَليمٌ في المَهرَجان.",
+   "caption": "ثُمَّ جاءَ المَساء،\\Nوَبَقِيَ سَليمٌ في المَهرَجان."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ الثّاني تَذَكَّرَ، فَرَكَضَ إِلى الحَوش.",
+   "caption": "في الصَّباحِ الثّاني تَذَكَّرَ،\\Nفَرَكَضَ إِلى الحَوش."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَجَدَ الشَّتلاتِ قَد مالَتْ، وَوَرَقُها اصفَرَّ.",
+   "caption": "وَجَدَ الشَّتلاتِ قَد مالَتْ،\\Nوَوَرَقُها اصفَرَّ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سَليم: وَيحَ لي! أَنا وَعَدتُ عَمّي.",
+   "caption": "قالَ سَليم: وَيحَ لي!\\Nأَنا وَعَدتُ عَمّي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَرَّ سَليمٌ الدَّلوَ إِلى البِئرِ، وَمَلَأَهُ حَتّى حَدِّهِ.",
+   "caption": "جَرَّ سَليمٌ الدَّلوَ إِلى البِئرِ،\\Nوَمَلَأَهُ حَتّى حَدِّهِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَسَقى كُلَّ شَتلَةٍ بِماءٍ قَليل، كَما كانَ عَمُّهُ يَفعَل.",
+   "caption": "وَسَقى كُلَّ شَتلَةٍ بِماءٍ قَليل،\\Nكَما كانَ عَمُّهُ يَفعَل."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ جَلَسَ بِجانِبِهِنَّ يَنتَظِرُ أَن تَرتَفِعَ رُؤوسُها.",
+   "caption": "ثُمَّ جَلَسَ بِجانِبِهِنَّ يَنتَظِرُ أَن تَرتَفِعَ رُؤوسُها."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَتْ هُدَى وَقالَت: الشَّتلاتُ لا تَتَكَلَّم، لَكِنَّها تَشعُر.",
+   "caption": "جاءَتْ هُدَى وَقالَت: الشَّتلاتُ لا تَتَكَلَّم،\\Nلَكِنَّها تَشعُر."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في اليَومِ الثّالِثِ سَقاها قَبلَ الشُّروق، وَظَلَّ يَنتَظِر.",
+   "caption": "في اليَومِ الثّالِثِ سَقاها قَبلَ الشُّروق،\\Nوَظَلَّ يَنتَظِر."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عِندَ الغُروبِ رَأى وَرَقَةً صَغيرَةً قَدِ استَقامَت.",
+   "caption": "عِندَ الغُروبِ رَأى وَرَقَةً صَغيرَةً قَدِ استَقامَت."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صاحَ سَليم: قامَت! قامَت وَحْدَها!",
+   "caption": "صاحَ سَليم: قامَت!\\Nقامَت وَحْدَها!"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَجَعَ عَمُّ حَسَن مِن سَفَرِهِ عِندَ المَغرِب.",
+   "caption": "رَجَعَ عَمُّ حَسَن مِن سَفَرِهِ عِندَ المَغرِب."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقَفَ في الحَوشِ، وَنَظَرَ إِلى الشَّتلاتِ طَويلًا.",
+   "caption": "وَقَفَ في الحَوشِ،\\Nوَنَظَرَ إِلى الشَّتلاتِ طَويلًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَليم: تَأَخَّرتُ يَومًا يا عَمّي، وَهذا ذَنبي.",
+   "caption": "قالَ سَليم: تَأَخَّرتُ يَومًا يا عَمّي،\\Nوَهذا ذَنبي."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ حَسَن: الشَّتلاتُ عادَت، وَأَنتَ قُلتَ الحَقيقَة.",
+   "caption": "قالَ عَمُّ حَسَن: الشَّتلاتُ عادَت،\\Nوَأَنتَ قُلتَ الحَقيقَة."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ أَعطاهُ بَذرَةً صَغيرَةً وَقال: هذِهِ لَك.",
+   "caption": "ثُمَّ أَعطاهُ بَذرَةً صَغيرَةً وَقال: هذِهِ لَك."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "زَرَعَ سَليمٌ البَذرَةَ في أَصيصٍ قُربَ بابِهِ.",
+   "caption": "زَرَعَ سَليمٌ البَذرَةَ في أَصيصٍ قُربَ بابِهِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكَتَبَ عَلى الأَصيص: وَعدي أَمانَة.",
+   "caption": "وَكَتَبَ عَلى الأَصيص: وَعدي أَمانَة."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الوَعْدَ دَينٌ، وَمَن وَعَدَ فَلْيَفِ.",
+   "caption": "لِأَنَّ الوَعْدَ دَينٌ،\\Nوَمَن وَعَدَ فَلْيَفِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep24_s01.mp3",
+   "audio/ep24_s02.mp3",
+   "audio/ep24_s03.mp3",
+   "audio/ep24_s04.mp3",
+   "audio/ep24_s05.mp3",
+   "audio/ep24_s06.mp3",
+   "audio/ep24_s07.mp3",
+   "audio/ep24_s08.mp3",
+   "audio/ep24_s09.mp3",
+   "audio/ep24_s10.mp3",
+   "audio/ep24_s11.mp3",
+   "audio/ep24_s12.mp3",
+   "audio/ep24_s13.mp3",
+   "audio/ep24_s14.mp3",
+   "audio/ep24_s15.mp3",
+   "audio/ep24_s16.mp3",
+   "audio/ep24_s17.mp3",
+   "audio/ep24_s18.mp3",
+   "audio/ep24_s19.mp3",
+   "audio/ep24_s20.mp3",
+   "audio/ep24_s21.mp3",
+   "audio/ep24_s22.mp3",
+   "audio/ep24_s23.mp3",
+   "audio/ep24_s24.mp3",
+   "audio/ep24_s25.mp3",
+   "audio/ep24_s26.mp3",
+   "audio/ep24_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

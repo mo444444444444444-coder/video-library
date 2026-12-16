@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep19",
+  "slug": "bab_alilm",
+  "title": "بابُ العِلم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن حُبِّ العِلم",
+  "moral": "القَليلُ كُلَّ يَومٍ يَصيرُ كَثيرًا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ في القَريَةِ وَلَدٌ اسمُه سَليم، يُحِبُّ أَن يَعرِفَ كُلَّ شَيء.",
+   "caption": "كانَ في القَريَةِ وَلَدٌ اسمُه سَليم،\\Nيُحِبُّ أَن يَعرِفَ كُلَّ شَيء."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَانَ يَسأَلُ: لِماذا النَّخلَةُ طَويلَة؟ وَلِماذا النَّهرُ يَجري؟",
+   "caption": "كَانَ يَسأَلُ: لِماذا النَّخلَةُ طَويلَة؟\\Nوَلِماذا النَّهرُ يَجري؟"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَت أُمُّه: العِلمُ بابٌ، وَمِفتاحُه السُّؤال.",
+   "caption": "فَقالَت أُمُّه: العِلمُ بابٌ،\\Nوَمِفتاحُه السُّؤال."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَذَهَبَ سَليمٌ إِلى مُعَلِّمِ الكُتّاب، وَسَأَلَه عَنِ القَمَر.",
+   "caption": "فَذَهَبَ سَليمٌ إِلى مُعَلِّمِ الكُتّاب،\\Nوَسَأَلَه عَنِ القَمَر."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ المُعَلِّم: خُذ هَذَا الكِتاب، وَاقرَأ صَفحَةً كُلَّ يَوم.",
+   "caption": "فَقالَ المُعَلِّم: خُذ هَذَا الكِتاب،\\Nوَاقرَأ صَفحَةً كُلَّ يَوم."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفَتَحَ سَليمٌ الكِتاب، فَوَجَدَ حُروفًا كَثيرَة، وَتَعِبَ.",
+   "caption": "فَفَتَحَ سَليمٌ الكِتاب،\\Nفَوَجَدَ حُروفًا كَثيرَة، وَتَعِبَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ: هَذَا صَعب، أَنا لن أَقرَأَ كُلَّ هَذَا.",
+   "caption": "فَقالَ: هَذَا صَعب،\\Nأَنا لن أَقرَأَ كُلَّ هَذَا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَأى صَديقَه كَريمًا يَقرَأُ تَحتَ الشَّجَرَة.",
+   "caption": "فَرَأى صَديقَه كَريمًا يَقرَأُ تَحتَ الشَّجَرَة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: أَنا أَقرَأُ عَشرَ دَقائِق كُلَّ يَوم فَقَط.",
+   "caption": "فَقالَ كَريم: أَنا أَقرَأُ عَشرَ دَقائِق كُلَّ يَوم فَقَط."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: عَشرُ دَقائِق؟ هَذَا قَليل.",
+   "caption": "فَقالَ سَليم: عَشرُ دَقائِق؟\\Nهَذَا قَليل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: القَليلُ كُلَّ يَومٍ يَصيرُ كَثيرًا.",
+   "caption": "فَقالَ كَريم: القَليلُ كُلَّ يَومٍ يَصيرُ كَثيرًا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَلَسَ سَليمٌ مَعَه، وَقَرَأ عَشرَ دَقائِق.",
+   "caption": "فَجَلَسَ سَليمٌ مَعَه،\\Nوَقَرَأ عَشرَ دَقائِق."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَفي اليَومِ التّالي، قَرَأ عَشرًا أُخرى.",
+   "caption": "وَفي اليَومِ التّالي،\\Nقَرَأ عَشرًا أُخرى."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَبَعدَ أُسبوع، عَرَفَ سَليمٌ لِماذا يَتَغَيَّرُ وَجهُ القَمَر.",
+   "caption": "وَبَعدَ أُسبوع،\\Nعَرَفَ سَليمٌ لِماذا يَتَغَيَّرُ وَجهُ القَمَر."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ لِأُمِّه: القَمَرُ يُشبِهُ السِّراجَ الَّذي يَنقُصُ زَيتُه.",
+   "caption": "فَقالَ لِأُمِّه: القَمَرُ يُشبِهُ السِّراجَ الَّذي يَنقُصُ زَيتُه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَت أُمُّه، وَقالَت: صِرتَ تَعرِفُ أَكثَرَ مِنّي.",
+   "caption": "فَضَحِكَت أُمُّه،\\Nوَقالَت: صِرتَ تَعرِفُ أَكثَرَ مِنّي."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ جاءَ المُعَلِّمُ إِلى الكُتّاب، وَسَأَلَ التَّلاميذَ سُؤالًا.",
+   "caption": "ثُمَّ جاءَ المُعَلِّمُ إِلى الكُتّاب،\\Nوَسَأَلَ التَّلاميذَ سُؤالًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسَكَتَ الجَميع، وَرَفَعَ سَليمٌ يَدَه.",
+   "caption": "فَسَكَتَ الجَميع،\\Nوَرَفَعَ سَليمٌ يَدَه."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَأَجابَ بِهُدوء، وَكُلُّ التَّلاميذِ يَنظُرونَ إِلَيه.",
+   "caption": "فَأَجابَ بِهُدوء،\\Nوَكُلُّ التَّلاميذِ يَنظُرونَ إِلَيه."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ المُعَلِّم: أَحسَنتَ يا سَليم، مِن أَينَ عَلِمتَ؟",
+   "caption": "فَقالَ المُعَلِّم: أَحسَنتَ يا سَليم،\\Nمِن أَينَ عَلِمتَ؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: مِن عَشرِ دَقائِق كُلَّ يَوم.",
+   "caption": "فَقالَ سَليم: مِن عَشرِ دَقائِق كُلَّ يَوم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ المُعَلِّم: العِلمُ لا يَحتاجُ يَومًا كامِلًا، يَحتاجُ يَومًا صَغيرًا كُلَّ يَوم.",
+   "caption": "فَقالَ المُعَلِّم: العِلمُ لا يَحتاجُ يَومًا كامِلًا،\\Nيَحتاجُ يَومًا صَغيرًا كُلَّ يَوم."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي المَغرب، رَجَعَ سَليمٌ إِلى الشَّجَرَة مَعَ كَريم.",
+   "caption": "وَفي المَغرب،\\Nرَجَعَ سَليمٌ إِلى الشَّجَرَة مَعَ كَريم."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَوَجَدا وَلَدًا صَغيرًا يَحمِلُ كِتابًا كَبيرًا، لا يَستَطيعُ قِراءَتَه.",
+   "caption": "فَوَجَدا وَلَدًا صَغيرًا يَحمِلُ كِتابًا كَبيرًا،\\Nلا يَستَطيعُ قِراءَتَه."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: تَعالَ، نَقرَأُ مَعًا صَفحَةً كُلَّ يَوم.",
+   "caption": "فَقالَ سَليم: تَعالَ،\\Nنَقرَأُ مَعًا صَفحَةً كُلَّ يَوم."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجَلَسَ الثَّلاثَةُ تَحتَ الشَّجَرَة، وَالكِتابُ بَينَهُم.",
+   "caption": "فَجَلَسَ الثَّلاثَةُ تَحتَ الشَّجَرَة،\\Nوَالكِتابُ بَينَهُم."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمِن ذٰلِكَ اليَوم، صارَ في الحَيِّ حَلقَةٌ صَغيرَةٌ لِلعِلم.",
+   "caption": "فَمِن ذٰلِكَ اليَوم،\\Nصارَ في الحَيِّ حَلقَةٌ صَغيرَةٌ لِلعِلم."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep19_s01.mp3",
+   "audio/ep19_s02.mp3",
+   "audio/ep19_s03.mp3",
+   "audio/ep19_s04.mp3",
+   "audio/ep19_s05.mp3",
+   "audio/ep19_s06.mp3",
+   "audio/ep19_s07.mp3",
+   "audio/ep19_s08.mp3",
+   "audio/ep19_s09.mp3",
+   "audio/ep19_s10.mp3",
+   "audio/ep19_s11.mp3",
+   "audio/ep19_s12.mp3",
+   "audio/ep19_s13.mp3",
+   "audio/ep19_s14.mp3",
+   "audio/ep19_s15.mp3",
+   "audio/ep19_s16.mp3",
+   "audio/ep19_s17.mp3",
+   "audio/ep19_s18.mp3",
+   "audio/ep19_s19.mp3",
+   "audio/ep19_s20.mp3",
+   "audio/ep19_s21.mp3",
+   "audio/ep19_s22.mp3",
+   "audio/ep19_s23.mp3",
+   "audio/ep19_s24.mp3",
+   "audio/ep19_s25.mp3",
+   "audio/ep19_s26.mp3",
+   "audio/ep19_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep33",
+  "slug": "bayt_annaml_almuhaddam",
+  "title": "بَيتُ النَّملِ المُهدَّم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن احتِرام عَمَلِ غَيرِك",
+  "moral": "لا تَهدِم ما بَناهُ غَيرُك",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "day_light",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.67,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في فِناءِ البَيتِ، وَقَفَ سَليمٌ يُراقِبُ.",
+   "caption": "في فِناءِ البَيتِ،\\Nوَقَفَ سَليمٌ يُراقِبُ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.67,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَمامَ الجِدارِ بَيتٌ صَغيرٌ، مِن تُرابٍ وَحَصى.",
+   "caption": "أَمامَ الجِدارِ بَيتٌ صَغيرٌ،\\Nمِن تُرابٍ وَحَصى."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.87,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صُفوفُ النَّملِ تَدخُلُ وَتَخرُج، وَكُلُّ نَملَةٍ تَحمِلُ حَبَّةً.",
+   "caption": "صُفوفُ النَّملِ تَدخُلُ وَتَخرُج،\\Nوَكُلُّ نَملَةٍ تَحمِلُ حَبَّةً."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.69,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَفَعَ سَليمٌ قَدَمَهُ، وَضَرَبَ البَيتَ بِكَعبِه.",
+   "caption": "رَفَعَ سَليمٌ قَدَمَهُ،\\Nوَضَرَبَ البَيتَ بِكَعبِه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.78,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "تَناثَرَ التُّرابُ، وَتَفَرَّقَ النَّملُ في كُلِّ جِهَةً.",
+   "caption": "تَناثَرَ التُّرابُ،\\Nوَتَفَرَّقَ النَّملُ في كُلِّ جِهَةً."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.32,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَقَفَ عَمُّ رَشيدٍ عَلى البابِ، وَقالَ: ماذا فَعَلتَ؟",
+   "caption": "وَقَفَ عَمُّ رَشيدٍ عَلى البابِ،\\Nوَقالَ: ماذا فَعَلتَ؟"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.61,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ: هُوَ تُرابٌ فَقَط، وَأَبنيهِ في لَحظَةً.",
+   "caption": "قالَ سَليمٌ: هُوَ تُرابٌ فَقَط،\\Nوَأَبنيهِ في لَحظَةً."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ رَشيد: اُنظُر كَم حَبَّةً كانوا يَحمِلون.",
+   "caption": "قالَ عَمُّ رَشيد:\\Nاُنظُر كَم حَبَّةً كانوا يَحمِلون."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.22,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَخَذَهُ إِلى بَيتِه، وَأَراهُ سَقيفَةً بَناها بِيَدِه.",
+   "caption": "أَخَذَهُ إِلى بَيتِه،\\Nوَأَراهُ سَقيفَةً بَناها بِيَدِه."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.88,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: لَو جاءَ أَحَدٌ وَهَدَمَها، كَيفَ تَشعُر؟",
+   "caption": "قالَ: لَو جاءَ أَحَدٌ وَهَدَمَها،\\Nكَيفَ تَشعُر؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "نَظَرَ سَليمٌ إِلى الخَشَبِ، وَلَم يَجِد كَلامًا يَقولُه.",
+   "caption": "نَظَرَ سَليمٌ إِلى الخَشَبِ،\\Nوَلَم يَجِد كَلامًا يَقولُه."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.12,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَجَعَ إِلى الجِدارِ، فَوَجَدَ النَّملَ يَدورُ بِلا مَأوى.",
+   "caption": "رَجَعَ إِلى الجِدارِ،\\Nفَوَجَدَ النَّملَ يَدورُ بِلا مَأوى."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.88,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَمَعَ تُرابًا ناعِمًا، وَحَصى صَغيرًا مِن حَولِه.",
+   "caption": "جَمَعَ تُرابًا ناعِمًا،\\Nوَحَصى صَغيرًا مِن حَولِه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.67,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَنى البَيتَ بِرِفقٍ، حَجَرًا فَوقَ حَجَر.",
+   "caption": "بَنى البَيتَ بِرِفقٍ،\\Nحَجَرًا فَوقَ حَجَر."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.67,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "اِتَّسَخَت يَداهُ، وَلَم يَتَوَقَّف.",
+   "caption": "اِتَّسَخَت يَداهُ،\\Nوَلَم يَتَوَقَّف."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.67,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ وَرَقَةً ظَليلَةً فَوقَ بابِ البَيت.",
+   "caption": "وَضَعَ وَرَقَةً ظَليلَةً\\Nفَوقَ بابِ البَيت."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.67,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَقَفَ النَّملُ بَعيدًا، يُراقِبُ وَلا يَقرَب.",
+   "caption": "وَقَفَ النَّملُ بَعيدًا،\\Nيُراقِبُ وَلا يَقرَب."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.67,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عِندَ المَغرِبِ، دَخَلَت أَوَّلُ نَملَةٍ.",
+   "caption": "عِندَ المَغرِبِ،\\Nدَخَلَت أَوَّلُ نَملَةٍ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.67,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ رَجَعَتِ الصُّفوفُ، وَالحَبُّ يَدخُلُ مَعَها.",
+   "caption": "ثُمَّ رَجَعَتِ الصُّفوفُ،\\Nوَالحَبُّ يَدخُلُ مَعَها."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.1,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَ عَمُّ رَشيدٍ، وَوَقَفَ يَنظُرُ إِلى البَيتِ الجَديد.",
+   "caption": "جاءَ عَمُّ رَشيدٍ،\\Nوَوَقَفَ يَنظُرُ إِلى البَيتِ الجَديد."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ: بَنَيتَهُ في ساعَةً، وَهَدَمتَهُ في لَحظَةً.",
+   "caption": "قالَ: بَنَيتَهُ في ساعَةً،\\Nوَهَدَمتَهُ في لَحظَةً."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.95,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ سَليمٌ: لِأَنِّي عَرَفتُ قيمَتَهُ بَعدَ الهَدم.",
+   "caption": "قالَ سَليمٌ: لِأَنِّي عَرَفتُ قيمَتَهُ\\Nبَعدَ الهَدم."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.81,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في اللَّيلِ نَزَلَ مَطَرٌ خَفيفٌ، وَالنَّملُ في بَيتِه.",
+   "caption": "في اللَّيلِ نَزَلَ مَطَرٌ خَفيفٌ،\\Nوَالنَّملُ في بَيتِه."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.22,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ حَمَلَت نَملَةٌ حَبَّةً، وَتَرَكَتها عِندَ قَدَمِه.",
+   "caption": "في الصَّباحِ حَمَلَت نَملَةٌ حَبَّةً،\\Nوَتَرَكَتها عِندَ قَدَمِه."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.8,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "حَاطَ سَليمٌ البَيتَ بِحَصى، وَكَتَبَ عَلى لَوحٍ: لا تَهدِموهُ.",
+   "caption": "حَاطَ سَليمٌ البَيتَ بِحَصى،\\Nوَكَتَبَ عَلى لَوحٍ: لا تَهدِموهُ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.58,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عَمُّ رَشيد: العَمَلُ يُحتَرَمُ، وَلَو كانَ صَغيرًا.",
+   "caption": "قالَ عَمُّ رَشيد: العَمَلُ يُحتَرَمُ،\\Nوَلَو كانَ صَغيرًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.71,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ ما بَناهُ غَيرُكَ، لا تَهدِمهُ بِيَدِك.",
+   "caption": "لِأَنَّ ما بَناهُ غَيرُكَ،\\Nلا تَهدِمهُ بِيَدِك."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep33_s01.mp3",
+   "audio/ep33_s02.mp3",
+   "audio/ep33_s03.mp3",
+   "audio/ep33_s04.mp3",
+   "audio/ep33_s05.mp3",
+   "audio/ep33_s06.mp3",
+   "audio/ep33_s07.mp3",
+   "audio/ep33_s08.mp3",
+   "audio/ep33_s09.mp3",
+   "audio/ep33_s10.mp3",
+   "audio/ep33_s11.mp3",
+   "audio/ep33_s12.mp3",
+   "audio/ep33_s13.mp3",
+   "audio/ep33_s14.mp3",
+   "audio/ep33_s15.mp3",
+   "audio/ep33_s16.mp3",
+   "audio/ep33_s17.mp3",
+   "audio/ep33_s18.mp3",
+   "audio/ep33_s19.mp3",
+   "audio/ep33_s20.mp3",
+   "audio/ep33_s21.mp3",
+   "audio/ep33_s22.mp3",
+   "audio/ep33_s23.mp3",
+   "audio/ep33_s24.mp3",
+   "audio/ep33_s25.mp3",
+   "audio/ep33_s26.mp3",
+   "audio/ep33_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

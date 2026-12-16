@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep20",
+  "slug": "ajaruna_walmayh",
+  "title": "جارُنا وَالماء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن حُسنِ الجِوار",
+  "moral": "جارُكَ يَشرَبُ مِن نَفسِ الماء",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في آخِرِ القَريَة، طاحونَةٌ قَديمَة تَقِفُ عَلى النَّهر.",
+   "caption": "في آخِرِ القَريَة،\\Nطاحونَةٌ قَديمَة تَقِفُ عَلى النَّهر."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَإِلى جانِبِها عَجَلَةٌ كَبيرَة، تَدورُ مَعَ الماءِ كُلَّ نَهار.",
+   "caption": "وَإِلى جانِبِها عَجَلَةٌ كَبيرَة،\\Nتَدورُ مَعَ الماءِ كُلَّ نَهار."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليمٌ لِأُمِّه: كَيفَ يَصعَدُ الماءُ إِلى الحَقل بِلا كَهرَباء؟",
+   "caption": "فَقالَ سَليمٌ لِأُمِّه: كَيفَ يَصعَدُ الماءُ إِلى الحَقل بِلا كَهرَباء؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت أُمُّه: اِذهَب إِلى الطّاحون، وَسَل عَمَّك عيسى.",
+   "caption": "فَقالَت أُمُّه: اِذهَب إِلى الطّاحون،\\Nوَسَل عَمَّك عيسى."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَجَدَ سَليمٌ العَجَلَةَ واقِفَة، وَالماءُ لا يَدخُلُ إِلَيها.",
+   "caption": "فَوَجَدَ سَليمٌ العَجَلَةَ واقِفَة،\\Nوَالماءُ لا يَدخُلُ إِلَيها."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: العَجَلَةُ خَرِبَت!",
+   "caption": "فَقالَ: العَجَلَةُ خَرِبَت!"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ عَمُّ عيسى: لَيسَ خَرابًا، هُناكَ شَيءٌ يَحبِسُ الماء.",
+   "caption": "فَقالَ عَمُّ عيسى: لَيسَ خَرابًا،\\Nهُناكَ شَيءٌ يَحبِسُ الماء."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَزَلَ سَليمٌ إِلى الشَّاطِئ، وَنَظَرَ بَينَ الأَخشاب.",
+   "caption": "فَنَزَلَ سَليمٌ إِلى الشَّاطِئ،\\Nوَنَظَرَ بَينَ الأَخشاب."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَجَدَ غُصنًا كَبيرًا عالِقًا بَينَ الشَّرَفَتين.",
+   "caption": "فَوَجَدَ غُصنًا كَبيرًا عالِقًا بَينَ الشَّرَفَتين."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: هَذَا الغُصنُ هُوَ السَّبَب.",
+   "caption": "فَقالَ: هَذَا الغُصنُ هُوَ السَّبَب."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَذَبَ الغُصنَ بِيَدَيه، لَكِنَّه كانَ ثَقيلًا.",
+   "caption": "فَجَذَبَ الغُصنَ بِيَدَيه،\\Nلَكِنَّه كانَ ثَقيلًا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ عَمُّ عيسى: خُذ مِن هُنا، وَأَنا مِن هُناك.",
+   "caption": "فَقالَ عَمُّ عيسى: خُذ مِن هُنا،\\Nوَأَنا مِن هُناك."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَذَبا الغُصنَ مَعًا، فَخَرَجَ مِن الماء.",
+   "caption": "فَجَذَبا الغُصنَ مَعًا،\\Nفَخَرَجَ مِن الماء."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَعادَ الماءُ يَجري، وَدارَتِ العَجَلَةُ بِهُدوء.",
+   "caption": "فَعادَ الماءُ يَجري،\\Nوَدارَتِ العَجَلَةُ بِهُدوء."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَصَعِدَ الماءُ في الأَخاديدِ إِلى الحَقل.",
+   "caption": "فَصَعِدَ الماءُ في الأَخاديدِ إِلى الحَقل."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: الماءُ يَدفَعُ العَجَلَة، وَالعَجَلَةُ تَرفَعُ الماء.",
+   "caption": "فَقالَ سَليم: الماءُ يَدفَعُ العَجَلَة،\\Nوَالعَجَلَةُ تَرفَعُ الماء."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ عَمُّ عيسى: نَعَم، وَلا تَحتاجُ إِلا قَلبًا يَنظُر.",
+   "caption": "فَقالَ عَمُّ عيسى: نَعَم،\\Nوَلا تَحتاجُ إِلا قَلبًا يَنظُر."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ مَشَيا عَلى طَريقِ التَّلَّةِ إِلى الحَقل.",
+   "caption": "ثُمَّ مَشَيا عَلى طَريقِ التَّلَّةِ إِلى الحَقل."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرَأَيا الماءَ يَصِلُ إِلى كُلِّ خَطٍّ مِنَ الزَّرع.",
+   "caption": "فَرَأَيا الماءَ يَصِلُ إِلى كُلِّ خَطٍّ مِنَ الزَّرع."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ عَمُّ عيسى: وَالجارُ الَّذي يَنظُر، يُنقِذُ حَقلَ الجَميع.",
+   "caption": "فَقالَ عَمُّ عيسى: وَالجارُ الَّذي يَنظُر،\\Nيُنقِذُ حَقلَ الجَميع."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَجَدا الجارَ الكَبيرَ يَنتَظِرُ الماءَ عَلى بابِ حَقلِه.",
+   "caption": "فَوَجَدا الجارَ الكَبيرَ يَنتَظِرُ الماءَ عَلى بابِ حَقلِه."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ الجارُ: جاءَ الماء! كُنتُ خائِفًا عَلَيه.",
+   "caption": "فَقالَ الجارُ: جاءَ الماء!\\Nكُنتُ خائِفًا عَلَيه."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: جاءَ بَعدَ غُصنٍ صَغير.",
+   "caption": "فَقالَ سَليم: جاءَ بَعدَ غُصنٍ صَغير."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَ الجارُ، وَقالَ: الغُصنُ الصَّغيرُ يُوقِفُ عَجَلَةً كَبيرَة.",
+   "caption": "فَضَحِكَ الجارُ،\\Nوَقالَ: الغُصنُ الصَّغيرُ يُوقِفُ عَجَلَةً كَبيرَة."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَفي المَغرب، رَجَعَ سَليمٌ إِلى الطّاحونَةِ مَعَ عَمِّه.",
+   "caption": "وَفي المَغرب،\\Nرَجَعَ سَليمٌ إِلى الطّاحونَةِ مَعَ عَمِّه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَوَضَعا شَبَكَةً صَغيرَة أَمامَ الماءِ لِتَحبِسَ الأَغصان.",
+   "caption": "فَوَضَعا شَبَكَةً صَغيرَة أَمامَ الماءِ لِتَحبِسَ الأَغصان."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمِن ذٰلِكَ اليَوم، دارَتِ العَجَلَةُ كُلَّ يَوم، وَلَم يَتَوَقَّفِ الحَقل.",
+   "caption": "فَمِن ذٰلِكَ اليَوم، دارَتِ العَجَلَةُ كُلَّ يَوم،\\Nوَلَم يَتَوَقَّفِ الحَقل."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep20_s01.mp3",
+   "audio/ep20_s02.mp3",
+   "audio/ep20_s03.mp3",
+   "audio/ep20_s04.mp3",
+   "audio/ep20_s05.mp3",
+   "audio/ep20_s06.mp3",
+   "audio/ep20_s07.mp3",
+   "audio/ep20_s08.mp3",
+   "audio/ep20_s09.mp3",
+   "audio/ep20_s10.mp3",
+   "audio/ep20_s11.mp3",
+   "audio/ep20_s12.mp3",
+   "audio/ep20_s13.mp3",
+   "audio/ep20_s14.mp3",
+   "audio/ep20_s15.mp3",
+   "audio/ep20_s16.mp3",
+   "audio/ep20_s17.mp3",
+   "audio/ep20_s18.mp3",
+   "audio/ep20_s19.mp3",
+   "audio/ep20_s20.mp3",
+   "audio/ep20_s21.mp3",
+   "audio/ep20_s22.mp3",
+   "audio/ep20_s23.mp3",
+   "audio/ep20_s24.mp3",
+   "audio/ep20_s25.mp3",
+   "audio/ep20_s26.mp3",
+   "audio/ep20_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

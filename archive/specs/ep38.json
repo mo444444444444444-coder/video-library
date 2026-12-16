@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep38",
+  "slug": "alzill_alladhi_sanahnah",
+  "title": "الظِّلُّ الَّذي صَنَعناه",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَمَلِ مَعًا",
+  "moral": "العَمَلُ الصَّغيرُ مَعًا يَصْنَعُ ظِلًّا كَبيرًا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "شَمْسٌ حارَّةٌ في وَسَطِ النَّهارِ فَوقَ الحَيِّ.",
+   "caption": "شَمْسٌ حارَّةٌ في وَسَطِ\\Nالنَّهارِ فَوقَ الحَيِّ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "النّاسُ يَمْشونَ في الطَّريقِ وَيَتَعَبونَ مِنَ الحَرارَةِ.",
+   "caption": "النّاسُ يَمْشونَ في الطَّريقِ\\Nوَيَتَعَبونَ مِنَ الحَرارَةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "امْرَأَةٌ تَحمِلُ طِفلًا صَغيرًا في الشَّمسِ.",
+   "caption": "امْرَأَةٌ تَحمِلُ طِفلًا\\Nصَغيرًا في الشَّمسِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "عَجوزٌ يَجْلِسُ عَلى الأَرْضِ وَيَمْسَحُ العَرَقَ.",
+   "caption": "عَجوزٌ يَجْلِسُ عَلى\\Nالأَرْضِ وَيَمْسَحُ العَرَقَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ ياسِرٌ: الطَّريقُ كُلُّهُ شَمسٌ، وَلا ظِلَّ فيهِ.",
+   "caption": "قالَ ياسِرٌ: الطَّريقُ كُلُّهُ شَمسٌ،\\Nوَلا ظِلَّ فيهِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.0,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ صَديقُهُ هُمامٌ: لَو كانَ هُنا ظِلٌّ نَجْلِسُ فيهِ.",
+   "caption": "قالَ صَديقُهُ هُمامٌ:\\Nلَو كانَ هُنا ظِلٌّ نَجْلِسُ فيهِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ذَهَبَ الوَلَدانِ إِلى النَّجّارِ في آخِرِ الطَّريقِ.",
+   "caption": "ذَهَبَ الوَلَدانِ إِلى\\Nالنَّجّارِ في آخِرِ الطَّريقِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.583,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ النَّجّارُ: خُذا عَمودَينِ خَشَبِيَّينِ، وَشُدّا بِهِما.",
+   "caption": "قالَ النَّجّارُ:\\Nخُذا عَمودَينِ خَشَبِيَّينِ، وَشُدّا بِهِما."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَعْطَتْهُما أُمُّ الطِّفْلِ قُماشًا قَديمًا.",
+   "caption": "أَعْطَتْهُما أُمُّ الطِّفْلِ\\Nقُماشًا قَديمًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "شَدَّ الوَلَدانِ القُماشَ بَينَ الحائِطَينِ بِالعَمودَينِ.",
+   "caption": "شَدَّ الوَلَدانِ القُماشَ بَينَ\\Nالحائِطَينِ بِالعَمودَينِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَاِمْتَدَّ الظِّلُّ عَلى الطَّريقِ مِن هُنا إِلى هُناكَ.",
+   "caption": "فَاِمْتَدَّ الظِّلُّ عَلى الطَّريقِ\\Nمِن هُنا إِلى هُناكَ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَ العَجوزُ وَجَلَسَ في الظِّلِّ وَارْتاحَ.",
+   "caption": "جاءَ العَجوزُ وَجَلَسَ في\\Nالظِّلِّ وَارْتاحَ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَجَلَسَتِ الأُمُّ وَطِفلُها تَحْتَ القُماشِ.",
+   "caption": "وَجَلَسَتِ الأُمُّ وَطِفلُها\\Nتَحْتَ القُماشِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "تَوَقَّفَ النّاسُ لِيَشْرَبوا الماءَ في الظِّلِّ.",
+   "caption": "تَوَقَّفَ النّاسُ لِيَشْرَبوا\\Nالماءَ في الظِّلِّ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَجاءَ أَطفالٌ كَثيرونَ وَلَعِبوا في الظِّلِّ.",
+   "caption": "وَجاءَ أَطفالٌ كَثيرونَ\\Nوَلَعِبوا في الظِّلِّ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ رَجُلٌ: مَن صَنَعَ هَذَا الظِّلَّ؟",
+   "caption": "قالَ رَجُلٌ:\\Nمَن صَنَعَ هَذَا الظِّلَّ؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ النّاسُ: وَلَدانِ صَغيرانِ مِنَ الحَيِّ.",
+   "caption": "قالَ النّاسُ:\\Nوَلَدانِ صَغيرانِ مِنَ الحَيِّ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.917,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِبْتَسَمَ النَّجّارُ وَقالَ: العَمَلُ يَبْدو صَغيرًا.",
+   "caption": "اِبْتَسَمَ النَّجّارُ وَقالَ:\\Nالعَمَلُ يَبْدو صَغيرًا."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "هَبَّتِ الرِّيحُ فَحَرَّكَتِ القُماشَ قَليلًا.",
+   "caption": "هَبَّتِ الرِّيحُ فَحَرَّكَتِ\\Nالقُماشَ قَليلًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ مالَتِ الشَّمسُ، فَكَبُرَ الظِّلُّ عَلى الطَّريقِ.",
+   "caption": "ثُمَّ مالَتِ الشَّمسُ،\\Nفَكَبُرَ الظِّلُّ عَلى الطَّريقِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ ياسِرٌ: الظِّلُّ صارَ لِلْجَميعِ.",
+   "caption": "قالَ ياسِرٌ:\\Nالظِّلُّ صارَ لِلْجَميعِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ هُمامٌ: لِأَنّا شَدَدْناهُ مَعًا يا ياسِر.",
+   "caption": "قالَ هُمامٌ:\\Nلِأَنّا شَدَدْناهُ مَعًا يا ياسِر."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَعِبَ الأَطفالُ في الظِّلِّ حَتّى العَصْرِ.",
+   "caption": "لَعِبَ الأَطفالُ في الظِّلِّ\\Nحَتّى العَصْرِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.708,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ النَّجّارُ: كُلُّ يَدٍ صَغيرَةٍ تُكْمِلُ العَمَلَ.",
+   "caption": "قالَ النَّجّارُ:\\Nكُلُّ يَدٍ صَغيرَةٍ تُكْمِلُ العَمَلَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "شَكَرَتْهُمُ الأُمُّ وَطِفلُها نائِمٌ في الظِّلِّ.",
+   "caption": "شَكَرَتْهُمُ الأُمُّ وَطِفلُها\\Nنائِمٌ في الظِّلِّ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ، وَالقُماشُ ما زالَ فَوقَ الطَّريقِ.",
+   "caption": "غَرَبَتِ الشَّمسُ،\\Nوَالقُماشُ ما زالَ فَوقَ الطَّريقِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ العَمَلَ الصَّغيرَ مَعًا يَصْنَعُ ظِلًّا كَبيرًا.",
+   "caption": "لِأَنَّ العَمَلَ الصَّغيرَ مَعًا\\Nيَصْنَعُ ظِلًّا كَبيرًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep38_s01.mp3",
+   "audio/ep38_s02.mp3",
+   "audio/ep38_s03.mp3",
+   "audio/ep38_s04.mp3",
+   "audio/ep38_s05.mp3",
+   "audio/ep38_s06.mp3",
+   "audio/ep38_s07.mp3",
+   "audio/ep38_s08.mp3",
+   "audio/ep38_s09.mp3",
+   "audio/ep38_s10.mp3",
+   "audio/ep38_s11.mp3",
+   "audio/ep38_s12.mp3",
+   "audio/ep38_s13.mp3",
+   "audio/ep38_s14.mp3",
+   "audio/ep38_s15.mp3",
+   "audio/ep38_s16.mp3",
+   "audio/ep38_s17.mp3",
+   "audio/ep38_s18.mp3",
+   "audio/ep38_s19.mp3",
+   "audio/ep38_s20.mp3",
+   "audio/ep38_s21.mp3",
+   "audio/ep38_s22.mp3",
+   "audio/ep38_s23.mp3",
+   "audio/ep38_s24.mp3",
+   "audio/ep38_s25.mp3",
+   "audio/ep38_s26.mp3",
+   "audio/ep38_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  190,
+  240
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep18",
+  "slug": "qidr_alsabr",
+  "title": "قِدرُ الصَّبر",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الإِتقان",
+  "moral": "الإِتقانُ صَبرٌ وَيَد",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كانَ سَليمٌ يَجلِسُ في وَرشَةِ عَمِّه الفَخّار كُلَّ عَصر.",
+   "caption": "كانَ سَليمٌ يَجلِسُ في وَرشَةِ عَمِّه الفَخّار كُلَّ عَصر."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: يا عَمّي، أُريدُ أَن أَصنَعَ قِدرًا بِيَدي.",
+   "caption": "فَقالَ: يا عَمّي،\\Nأُريدُ أَن أَصنَعَ قِدرًا بِيَدي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ العَمُّ: الطّينُ يَحتاجُ صَبرًا قَبلَ اليَد.",
+   "caption": "فَقالَ العَمُّ: الطّينُ يَحتاجُ صَبرًا قَبلَ اليَد."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَوَضَعَ العَمُّ الطّينَ في الماء، وَتَرَكَه ساعَة.",
+   "caption": "فَوَضَعَ العَمُّ الطّينَ في الماء،\\Nوَتَرَكَه ساعَة."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: هَذَا وَقتٌ طَويل، أَنا أَستَطيعُ الآن.",
+   "caption": "فَقالَ سَليم: هَذَا وَقتٌ طَويل،\\Nأَنا أَستَطيعُ الآن."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَخَذَ الطّينَ سَريعًا، وَبَدَأَ يَضرِبُه بِيَدِه.",
+   "caption": "فَأَخَذَ الطّينَ سَريعًا،\\Nوَبَدَأَ يَضرِبُه بِيَدِه."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَشَقَّقَ الطّينُ مِن كُلِّ جِهَة.",
+   "caption": "فَتَشَقَّقَ الطّينُ مِن كُلِّ جِهَة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ العَمُّ: الطّينُ الغَضُّ لا يَحفَظُ الشَّكل.",
+   "caption": "فَقالَ العَمُّ: الطّينُ الغَضُّ لا يَحفَظُ الشَّكل."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَزِنَ سَليمٌ، وَجَلَسَ عَلى المَقعَدِ الصَّغير.",
+   "caption": "فَحَزِنَ سَليمٌ،\\Nوَجَلَسَ عَلى المَقعَدِ الصَّغير."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ العَمُّ: لا تَحزَن، اِبدَأ مِن جَديد، وَلٰكِن بِهُدوء.",
+   "caption": "فَقالَ العَمُّ: لا تَحزَن،\\Nاِبدَأ مِن جَديد، وَلٰكِن بِهُدوء."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَعادَ سَليمٌ إِلى الماء، وَانتَظَرَ حَتّى يَلينَ الطّين.",
+   "caption": "فَعادَ سَليمٌ إِلى الماء،\\Nوَانتَظَرَ حَتّى يَلينَ الطّين."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ لَفَّ الطّينَ بَينَ يَدَيهِ، دائِرَةً دائِرَة.",
+   "caption": "ثُمَّ لَفَّ الطّينَ بَينَ يَدَيهِ،\\Nدائِرَةً دائِرَة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ العَمُّ: أَصابِعُك هادِئَة الآن.",
+   "caption": "فَقالَ العَمُّ: أَصابِعُك هادِئَة الآن."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَفَعَ سَليمٌ القِدرَ إِلى الشَّمسِ لِيَجِفّ.",
+   "caption": "فَرَفَعَ سَليمٌ القِدرَ إِلى الشَّمسِ لِيَجِفّ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَ طِفلٌ صَغير، وَلَمَسَ القِدرَ بِيَدِه.",
+   "caption": "فَجاءَ طِفلٌ صَغير،\\Nوَلَمَسَ القِدرَ بِيَدِه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسَقَطَ القِدرُ عَلى الأَرض، وَانكَسَرَ.",
+   "caption": "فَسَقَطَ القِدرُ عَلى الأَرض،\\Nوَانكَسَرَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبَكى سَليمٌ، وَقالَ: تَعِبتُ كَثيرًا.",
+   "caption": "فَبَكى سَليمٌ،\\Nوَقالَ: تَعِبتُ كَثيرًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ العَمُّ: الَّذي يَصنَعُ بِيَدِه، يَصنَعُ مَرَّةً ثانِيَة.",
+   "caption": "فَقالَ العَمُّ: الَّذي يَصنَعُ بِيَدِه،\\Nيَصنَعُ مَرَّةً ثانِيَة."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبَنى سَليمٌ قِدرًا ثالِثًا، أَهدَأَ مِنَ الأَوَّل.",
+   "caption": "فَبَنى سَليمٌ قِدرًا ثالِثًا،\\Nأَهدَأَ مِنَ الأَوَّل."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ وَضَعَهُ في النّارِ مَعَ قِدَرِ العَمّ.",
+   "caption": "ثُمَّ وَضَعَهُ في النّارِ مَعَ قِدَرِ العَمّ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَفي الصَّباح، فَتَحَ العَمُّ الفُرنَ بِهُدوء.",
+   "caption": "وَفي الصَّباح،\\Nفَتَحَ العَمُّ الفُرنَ بِهُدوء."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَخَرَجَ القِدرُ سَليمًا، لَونُه أَحمَرُ جَميل.",
+   "caption": "فَخَرَجَ القِدرُ سَليمًا،\\Nلَونُه أَحمَرُ جَميل."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ العَمُّ: هَذَا قِدرُك، وَهُوَ يَصلُحُ لِلعَشاء.",
+   "caption": "فَقالَ العَمُّ: هَذَا قِدرُك،\\Nوَهُوَ يَصلُحُ لِلعَشاء."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: أَوَّلُ قِدرٍ كَسَرتُه، وَالثّاني سَقَطَ.",
+   "caption": "فَقالَ سَليم: أَوَّلُ قِدرٍ كَسَرتُه،\\Nوَالثّاني سَقَطَ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ العَمُّ: وَالثّالِثُ عَلَّمَك الصَّبر.",
+   "caption": "فَقالَ العَمُّ: وَالثّالِثُ عَلَّمَك الصَّبر."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَحَمَلَ سَليمٌ القِدرَ إِلى بَيتِه، وَمَلأَهُ عَسَلًا.",
+   "caption": "فَحَمَلَ سَليمٌ القِدرَ إِلى بَيتِه،\\Nوَمَلأَهُ عَسَلًا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَمِن يَومِها، صارَ سَليمٌ يَصنَعُ بِهُدوء، وَيَنتَظِرُ بِصَبر.",
+   "caption": "وَمِن يَومِها، صارَ سَليمٌ يَصنَعُ بِهُدوء،\\Nوَيَنتَظِرُ بِصَبر."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep18_s01.mp3",
+   "audio/ep18_s02.mp3",
+   "audio/ep18_s03.mp3",
+   "audio/ep18_s04.mp3",
+   "audio/ep18_s05.mp3",
+   "audio/ep18_s06.mp3",
+   "audio/ep18_s07.mp3",
+   "audio/ep18_s08.mp3",
+   "audio/ep18_s09.mp3",
+   "audio/ep18_s10.mp3",
+   "audio/ep18_s11.mp3",
+   "audio/ep18_s12.mp3",
+   "audio/ep18_s13.mp3",
+   "audio/ep18_s14.mp3",
+   "audio/ep18_s15.mp3",
+   "audio/ep18_s16.mp3",
+   "audio/ep18_s17.mp3",
+   "audio/ep18_s18.mp3",
+   "audio/ep18_s19.mp3",
+   "audio/ep18_s20.mp3",
+   "audio/ep18_s21.mp3",
+   "audio/ep18_s22.mp3",
+   "audio/ep18_s23.mp3",
+   "audio/ep18_s24.mp3",
+   "audio/ep18_s25.mp3",
+   "audio/ep18_s26.mp3",
+   "audio/ep18_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

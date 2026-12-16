@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep37",
+  "slug": "khubz_liljami",
+  "title": "خُبزٌ لِلجَميع",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَطاءِ في يَومٍ صَعبٍ",
+  "moral": "مَن قَسَمَ خُبزَهُ، كَثُرَ خَيرُهُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.625,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في حَيٍّ قَديمٍ، هَبَّتِ الرِّيحُ وَحَمَلَتِ الغُبارَ.",
+   "caption": "في حَيٍّ قَديمٍ،\\Nهَبَّتِ الرِّيحُ وَحَمَلَتِ الغُبارَ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عادِلٌ وَلَدٌ صَغيرٌ يُساعِدُ أُمَّهُ في الفُرنِ.",
+   "caption": "عادِلٌ وَلَدٌ صَغيرٌ يُساعِدُ\\Nأُمَّهُ في الفُرنِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.625,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الفُرنِ عَيشٌ قَليلٌ، وَالطَّحينُ لَمْ يَصِلْ بَعدُ.",
+   "caption": "في الفُرنِ عَيشٌ قَليلٌ،\\Nوَالطَّحينُ لَمْ يَصِلْ بَعدُ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.583,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّ عادِلٍ: الطَّريقُ مُغلَقٌ، وَالقافِلَةُ لَمْ تَأْتِ.",
+   "caption": "قالَت أُمُّ عادِلٍ: الطَّريقُ مُغلَقٌ،\\Nوَالقافِلَةُ لَمْ تَأْتِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.917,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ عَمُّ رَشيدٍ وَقالَ: الطَّحينُ لَنْ يَصِلَ اليَومَ.",
+   "caption": "جاءَ عَمُّ رَشيدٍ وَقالَ:\\Nالطَّحينُ لَنْ يَصِلَ اليَومَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.167,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَوَقَفَ النّاسُ أَمامَ الفُرنِ، وَبَينَهُم أَطفالٌ صِغارٌ.",
+   "caption": "وَوَقَفَ النّاسُ أَمامَ الفُرنِ،\\Nوَبَينَهُم أَطفالٌ صِغارٌ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: عِندَنا عَيشٌ لِهذا اليَومِ فَقَط.",
+   "caption": "قالَ عادِلٌ:\\Nعِندَنا عَيشٌ لِهذا اليَومِ فَقَط."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: وَهَذَا العَيشُ طَعامُنا أَيضًا.",
+   "caption": "قالَت أُمُّهُ:\\Nوَهَذَا العَيشُ طَعامُنا أَيضًا."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نَظَرَ عادِلٌ إِلى الأَطفالِ الواقِفينَ في الطَّريقِ.",
+   "caption": "نَظَرَ عادِلٌ إِلى الأَطفالِ\\Nالواقِفينَ في الطَّريقِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "طِفلٌ صَغيرٌ يَقِفُ بِصَمتٍ أَمامَ بابِ الفُرنِ.",
+   "caption": "طِفلٌ صَغيرٌ يَقِفُ\\Nبِصَمتٍ أَمامَ بابِ الفُرنِ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.542,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ لِأُمِّهِ: نُعطيهِمْ نِصفَ ما عِندَنا؟",
+   "caption": "قالَ عادِلٌ لِأُمِّهِ:\\Nنُعطيهِمْ نِصفَ ما عِندَنا؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.875,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَت أُمُّهُ قَليلًا، ثُمَّ نَظَرَت إِلى عادِلٍ.",
+   "caption": "سَكَتَت أُمُّهُ قَليلًا،\\Nثُمَّ نَظَرَت إِلى عادِلٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "نِصفُ الخُبزِ يُشبِعُ أَطفالَ الحَيِّ اليَومَ.",
+   "caption": "نِصفُ الخُبزِ يُشبِعُ\\Nأَطفالَ الحَيِّ اليَومَ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قَطَعَ عادِلٌ الخُبزَ وَقَسَّمَهُ عَلى الأَطفالِ.",
+   "caption": "قَطَعَ عادِلٌ الخُبزَ\\Nوَقَسَّمَهُ عَلى الأَطفالِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أَخَذَ الأَطفالُ الخُبزَ وَفَرِحوا بِهِ.",
+   "caption": "أَخَذَ الأَطفالُ الخُبزَ\\Nوَفَرِحوا بِهِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.875,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَأى عَمُّ رَشيدٍ ذَلِكَ فَقالَ: أَحسَنتَ يا عادِل.",
+   "caption": "رَأى عَمُّ رَشيدٍ ذَلِكَ فَقالَ:\\Nأَحسَنتَ يا عادِل."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ هَدَأَتِ الرِّيحُ، وَنَزَلَ الغُبارُ عَنِ الطَّريقِ.",
+   "caption": "ثُمَّ هَدَأَتِ الرِّيحُ،\\Nوَنَزَلَ الغُبارُ عَنِ الطَّريقِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.792,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَمِن بَعيدٍ جاءَ صَوتُ أَجراسٍ: القافِلَةُ وَصَلَت!",
+   "caption": "وَمِن بَعيدٍ جاءَ صَوتُ أَجراسٍ:\\Nالقافِلَةُ وَصَلَت!"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "القافِلَةُ مُحَمَّلَةٌ بِأَكياسِ الطَّحينِ الكَبيرَةِ.",
+   "caption": "القافِلَةُ مُحَمَّلَةٌ بِأَكياسِ\\Nالطَّحينِ الكَبيرَةِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.583,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ساعَدَ النّاسُ في تَفريغِ الأَكياسِ واحِدًا واحِدًا.",
+   "caption": "ساعَدَ النّاسُ في تَفريغِ\\Nالأَكياسِ واحِدًا واحِدًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.833,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ رَشيدٍ: مَن أَعطى اليَومَ، أُعطِيَ غَدًا.",
+   "caption": "قالَ عَمُّ رَشيدٍ:\\Nمَن أَعطى اليَومَ، أُعطِيَ غَدًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عادَتِ الأَفرانُ إِلى العَمَلِ مِن جَديدٍ.",
+   "caption": "عادَتِ الأَفرانُ إِلى\\Nالعَمَلِ مِن جَديدٍ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رائِحَةُ الخُبزِ مَلَأَتِ الحَيَّ كُلَّهُ.",
+   "caption": "رائِحَةُ الخُبزِ مَلَأَتِ\\Nالحَيَّ كُلَّهُ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أَعطَت أُمُّ عادِلٍ عادِلًا رَغيفًا ساخِنًا.",
+   "caption": "أَعطَت أُمُّ عادِلٍ عادِلًا\\Nرَغيفًا ساخِنًا."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَأَعطى عادِلٌ الرَّغيفَ لِلطِّفلِ الصَّغيرِ.",
+   "caption": "وَأَعطى عادِلٌ الرَّغيفَ\\Nلِلطِّفلِ الصَّغيرِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.583,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ، وَالنّاسُ يَأْكُلونَ مَعًا في الطَّريقِ.",
+   "caption": "غَرَبَتِ الشَّمسُ،\\Nوَالنّاسُ يَأْكُلونَ مَعًا في الطَّريقِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ مَن قَسَمَ خُبزَهُ، كَثُرَ خَيرُهُ.",
+   "caption": "لِأَنَّ مَن قَسَمَ خُبزَهُ،\\Nكَثُرَ خَيرُهُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep37_s01.mp3",
+   "audio/ep37_s02.mp3",
+   "audio/ep37_s03.mp3",
+   "audio/ep37_s04.mp3",
+   "audio/ep37_s05.mp3",
+   "audio/ep37_s06.mp3",
+   "audio/ep37_s07.mp3",
+   "audio/ep37_s08.mp3",
+   "audio/ep37_s09.mp3",
+   "audio/ep37_s10.mp3",
+   "audio/ep37_s11.mp3",
+   "audio/ep37_s12.mp3",
+   "audio/ep37_s13.mp3",
+   "audio/ep37_s14.mp3",
+   "audio/ep37_s15.mp3",
+   "audio/ep37_s16.mp3",
+   "audio/ep37_s17.mp3",
+   "audio/ep37_s18.mp3",
+   "audio/ep37_s19.mp3",
+   "audio/ep37_s20.mp3",
+   "audio/ep37_s21.mp3",
+   "audio/ep37_s22.mp3",
+   "audio/ep37_s23.mp3",
+   "audio/ep37_s24.mp3",
+   "audio/ep37_s25.mp3",
+   "audio/ep37_s26.mp3",
+   "audio/ep37_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

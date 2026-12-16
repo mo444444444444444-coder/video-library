@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep35",
+  "slug": "sadiq_almatar",
+  "title": "صَديقُ المَطَر",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصَّديقِ الحَقيقيّ",
+  "moral": "الصَّديقُ الحَقيقيُّ يُعرَفُ وَقتَ الشِّدَّة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "rain_grey",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.45,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَحابٌ ثَقيلٌ يَتَجَمَّعُ فَوقَ الحَيِّ.",
+   "caption": "سَحابٌ ثَقيلٌ\\Nيَتَجَمَّعُ فَوقَ الحَيِّ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.76,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّ سَليمٍ: يا سَليم، المَطَرُ قادِمٌ قَبلَ الظُّهر.",
+   "caption": "قالَت أُمُّ سَليمٍ: يا سَليم،\\Nالمَطَرُ قادِمٌ قَبلَ الظُّهر."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.05,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَلى السَّطحِ كيسُ دَقيقٍ، وَلَو نَزَلَ المَطَرُ عَلَيهِ فَسَدَ.",
+   "caption": "عَلى السَّطحِ كيسُ دَقيقٍ،\\Nوَلَو نَزَلَ المَطَرُ عَلَيهِ فَسَدَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ سَليمٌ لِصَديقِهِ كَريمٍ: تُساعِدُني؟",
+   "caption": "قالَ سَليمٌ لِصَديقِهِ كَريمٍ:\\Nتُساعِدُني؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.93,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ كَريمٌ: أَنا أَشجَعُ واحِدٍ، سَأَكونُ عِندَك.",
+   "caption": "قالَ كَريمٌ: أَنا أَشجَعُ واحِدٍ،\\Nسَأَكونُ عِندَك."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.45,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِنتَظَرَهُ سَليمٌ عِندَ البابِ، وَلَم يَأْتِ.",
+   "caption": "اِنتَظَرَهُ سَليمٌ عِندَ البابِ،\\Nوَلَم يَأْتِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَآهُ في الطَّريقِ، يَلعَبُ مَعَ الأَولاد.",
+   "caption": "رَآهُ في الطَّريقِ،\\Nيَلعَبُ مَعَ الأَولاد."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ناداهُ، فَقالَ: بَعدَ قَليلٍ.",
+   "caption": "ناداهُ،\\Nفَقالَ: بَعدَ قَليلٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.72,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ جاءَ بَشيرٌ، هادِئٌ لا يَتَكَلَّمُ كَثيرًا.",
+   "caption": "ثُمَّ جاءَ بَشيرٌ،\\Nهادِئٌ لا يَتَكَلَّمُ كَثيرًا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.74,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ بَشيرٌ: أَنا مَعَك، وَأَحضَرَ عَجَلَةً.",
+   "caption": "قالَ بَشيرٌ: أَنا مَعَك،\\Nوَأَحضَرَ عَجَلَةً."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "حَمَلا الكيسَ مَعًا، وَوَضَعاهُ عَلى العَجَلَة.",
+   "caption": "حَمَلا الكيسَ مَعًا،\\Nوَوَضَعاهُ عَلى العَجَلَة."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَزَلا بِهِ السُّلَّمَ، خُطوَةً بَعدَ خُطوَةٍ.",
+   "caption": "نَزَلا بِهِ السُّلَّمَ،\\Nخُطوَةً بَعدَ خُطوَةٍ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.45,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَبَدَأَ المَطَرُ يَنزِلُ، فَأَسرَعا.",
+   "caption": "وَبَدَأَ المَطَرُ يَنزِلُ،\\Nفَأَسرَعا."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.45,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أَدخَلا الكيسَ، وَبَقِيا في الغُرفَة.",
+   "caption": "أَدخَلا الكيسَ،\\Nوَبَقِيا في الغُرفَة."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَتِ الأُمُّ: شُكرًا لَكُما.",
+   "caption": "قالَتِ الأُمُّ:\\Nشُكرًا لَكُما."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.12,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في اللَّيلِ نَزَلَ المَطَرُ بِقُوَّةٍ، فَسَقَطَ الماءُ مِن السَّقف.",
+   "caption": "في اللَّيلِ نَزَلَ المَطَرُ بِقُوَّةٍ،\\Nفَسَقَطَ الماءُ مِن السَّقف."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.89,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ: أَينَ كَريمٌ؟ لَم يَأْتِ.",
+   "caption": "قالَ سَليمٌ: أَينَ كَريمٌ؟\\Nلَم يَأْتِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.46,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ بَشيرٌ، وَمَعَهُ مِطرَقَةٌ وَأَلواحٌ.",
+   "caption": "جاءَ بَشيرٌ،\\Nوَمَعَهُ مِطرَقَةٌ وَأَلواحٌ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.45,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صَعِدَ إِلى السَّطحِ، وَسَدَّ الثَّقبَ.",
+   "caption": "صَعِدَ إِلى السَّطحِ،\\Nوَسَدَّ الثَّقبَ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.17,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَزَلَ بَشيرٌ مُبتَلًّا، وَقالَ: صارَ جاهِزًا.",
+   "caption": "نَزَلَ بَشيرٌ مُبتَلًّا،\\Nوَقالَ: صارَ جاهِزًا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.45,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباحِ، جاءَ كَريمٌ يَضحَك.",
+   "caption": "في الصَّباحِ،\\Nجاءَ كَريمٌ يَضحَك."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.49,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: كُنتُ مَشغولًا، وَلَكِنِّي صَديقُك.",
+   "caption": "قالَ: كُنتُ مَشغولًا،\\Nوَلَكِنِّي صَديقُك."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.53,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ سَليمٌ: الصَّديقُ يُعرَفُ وَقتَ المَطَر.",
+   "caption": "قالَ سَليمٌ: الصَّديقُ\\Nيُعرَفُ وَقتَ المَطَر."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.45,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "نَظَرَ كَريمٌ إِلى الأَرضِ، وَلَم يَرُدَّ.",
+   "caption": "نَظَرَ كَريمٌ إِلى الأَرضِ،\\Nوَلَم يَرُدَّ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.45,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ بَشيرٌ بِرَغيفٍ لِلفَطور.",
+   "caption": "جاءَ بَشيرٌ بِرَغيفٍ\\Nلِلفَطور."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.45,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَتِ الأُمُّ: هَذَا هُوَ الصَّديقُ الحَقيقيُّ.",
+   "caption": "قالَتِ الأُمُّ:\\Nهَذَا هُوَ الصَّديقُ الحَقيقيُّ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.39,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الصَّديقَ الحَقيقيَّ يُعرَفُ وَقتَ الشِّدَّة.",
+   "caption": "لِأَنَّ الصَّديقَ الحَقيقيَّ\\Nيُعرَفُ وَقتَ الشِّدَّة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep35_s01.mp3",
+   "audio/ep35_s02.mp3",
+   "audio/ep35_s03.mp3",
+   "audio/ep35_s04.mp3",
+   "audio/ep35_s05.mp3",
+   "audio/ep35_s06.mp3",
+   "audio/ep35_s07.mp3",
+   "audio/ep35_s08.mp3",
+   "audio/ep35_s09.mp3",
+   "audio/ep35_s10.mp3",
+   "audio/ep35_s11.mp3",
+   "audio/ep35_s12.mp3",
+   "audio/ep35_s13.mp3",
+   "audio/ep35_s14.mp3",
+   "audio/ep35_s15.mp3",
+   "audio/ep35_s16.mp3",
+   "audio/ep35_s17.mp3",
+   "audio/ep35_s18.mp3",
+   "audio/ep35_s19.mp3",
+   "audio/ep35_s20.mp3",
+   "audio/ep35_s21.mp3",
+   "audio/ep35_s22.mp3",
+   "audio/ep35_s23.mp3",
+   "audio/ep35_s24.mp3",
+   "audio/ep35_s25.mp3",
+   "audio/ep35_s26.mp3",
+   "audio/ep35_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

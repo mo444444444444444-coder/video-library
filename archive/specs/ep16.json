@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep16",
+  "slug": "alfanos_fi_allayl",
+  "title": "الفانوسُ في اللَّيل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الشَّجاعَة",
+  "moral": "الشَّجاعَةُ خُطوَةٌ صَغيرَة إِلى الأَمام",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في لَيلَةٍ بارِدَة، سَمِعَ سَليمٌ صَوتَ بُكاءٍ خارِجَ البَيت.",
+   "caption": "في لَيلَةٍ بارِدَة،\\Nسَمِعَ سَليمٌ صَوتَ بُكاءٍ خارِجَ البَيت."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَخافَ، وَتَغطّى بِالغِطاء.",
+   "caption": "فَخافَ،\\Nوَتَغطّى بِالغِطاء."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ في نَفسِه: لا أُريدُ أَن أَخرُج، الظَّلامُ كَبير.",
+   "caption": "فَقالَ في نَفسِه: لا أُريدُ أَن أَخرُج،\\Nالظَّلامُ كَبير."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ سَمِعَ الصَّوتَ مَرَّةً أُخرى، أَقرَبَ مِن قَبل.",
+   "caption": "ثُمَّ سَمِعَ الصَّوتَ مَرَّةً أُخرى،\\Nأَقرَبَ مِن قَبل."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَقَفَ، وَأَخَذَ الفانوسَ مِنَ الطّاوِلَة.",
+   "caption": "فَوَقَفَ،\\Nوَأَخَذَ الفانوسَ مِنَ الطّاوِلَة."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت أُمُّه: خُذ حَذَرَك، وَارجِع سَريعًا.",
+   "caption": "فَقالَت أُمُّه: خُذ حَذَرَك،\\Nوَارجِع سَريعًا."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَخَرَجَ سَليمٌ إِلى الزُّقاق، وَالمَطَرُ يَنزِلُ خَفيفًا.",
+   "caption": "فَخَرَجَ سَليمٌ إِلى الزُّقاق،\\Nوَالمَطَرُ يَنزِلُ خَفيفًا."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَأى بِنتًا صَغيرَة تَجلِسُ عَلى الحَجَر، تَبكي بِهُدوء.",
+   "caption": "فَرَأى بِنتًا صَغيرَة تَجلِسُ عَلى الحَجَر،\\Nتَبكي بِهُدوء."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ: مَن أَنتِ؟ لِماذا تَبكينَ في الظَّلام؟",
+   "caption": "فَقالَ: مَن أَنتِ؟\\Nلِماذا تَبكينَ في الظَّلام؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: أَنا لَيلَى، ضَلَّيتُ بَيتَ جَدَّتي.",
+   "caption": "فَقالَت: أَنا لَيلَى،\\Nضَلَّيتُ بَيتَ جَدَّتي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: لا تَخافي، الفانوسُ مَعَنا.",
+   "caption": "فَقالَ سَليم: لا تَخافي،\\Nالفانوسُ مَعَنا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَمَشَيا مَعًا تَحتَ المَطَر، خُطوَةً خُطوَة.",
+   "caption": "فَمَشَيا مَعًا تَحتَ المَطَر،\\Nخُطوَةً خُطوَة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت لَيلَى: أَنا خائِفَة مِنَ الرَّعد.",
+   "caption": "فَقالَت لَيلَى: أَنا خائِفَة مِنَ الرَّعد."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: وَأَنا كُنتُ خائِفًا قَبلَ قَليل، ثُمَّ خَرَجت.",
+   "caption": "فَقالَ سَليم: وَأَنا كُنتُ خائِفًا قَبلَ قَليل،\\Nثُمَّ خَرَجت."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَت لَيلَى، وَمَشَت أَسرَع.",
+   "caption": "فَضَحِكَت لَيلَى،\\Nوَمَشَت أَسرَع."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَوَجَدا بابَ جَدَّتِها مُضاءً بِنورٍ صَغير.",
+   "caption": "فَوَجَدا بابَ جَدَّتِها مُضاءً بِنورٍ صَغير."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفَتَحَتِ الجَدَّةُ البابَ، وَقالَت: يا الله، لَيلَى!",
+   "caption": "فَفَتَحَتِ الجَدَّةُ البابَ،\\Nوَقالَت: يا الله، لَيلَى!"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت لَيلَى: هَذَا سَليم، جاءَ بي في الظَّلام.",
+   "caption": "فَقالَت لَيلَى: هَذَا سَليم،\\Nجاءَ بي في الظَّلام."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَشَكَرَتِ الجَدَّةُ سَليمًا، وَأَعطَتهُ كُوبَ حَليبٍ ساخِن.",
+   "caption": "فَشَكَرَتِ الجَدَّةُ سَليمًا،\\Nوَأَعطَتهُ كُوبَ حَليبٍ ساخِن."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ رَجَعَ سَليمٌ إِلى بَيتِه، وَالمَطَرُ يَنزِلُ أَهدَأ.",
+   "caption": "ثُمَّ رَجَعَ سَليمٌ إِلى بَيتِه،\\Nوَالمَطَرُ يَنزِلُ أَهدَأ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَجَدَ أُمَّه عَلى البابِ تَنتَظِر.",
+   "caption": "فَوَجَدَ أُمَّه عَلى البابِ تَنتَظِر."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: كُنتُ خائِفَة عَلَيك.",
+   "caption": "فَقالَت: كُنتُ خائِفَة عَلَيك."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ: وَأَنا كُنتُ خائِفًا، لَكِنّي خَرَجت.",
+   "caption": "فَقالَ: وَأَنا كُنتُ خائِفًا،\\Nلَكِنّي خَرَجت."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.2,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت أُمُّه: الشَّجاعَةُ خُطوَةٌ صَغيرَة إِلى الأَمام.",
+   "caption": "فَقالَت أُمُّه: الشَّجاعَةُ خُطوَةٌ صَغيرَة إِلى الأَمام."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 8.2,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَفي الصَّباح، جاءَت لَيلَى مَعَ جَدَّتِها إِلى الباب.",
+   "caption": "وَفي الصَّباح،\\Nجاءَت لَيلَى مَعَ جَدَّتِها إِلى الباب."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.2,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَمَعَهما فانوسٌ صَغيرٌ هَدِيَّةً لِسَليم.",
+   "caption": "وَمَعَهما فانوسٌ صَغيرٌ هَدِيَّةً لِسَليم."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 8.2,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَمِن ذٰلِكَ اللَّيل، صارَ سَليمٌ يَخرُجُ بِفانوسِه كُلَّما سَمِعَ صَوتًا.",
+   "caption": "وَمِن ذٰلِكَ اللَّيل،\\Nصارَ سَليمٌ يَخرُجُ بِفانوسِه كُلَّما سَمِعَ صَوتًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep16_s01.mp3",
+   "audio/ep16_s02.mp3",
+   "audio/ep16_s03.mp3",
+   "audio/ep16_s04.mp3",
+   "audio/ep16_s05.mp3",
+   "audio/ep16_s06.mp3",
+   "audio/ep16_s07.mp3",
+   "audio/ep16_s08.mp3",
+   "audio/ep16_s09.mp3",
+   "audio/ep16_s10.mp3",
+   "audio/ep16_s11.mp3",
+   "audio/ep16_s12.mp3",
+   "audio/ep16_s13.mp3",
+   "audio/ep16_s14.mp3",
+   "audio/ep16_s15.mp3",
+   "audio/ep16_s16.mp3",
+   "audio/ep16_s17.mp3",
+   "audio/ep16_s18.mp3",
+   "audio/ep16_s19.mp3",
+   "audio/ep16_s20.mp3",
+   "audio/ep16_s21.mp3",
+   "audio/ep16_s22.mp3",
+   "audio/ep16_s23.mp3",
+   "audio/ep16_s24.mp3",
+   "audio/ep16_s25.mp3",
+   "audio/ep16_s26.mp3",
+   "audio/ep16_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

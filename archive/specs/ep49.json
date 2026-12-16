@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep49",
+  "slug": "la_ahkum_qabla_an_aarif",
+  "title": "لا أَحكُمُ قَبلَ أَن أَعرِف",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الظَّنِّ وَالحَقيقَة",
+  "moral": "الحُكمُ قَبلَ السُّؤالِ ظُلمٌ لِلنّاسِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 105
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَلعَبُ في الشَّارِعِ قُربَ بابِ الجارِ.",
+   "caption": "عادِلٌ يَلعَبُ في الشَّارِعِ\\Nقُربَ بابِ الجارِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.541666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "رَأى وَلَدًا غَريبًا يَخرُجُ مِن بَيتِ الجارِ بِسُرعَةٍ.",
+   "caption": "رَأى وَلَدًا غَريبًا يَخرُجُ\\Nمِن بَيتِ الجارِ بِسُرعَةٍ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.958333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ في نَفسِهِ: وَلَدٌ غَريبٌ خَرَجَ مِن بَيتِ جارِنا.",
+   "caption": "قالَ في نَفسِهِ: وَلَدٌ غَريبٌ\\Nخَرَجَ مِن بَيتِ جارِنا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.75,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَرى إِلى أُمِّهِ وَقالَ: رَأَيتُ سارِقًا يا أُمّي!",
+   "caption": "جَرى إِلى أُمِّهِ وَقالَ: رَأَيتُ\\Nسارِقًا يا أُمّي!"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 8.083333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: مَهْلًا يا عادِل، ماذا رَأَيتَ بِالضَّبط؟",
+   "caption": "قالَت أُمُّهُ: مَهْلًا يا\\Nعادِل، ماذا رَأَيتَ بِالضَّبط؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: خَرَجَ مِن بَيتِ الجارِ وَجَرى في الشَّارِعِ.",
+   "caption": "قالَ: خَرَجَ مِن بَيتِ الجارِ\\Nوَجَرى في الشَّارِعِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: رَأَيتَ يَدَهُ تَأخُذُ شَيئًا؟",
+   "caption": "قالَت: رَأَيتَ\\Nيَدَهُ تَأخُذُ شَيئًا؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: لا، لَكِنَّهُ جَرى.",
+   "caption": "قالَ عادِلٌ: لا، لَكِنَّهُ\\Nجَرى."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: الجَريُ لَيسَ دَليلًا يا وَلَدي.",
+   "caption": "قالَت أُمُّهُ: الجَريُ\\Nلَيسَ دَليلًا يا وَلَدي."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ جاءَ الجارُ إِلى بابِهِم.",
+   "caption": "في المَساءِ جاءَ\\Nالجارُ إِلى بابِهِم."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 8.166666666666666,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: عِندي ضَيفٌ صَغيرٌ اليَومَ، اِبنُ أَخي.",
+   "caption": "قالَ الجارُ: عِندي ضَيفٌ\\Nصَغيرٌ اليَومَ، اِبنُ أَخي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ عادِلٌ وَنَظَرَ إِلى أُمِّهِ.",
+   "caption": "سَكَتَ عادِلٌ\\Nوَنَظَرَ إِلى أُمِّهِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.833333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: خَرَجَ مُسرِعًا لِأَنَّهُ كانَ خائِفًا.",
+   "caption": "قالَ الجارُ: خَرَجَ\\Nمُسرِعًا لِأَنَّهُ كانَ خائِفًا."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "اِحمَرَّ وَجهُ عادِلٍ وَقالَ: أَنا ظَنَنتُ...",
+   "caption": "اِحمَرَّ وَجهُ عادِلٍ\\Nوَقالَ: أَنا ظَنَنتُ..."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: ماذا ظَنَنتَ يا عادِل؟",
+   "caption": "قالَ الجارُ: ماذا\\Nظَنَنتَ يا عادِل؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 8.083333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: ظَنَنتُ أَنَّهُ سارِق، وَأَنا آسِفٌ.",
+   "caption": "قالَ عادِلٌ: ظَنَنتُ أَنَّهُ\\Nسارِق، وَأَنا آسِفٌ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 8.375,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ الجارُ: الظَّنُّ سَريعٌ وَالحَقيقَةُ تَحتاجُ صَبرًا.",
+   "caption": "قالَ الجارُ: الظَّنُّ سَريعٌ\\Nوَالحَقيقَةُ تَحتاجُ صَبرًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.708333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَدِ رَأى عادِلٌ الوَلَدَ واقِفًا عَلى بابِ الجارِ.",
+   "caption": "في الغَدِ رَأى عادِلٌ الوَلَدَ\\Nواقِفًا عَلى بابِ الجارِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مَشى إِلَيهِ وَقالَ: أَنا الَّذي ظَنَّ بِكَ سُوءًا.",
+   "caption": "مَشى إِلَيهِ وَقالَ: أَنا\\Nالَّذي ظَنَّ بِكَ سُوءًا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 8.375,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ: أَنا زَيدٌ، وَلَم أَعرِف أَنَّ أَحَدًا رَآني.",
+   "caption": "قالَ الوَلَدُ: أَنا زَيدٌ، وَلَم\\Nأَعرِف أَنَّ أَحَدًا رَآني."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.25,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: سامِحني، كانَ عَلَيَّ أَن أَسأَلَ أَوَّلًا.",
+   "caption": "قالَ عادِلٌ: سامِحني، كانَ\\Nعَلَيَّ أَن أَسأَلَ أَوَّلًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.583333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ زَيدٌ: لا بَأسَ، تَعالَ نَلعَب مَعًا.",
+   "caption": "قالَ زَيدٌ: لا\\Nبَأسَ، تَعالَ نَلعَب مَعًا."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَعِبا حَتّى ارتَفَعَتِ الشَّمسُ وَضَحِكا.",
+   "caption": "لَعِبا حَتّى ارتَفَعَتِ\\Nالشَّمسُ وَضَحِكا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.583333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ لِأُمِّهِ: صارَ عِندي صَديقٌ جَديدٌ.",
+   "caption": "قالَ عادِلٌ لِأُمِّهِ: صارَ\\Nعِندي صَديقٌ جَديدٌ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: هَكَذا يَصنَعُ السُّؤالُ أَصدِقاءَ.",
+   "caption": "قالَت أُمُّهُ: هَكَذا يَصنَعُ\\Nالسُّؤالُ أَصدِقاءَ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.583333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ جَلَسَ عادِلٌ يُفَكِّرُ في كَلامِهِ أَمْسِ.",
+   "caption": "في المَساءِ جَلَسَ عادِلٌ\\Nيُفَكِّرُ في كَلامِهِ أَمْسِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الحُكمَ قَبلَ السُّؤالِ ظُلمٌ لِلنّاسِ.",
+   "caption": "لِأَنَّ الحُكمَ قَبلَ\\Nالسُّؤالِ ظُلمٌ لِلنّاسِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep49_s01.mp3",
+   "audio/ep49_s02.mp3",
+   "audio/ep49_s03.mp3",
+   "audio/ep49_s04.mp3",
+   "audio/ep49_s05.mp3",
+   "audio/ep49_s06.mp3",
+   "audio/ep49_s07.mp3",
+   "audio/ep49_s08.mp3",
+   "audio/ep49_s09.mp3",
+   "audio/ep49_s10.mp3",
+   "audio/ep49_s11.mp3",
+   "audio/ep49_s12.mp3",
+   "audio/ep49_s13.mp3",
+   "audio/ep49_s14.mp3",
+   "audio/ep49_s15.mp3",
+   "audio/ep49_s16.mp3",
+   "audio/ep49_s17.mp3",
+   "audio/ep49_s18.mp3",
+   "audio/ep49_s19.mp3",
+   "audio/ep49_s20.mp3",
+   "audio/ep49_s21.mp3",
+   "audio/ep49_s22.mp3",
+   "audio/ep49_s23.mp3",
+   "audio/ep49_s24.mp3",
+   "audio/ep49_s25.mp3",
+   "audio/ep49_s26.mp3",
+   "audio/ep49_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep53",
+  "slug": "ihtiram_almualim",
+  "title": "أَحتَرِمُ مُعَلِّمي",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن أَدَبِ التِّلميذ",
+  "moral": "مَن يُحتَرَمُ يَزرَعُ في قُلوبِنا ما يَبقى",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 100
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَمشي إِلى المَدرَسَةِ في الصَّباحِ.",
+   "caption": "عادِلٌ يَمشي إِلى\\Nالمَدرَسَةِ في الصَّباحِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ في الصَّفِّ وَالمُعَلِّمُ يَكتُبُ عَلى السَّبّورَةِ.",
+   "caption": "جَلَسَ في الصَّفِّ وَالمُعَلِّمُ\\Nيَكتُبُ عَلى السَّبّورَةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ المُعَلِّمُ: مَن يَقرَأُ الدَّرسَ اليَومَ؟",
+   "caption": "قالَ المُعَلِّمُ: مَن\\Nيَقرَأُ الدَّرسَ اليَومَ؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَفَعَ عادِلٌ يَدَهُ وَقالَ: أَنا يا أُستاذ.",
+   "caption": "رَفَعَ عادِلٌ يَدَهُ\\Nوَقالَ: أَنا يا أُستاذ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قَرَأَ عادِلٌ بِصَوتٍ خَفيضٍ فَلَم يَسمَعهُ أَحَدٌ.",
+   "caption": "قَرَأَ عادِلٌ بِصَوتٍ خَفيضٍ\\Nفَلَم يَسمَعهُ أَحَدٌ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ المُعَلِّمُ: اِرفَع صَوتَكَ فَكَلامُكَ يُسمَعُ.",
+   "caption": "قالَ المُعَلِّمُ: اِرفَع\\Nصَوتَكَ فَكَلامُكَ يُسمَعُ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الفَسحَةِ ضَحِكَ وَلَدٌ عَلى رَسمِ المُعَلِّمِ.",
+   "caption": "في الفَسحَةِ ضَحِكَ\\Nوَلَدٌ عَلى رَسمِ المُعَلِّمِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ: اُنظُروا كَيفَ يَرسُمُ عَلى السَّبّورَةِ!",
+   "caption": "قالَ الوَلَدُ: اُنظُروا كَيفَ\\Nيَرسُمُ عَلى السَّبّورَةِ!"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.708333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "لَم يَضحَك عادِلٌ وَقالَ: هُوَ يَرسُمُ لِنَفهَمَ.",
+   "caption": "لَم يَضحَك عادِلٌ\\Nوَقالَ: هُوَ يَرسُمُ لِنَفهَمَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ: وَما شَأنُكَ أَنتَ بِذاكَ؟",
+   "caption": "قالَ الوَلَدُ: وَما\\Nشَأنُكَ أَنتَ بِذاكَ؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.625,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: هُوَ يَبقى بَعدَ الدَّرسِ لِيُعَلِّمَنا.",
+   "caption": "قالَ عادِلٌ: هُوَ يَبقى\\Nبَعدَ الدَّرسِ لِيُعَلِّمَنا."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ الوَلَدُ وَنَظَرَ إِلى الأَرضِ.",
+   "caption": "سَكَتَ الوَلَدُ وَنَظَرَ\\Nإِلى الأَرضِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بَعدَ الدَّرسِ بَقِيَ عادِلٌ يُرَتِّبُ الكُتُبَ.",
+   "caption": "بَعدَ الدَّرسِ بَقِيَ\\Nعادِلٌ يُرَتِّبُ الكُتُبَ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.625,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَ المُعَلِّمُ وَقالَ: لِماذا لَم تَذهَب يا عادِل؟",
+   "caption": "جاءَ المُعَلِّمُ وَقالَ: لِماذا\\Nلَم تَذهَب يا عادِل؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أُريدُ أَن أُساعِدَكَ في تَرتيبِ الصَّفِّ.",
+   "caption": "قالَ عادِلٌ: أُريدُ أَن أُساعِدَكَ\\Nفي تَرتيبِ الصَّفِّ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.625,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ المُعَلِّمُ: شُكرًا، هَذَا لَطيفٌ مِنكَ.",
+   "caption": "قالَ المُعَلِّمُ: شُكرًا، هَذَا\\Nلَطيفٌ مِنكَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَتَّبا الكُتُبَ وَمَسَحا السَّبّورَةَ مَعًا.",
+   "caption": "رَتَّبا الكُتُبَ وَمَسَحا\\Nالسَّبّورَةَ مَعًا."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 8.333333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: آسِفٌ يا أُستاذ، صَوتي كانَ خَفيضًا.",
+   "caption": "قالَ عادِلٌ: آسِفٌ يا\\Nأُستاذ، صَوتي كانَ خَفيضًا."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.791666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ضَحِكَ المُعَلِّمُ وَقالَ: الصَّوتُ يَعلو بِالتَّدرُّبِ.",
+   "caption": "ضَحِكَ المُعَلِّمُ وَقالَ: الصَّوتُ\\Nيَعلو بِالتَّدرُّبِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَدِ قَرَأَ عادِلٌ بِصَوتٍ واضِحٍ أَمامَ الصَّفِّ.",
+   "caption": "في الغَدِ قَرَأَ عادِلٌ بِصَوتٍ\\Nواضِحٍ أَمامَ الصَّفِّ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صَفَّقَ الأَولادُ وَصَفَّقَ المُعَلِّمُ مَعَهُم.",
+   "caption": "صَفَّقَ الأَولادُ وَصَفَّقَ\\Nالمُعَلِّمُ مَعَهُم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.666666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الوَلَدُ الَّذي ضَحِكَ: كانَت قِراءَتُكَ جَيِّدَةً.",
+   "caption": "قالَ الوَلَدُ الَّذي ضَحِكَ: كانَت\\Nقِراءَتُكَ جَيِّدَةً."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.75,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: وَرَسمُ الأُستاذِ ساعَدَني أَن أَفهَمَ.",
+   "caption": "قالَ عادِلٌ: وَرَسمُ الأُستاذِ\\Nساعَدَني أَن أَفهَمَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 8.0,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ المُعَلِّمُ: اِحتِرامُكُم هُوَ أَجمَلُ هَدِيَّةٍ لِي.",
+   "caption": "قالَ المُعَلِّمُ: اِحتِرامُكُم\\Nهُوَ أَجمَلُ هَدِيَّةٍ لِي."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "خَرَجَ الأَولادُ إِلى الفِناءِ وَالشَّمسُ عالِيَةٌ.",
+   "caption": "خَرَجَ الأَولادُ إِلى\\Nالفِناءِ وَالشَّمسُ عالِيَةٌ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 8.041666666666666,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ لِهُمامٍ: المُعَلِّمُ يَتعَبُ مِن أَجلِنا.",
+   "caption": "قالَ عادِلٌ لِهُمامٍ: المُعَلِّمُ\\Nيَتعَبُ مِن أَجلِنا."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ مَن يُحتَرَمُ يَزرَعُ في قُلوبِنا ما يَبقى.",
+   "caption": "لِأَنَّ مَن يُحتَرَمُ يَزرَعُ\\Nفي قُلوبِنا ما يَبقى."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep53_s01.mp3",
+   "audio/ep53_s02.mp3",
+   "audio/ep53_s03.mp3",
+   "audio/ep53_s04.mp3",
+   "audio/ep53_s05.mp3",
+   "audio/ep53_s06.mp3",
+   "audio/ep53_s07.mp3",
+   "audio/ep53_s08.mp3",
+   "audio/ep53_s09.mp3",
+   "audio/ep53_s10.mp3",
+   "audio/ep53_s11.mp3",
+   "audio/ep53_s12.mp3",
+   "audio/ep53_s13.mp3",
+   "audio/ep53_s14.mp3",
+   "audio/ep53_s15.mp3",
+   "audio/ep53_s16.mp3",
+   "audio/ep53_s17.mp3",
+   "audio/ep53_s18.mp3",
+   "audio/ep53_s19.mp3",
+   "audio/ep53_s20.mp3",
+   "audio/ep53_s21.mp3",
+   "audio/ep53_s22.mp3",
+   "audio/ep53_s23.mp3",
+   "audio/ep53_s24.mp3",
+   "audio/ep53_s25.mp3",
+   "audio/ep53_s26.mp3",
+   "audio/ep53_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

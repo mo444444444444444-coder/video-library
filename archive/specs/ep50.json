@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep50",
+  "slug": "alrifq_bilhayawan",
+  "title": "الرِّفْقُ بِالحَيَوان",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن عُصفورٍ صَغير",
+  "moral": "الرِّفقُ بِالحَيَوانِ يُعطيهِ القُوَّةَ لِيَطيرَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 114
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَلعَبُ في فِناءِ البَيتِ في الظُّهرِ.",
+   "caption": "عادِلٌ يَلعَبُ في فِناءِ\\Nالبَيتِ في الظُّهرِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَمِعَ صَوتًا صَغيرًا قُربَ الشَّجَرَةِ.",
+   "caption": "سَمِعَ صَوتًا صَغيرًا\\Nقُربَ الشَّجَرَةِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَجَدَ عُصفورًا صَغيرًا عَلى الأَرضِ لا يَطيرُ.",
+   "caption": "وَجَدَ عُصفورًا صَغيرًا\\Nعَلى الأَرضِ لا يَطيرُ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.958333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: ما بِكَ يا عُصفور، لِماذا لا تَطير؟",
+   "caption": "قالَ عادِلٌ: ما بِكَ يا\\Nعُصفور، لِماذا لا تَطير؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَتَحَ العُصفورُ جَناحَهُ وَلَم يَقدِر أَن يَرتَفِعَ.",
+   "caption": "فَتَحَ العُصفورُ جَناحَهُ\\Nوَلَم يَقدِر أَن يَرتَفِعَ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 8.333333333333334,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَرى عادِلٌ إِلى أُمِّهِ وَقالَ: وَجَدتُ عُصفورًا مَريضًا!",
+   "caption": "جَرى عادِلٌ إِلى أُمِّهِ\\Nوَقالَ: وَجَدتُ عُصفورًا مَريضًا!"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 8.708333333333334,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: هاتِهِ بِرِفقٍ يا وَلَدي، لا تَضغَط عَلَيهِ.",
+   "caption": "قالَت أُمُّهُ: هاتِهِ بِرِفقٍ يا\\Nوَلَدي، لا تَضغَط عَلَيهِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.791666666666667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جاءَ هُمامٌ وَقالَ: نَضَعُهُ في قَفَصٍ جَميلٍ.",
+   "caption": "جاءَ هُمامٌ وَقالَ: نَضَعُهُ\\Nفي قَفَصٍ جَميلٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.625,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: القَفَصُ لَيسَ بَيتًا لِلعُصفورِ.",
+   "caption": "قالَت أُمُّهُ: القَفَصُ\\Nلَيسَ بَيتًا لِلعُصفورِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: إِذًا ماذا نَفعَل؟",
+   "caption": "قالَ عادِلٌ: إِذًا\\Nماذا نَفعَل؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.541666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: نُعطيهِ ماءً وَظِلًّا حَتّى يَشتَدَّ.",
+   "caption": "قالَت: نُعطيهِ ماءً\\Nوَظِلًّا حَتّى يَشتَدَّ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.583333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَضَعَ عادِلٌ صَحنًا صَغيرًا فيهِ ماءٌ تَحتَ الشَّجَرَةِ.",
+   "caption": "وَضَعَ عادِلٌ صَحنًا صَغيرًا\\Nفيهِ ماءٌ تَحتَ الشَّجَرَةِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَجَلَسَ بَعيدًا حَتّى لا يَخافَ العُصفورُ.",
+   "caption": "وَجَلَسَ بَعيدًا حَتّى\\Nلا يَخافَ العُصفورُ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.625,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَت هِرَّةٌ إِلى الفِناءِ فَوَقَفَ عادِلٌ في وَجهِها.",
+   "caption": "جاءَت هِرَّةٌ إِلى الفِناءِ\\Nفَوَقَفَ عادِلٌ في وَجهِها."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 8.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ بِهُدوءٍ: اِذهَبي مِن هُنا، لَيسَ هُناكَ طَعامٌ لَكِ.",
+   "caption": "قالَ بِهُدوءٍ: اِذهَبي مِن\\Nهُنا، لَيسَ هُناكَ طَعامٌ لَكِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في العَصرِ شَرِبَ العُصفورُ مِنَ الماءِ.",
+   "caption": "في العَصرِ شَرِبَ\\Nالعُصفورُ مِنَ الماءِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: صارَ يَفتَحُ جَناحَيهِ.",
+   "caption": "قالَ هُمامٌ: صارَ\\Nيَفتَحُ جَناحَيهِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.791666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساءِ جاءَ عُصفورٌ كَبيرٌ وَوَقَفَ عَلى الحائِطِ.",
+   "caption": "في المَساءِ جاءَ عُصفورٌ\\Nكَبيرٌ وَوَقَفَ عَلى الحائِطِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.666666666666667,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: هَذَا أُمُّهُ، جاءَت تَبحَثُ عَنهُ.",
+   "caption": "قالَ عادِلٌ: هَذَا\\Nأُمُّهُ، جاءَت تَبحَثُ عَنهُ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الصَّباحِ وَجَدا العُصفورَ عَلى غُصنٍ صَغيرٍ.",
+   "caption": "في الصَّباحِ وَجَدا العُصفورَ\\Nعَلى غُصنٍ صَغيرٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 8.0,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: صارَ يَقوَى، هَذَا خَبَرٌ جَيِّد.",
+   "caption": "قالَ عادِلٌ: صارَ\\Nيَقوَى، هَذَا خَبَرٌ جَيِّد."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت أُمُّهُ: اِترُك لَهُ الطَّريقَ يا عادِل.",
+   "caption": "قالَت أُمُّهُ: اِترُك لَهُ\\Nالطَّريقَ يا عادِل."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "اِبتَعَدَ عادِلٌ وَهُمامٌ خُطُواتٍ إِلى البابِ.",
+   "caption": "اِبتَعَدَ عادِلٌ وَهُمامٌ\\Nخُطُواتٍ إِلى البابِ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَتَحَ العُصفورُ جَناحَيهِ وَطارَ إِلى الشَّجَرَةِ.",
+   "caption": "فَتَحَ العُصفورُ جَناحَيهِ\\Nوَطارَ إِلى الشَّجَرَةِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.875,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ هُمامٌ: طارَ، لَم يَكُن يَحتاجُ قَفَصًا.",
+   "caption": "قالَ هُمامٌ: طارَ، لَم\\Nيَكُن يَحتاجُ قَفَصًا."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.666666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَلَسَ عادِلٌ يَنظُرُ إِلى الشَّجَرَةِ وَهُوَ يَبتَسِمُ.",
+   "caption": "جَلَسَ عادِلٌ يَنظُرُ إِلى\\Nالشَّجَرَةِ وَهُوَ يَبتَسِمُ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ الرِّفقَ بِالحَيَوانِ يُعطيهِ القُوَّةَ لِيَطيرَ.",
+   "caption": "لِأَنَّ الرِّفقَ بِالحَيَوانِ\\Nيُعطيهِ القُوَّةَ لِيَطيرَ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep50_s01.mp3",
+   "audio/ep50_s02.mp3",
+   "audio/ep50_s03.mp3",
+   "audio/ep50_s04.mp3",
+   "audio/ep50_s05.mp3",
+   "audio/ep50_s06.mp3",
+   "audio/ep50_s07.mp3",
+   "audio/ep50_s08.mp3",
+   "audio/ep50_s09.mp3",
+   "audio/ep50_s10.mp3",
+   "audio/ep50_s11.mp3",
+   "audio/ep50_s12.mp3",
+   "audio/ep50_s13.mp3",
+   "audio/ep50_s14.mp3",
+   "audio/ep50_s15.mp3",
+   "audio/ep50_s16.mp3",
+   "audio/ep50_s17.mp3",
+   "audio/ep50_s18.mp3",
+   "audio/ep50_s19.mp3",
+   "audio/ep50_s20.mp3",
+   "audio/ep50_s21.mp3",
+   "audio/ep50_s22.mp3",
+   "audio/ep50_s23.mp3",
+   "audio/ep50_s24.mp3",
+   "audio/ep50_s25.mp3",
+   "audio/ep50_s26.mp3",
+   "audio/ep50_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

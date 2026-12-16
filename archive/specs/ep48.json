@@ -1,0 +1,312 @@
+{
+ "episode": {
+  "id": "ep48",
+  "slug": "usaid_fi_albeit",
+  "title": "أُساعِدُ في البَيت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن المُساعَدَةِ بِلا طَلَب",
+  "moral": "مَن يُساعِدُ في بَيتِهِ يَزيدُ الخَيرَ فيهِ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان",
+  "duration_range": [
+   195,
+   235
+  ],
+  "title_fs": 96
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 8.458333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عادِلٌ يَرجِعُ مِنَ المَدرَسَةِ فَيَجِدُ أُمَّهُ تَعمَلُ في البَيتِ.",
+   "caption": "عادِلٌ يَرجِعُ مِنَ المَدرَسَةِ\\Nفَيَجِدُ أُمَّهُ تَعمَلُ في البَيتِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.916666666666667,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أُمُّهُ تَحمِلُ سَلَّةَ الغَسيلِ وَتَمسَحُ الأَرضَ وَحدَها.",
+   "caption": "أُمُّهُ تَحمِلُ سَلَّةَ الغَسيلِ\\Nوَتَمسَحُ الأَرضَ وَحدَها."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 8.0,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عادِلٌ: أَنا جائِعٌ يا أُمّي، أَينَ الغَداء؟",
+   "caption": "قالَ عادِلٌ: أَنا جائِعٌ\\Nيا أُمّي، أَينَ الغَداء؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 8.208333333333334,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: بَعدَ قَليلٍ يا وَلَدي، لَم أَنتَهِ بَعدُ.",
+   "caption": "قالَت: بَعدَ قَليلٍ يا\\Nوَلَدي، لَم أَنتَهِ بَعدُ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.666666666666667,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَ عادِلٌ يَنتَظِرُ وَأُمُّهُ تَمشي وَتَعمَلُ.",
+   "caption": "جَلَسَ عادِلٌ يَنتَظِرُ\\Nوَأُمُّهُ تَمشي وَتَعمَلُ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "نَظَرَ إِلى يَدَيها وَهُما تَحمِلانِ السَّلَّةَ الثَّقيلَةَ.",
+   "caption": "نَظَرَ إِلى يَدَيها وَهُما\\Nتَحمِلانِ السَّلَّةَ الثَّقيلَةَ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ في نَفسِهِ: أُمّي تَعمَلُ وَأَنا جالِسٌ.",
+   "caption": "قالَ في نَفسِهِ: أُمّي\\Nتَعمَلُ وَأَنا جالِسٌ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قامَ وَأَخَذَ السَّلَّةَ مِن يَدِها.",
+   "caption": "قامَ وَأَخَذَ\\Nالسَّلَّةَ مِن يَدِها."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 8.708333333333334,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: شُكرًا يا عادِل. هَذَا ثَقيلٌ عَلَيكَ.",
+   "caption": "قالَت: شُكرًا يا عادِل.\\Nهَذَا ثَقيلٌ عَلَيكَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 7.833333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: أَنا قَوِيٌّ يا أُمّي، وَهَذَا وَاجِبي.",
+   "caption": "قالَ: أَنا قَوِيٌّ يا\\Nأُمّي، وَهَذَا وَاجِبي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَفَعَ الغَسيلَ عَلى الحَبلِ في الفِناءِ.",
+   "caption": "رَفَعَ الغَسيلَ\\Nعَلى الحَبلِ في الفِناءِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ رَشَّ الأَرضَ وَمَسَحَها بِالمِكنَسَةِ.",
+   "caption": "ثُمَّ رَشَّ الأَرضَ\\Nوَمَسَحَها بِالمِكنَسَةِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "تَعِبَ قَليلًا وَجَلَسَ عَلى الدَّرجِ.",
+   "caption": "تَعِبَ قَليلًا وَجَلَسَ\\Nعَلى الدَّرجِ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جاءَت أُمُّهُ وَمَعَها كُوبُ ماءٍ.",
+   "caption": "جاءَت أُمُّهُ\\Nوَمَعَها كُوبُ ماءٍ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت: هَذَا الكُوبُ لِمَن ساعَدَني.",
+   "caption": "قالَت: هَذَا الكُوبُ\\Nلِمَن ساعَدَني."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ضَحِكَ عادِلٌ وَشَرِبَ الماءَ.",
+   "caption": "ضَحِكَ عادِلٌ\\Nوَشَرِبَ الماءَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ أَخوهُ الصَّغيرُ يُريدُ أَن يَلعَبَ مَعَهُ.",
+   "caption": "جاءَ أَخوهُ الصَّغيرُ\\Nيُريدُ أَن يَلعَبَ مَعَهُ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ عادِلٌ: بَعدَ أَن أُنهيَ المَسحَ يا أَخي.",
+   "caption": "قالَ عادِلٌ: بَعدَ أَن أُنهيَ\\Nالمَسحَ يا أَخي."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ الصَّغيرُ: أُساعِدُكَ أَنا كَمان.",
+   "caption": "قالَ الصَّغيرُ: أُساعِدُكَ\\Nأَنا كَمان."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "مَسَحَ الاثنانِ الأَرضَ مَعًا وَضَحِكا.",
+   "caption": "مَسَحَ الاثنانِ الأَرضَ\\Nمَعًا وَضَحِكا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.625,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَجَعَ الأَبُ مِنَ العَمَلِ فَوَجَدَ البَيتَ نَظيفًا.",
+   "caption": "رَجَعَ الأَبُ مِنَ العَمَلِ\\Nفَوَجَدَ البَيتَ نَظيفًا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 7.458333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ الأَبُ: مَن عَمِلَ كُلَّ هَذَا؟",
+   "caption": "قالَ الأَبُ: مَن\\Nعَمِلَ كُلَّ هَذَا؟"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.875,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَت أُمُّهُ: عادِلٌ وَأَخوهُ، بِلا أَن أَطلُبَ.",
+   "caption": "قالَت أُمُّهُ: عادِلٌ\\Nوَأَخوهُ، بِلا أَن أَطلُبَ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458333333333333,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَ الأَبُ: هَذَا أَحسَنُ مِن كُلِّ كَلامٍ.",
+   "caption": "قالَ الأَبُ: هَذَا\\Nأَحسَنُ مِن كُلِّ كَلامٍ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.458333333333333,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جَلَسَتِ الأُسرَةُ لِلغَداءِ وَالطَّعامُ ساخِنٌ.",
+   "caption": "جَلَسَتِ الأُسرَةُ لِلغَداءِ\\Nوَالطَّعامُ ساخِنٌ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.708333333333333,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ وَالبَيتُ نَظيفٌ وَالقُلوبُ راضِيَةٌ.",
+   "caption": "غَرَبَتِ الشَّمسُ وَالبَيتُ\\Nنَظيفٌ وَالقُلوبُ راضِيَةٌ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458333333333333,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ مَن يُساعِدُ في بَيتِهِ يَزيدُ الخَيرَ فيهِ.",
+   "caption": "لِأَنَّ مَن يُساعِدُ في بَيتِهِ\\Nيَزيدُ الخَيرَ فيهِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep48_s01.mp3",
+   "audio/ep48_s02.mp3",
+   "audio/ep48_s03.mp3",
+   "audio/ep48_s04.mp3",
+   "audio/ep48_s05.mp3",
+   "audio/ep48_s06.mp3",
+   "audio/ep48_s07.mp3",
+   "audio/ep48_s08.mp3",
+   "audio/ep48_s09.mp3",
+   "audio/ep48_s10.mp3",
+   "audio/ep48_s11.mp3",
+   "audio/ep48_s12.mp3",
+   "audio/ep48_s13.mp3",
+   "audio/ep48_s14.mp3",
+   "audio/ep48_s15.mp3",
+   "audio/ep48_s16.mp3",
+   "audio/ep48_s17.mp3",
+   "audio/ep48_s18.mp3",
+   "audio/ep48_s19.mp3",
+   "audio/ep48_s20.mp3",
+   "audio/ep48_s21.mp3",
+   "audio/ep48_s22.mp3",
+   "audio/ep48_s23.mp3",
+   "audio/ep48_s24.mp3",
+   "audio/ep48_s25.mp3",
+   "audio/ep48_s26.mp3",
+   "audio/ep48_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}

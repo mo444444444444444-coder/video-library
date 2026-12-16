@@ -1,0 +1,307 @@
+{
+ "episode": {
+  "id": "ep39",
+  "slug": "alkitab_alladhi_aadtuh",
+  "title": "الكِتابُ الَّذي أَعَدتُهُ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانَةِ وَالصِّدقِ",
+  "moral": "مَن حَفِظَ الأَمانَةَ، حَفِظَهُ النّاسُ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "sun_warm",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 7.583,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ياسِرٌ يَدْخُلُ الغُرفَةَ الصَّغيرَةَ عِنْدَ بابِ المَسْجِدِ.",
+   "caption": "ياسِرٌ يَدْخُلُ الغُرفَةَ\\Nالصَّغيرَةَ عِنْدَ بابِ المَسْجِدِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 7.708,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَلى المَكْتَبِ كُتُبٌ قَديمَةٌ وَأَوراقٌ مُرَتَّبَةٌ.",
+   "caption": "عَلى المَكْتَبِ كُتُبٌ\\Nقَديمَةٌ وَأَوراقٌ مُرَتَّبَةٌ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.167,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ سالِمٍ: خُذْ هَذَا الكِتابَ، وَأَعِدْهُ بَعدَ ثَلاثَةِ أَيّامٍ.",
+   "caption": "قالَ عَمُّ سالِمٍ: خُذْ هَذَا الكِتابَ،\\Nوَأَعِدْهُ بَعدَ ثَلاثَةِ أَيّامٍ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "حَمَلَ ياسِرٌ الكِتابَ بِيَدَيهِ وَشَكَرَهُ.",
+   "caption": "حَمَلَ ياسِرٌ الكِتابَ\\Nبِيَدَيهِ وَشَكَرَهُ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في البَيتِ قَرَأَ ياسِرٌ الكِتابَ عَلى السَّريرِ.",
+   "caption": "في البَيتِ قَرَأَ ياسِرٌ\\Nالكِتابَ عَلى السَّريرِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّفَحاتِ رُسومٌ لِلنَّخلِ وَالبَحرِ وَالسُّفُنِ.",
+   "caption": "في الصَّفَحاتِ رُسومٌ\\Nلِلنَّخلِ وَالبَحرِ وَالسُّفُنِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ هَبَّتِ الرِّيحُ فَفَتَحَتِ الشُّبّاكَ.",
+   "caption": "ثُمَّ هَبَّتِ الرِّيحُ\\Nفَفَتَحَتِ الشُّبّاكَ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَقَعَ الكِتابُ عَلى الأَرْضِ وَتَمَزَّقَتْ صَفحَةٌ.",
+   "caption": "وَقَعَ الكِتابُ عَلى الأَرْضِ\\Nوَتَمَزَّقَتْ صَفحَةٌ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَفَعَ ياسِرٌ الكِتابَ وَنَظَرَ إِلى الصَّفحَةِ.",
+   "caption": "رَفَعَ ياسِرٌ الكِتابَ وَنَظَرَ\\Nإِلى الصَّفحَةِ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 8.125,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ ياسِرٌ في نَفسِهِ: لَو أَخْفَيتُها لَنْ يَعْرِفَ أَحَدٌ.",
+   "caption": "قالَ ياسِرٌ في نَفسِهِ:\\Nلَو أَخْفَيتُها لَنْ يَعْرِفَ أَحَدٌ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ قالَ: لَكِنَّ الكِتابَ لَيسَ لي.",
+   "caption": "ثُمَّ قالَ:\\Nلَكِنَّ الكِتابَ لَيسَ لي."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 7.667,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ذَهَبَ إِلى النَّجّارِ وَطَلَبَ وُرَيْقَةً وَلاصِقًا.",
+   "caption": "ذَهَبَ إِلى النَّجّارِ وَطَلَبَ\\Nوُرَيْقَةً وَلاصِقًا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ النَّجّارُ: ماذا تَفعَلُ يا ياسِر؟",
+   "caption": "قالَ النَّجّارُ:\\Nماذا تَفعَلُ يا ياسِر؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ ياسِرٌ: أُصْلِحُ صَفحَةً تَمَزَّقَت.",
+   "caption": "قالَ ياسِرٌ:\\Nأُصْلِحُ صَفحَةً تَمَزَّقَت."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَصَقَ الصَّفحَةَ بِيَدَيهِ بِهُدوءٍ وَتَأَنٍّ.",
+   "caption": "لَصَقَ الصَّفحَةَ بِيَدَيهِ\\Nبِهُدوءٍ وَتَأَنٍّ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 7.583,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ وَضَعَ الكِتابَ تَحْتَ كِتابٍ ثَقيلٍ حَتّى جَفَّ.",
+   "caption": "ثُمَّ وَضَعَ الكِتابَ تَحْتَ\\Nكِتابٍ ثَقيلٍ حَتّى جَفَّ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في اليَومِ الثّالِثِ رَجَعَ إِلى الغُرفَةِ الصَّغيرَةِ.",
+   "caption": "في اليَومِ الثّالِثِ رَجَعَ\\Nإِلى الغُرفَةِ الصَّغيرَةِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 7.458,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَتَحَ عَمُّ سالِمٍ الكِتابَ وَقَلَّبَ الصَّفَحاتِ.",
+   "caption": "فَتَحَ عَمُّ سالِمٍ الكِتابَ\\Nوَقَلَّبَ الصَّفَحاتِ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ وَقَفَ عَلى الصَّفحَةِ الَّتي لُصِقَت.",
+   "caption": "ثُمَّ وَقَفَ عَلى الصَّفحَةِ\\Nالَّتي لُصِقَت."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 7.958,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَكَتَ عَمُّ سالِمٍ قَليلًا، ثُمَّ نَظَرَ إِلى ياسِرٍ.",
+   "caption": "سَكَتَ عَمُّ سالِمٍ قَليلًا،\\Nثُمَّ نَظَرَ إِلى ياسِرٍ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 7.458,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ سالِمٍ: هَذِهِ الصَّفحَةُ تَمَزَّقَت.",
+   "caption": "قالَ عَمُّ سالِمٍ:\\Nهَذِهِ الصَّفحَةُ تَمَزَّقَت."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 8.125,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ ياسِرٌ: نَعَم يا عَمّي، وَأَنا الَّذي أَصلَحتُها.",
+   "caption": "قالَ ياسِرٌ: نَعَم\\Nيا عَمّي، وَأَنا الَّذي أَصلَحتُها."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "اِبْتَسَمَ عَمُّ سالِمٍ وَقالَ: قُلْتَ الحَقَّ.",
+   "caption": "اِبْتَسَمَ عَمُّ سالِمٍ وَقالَ:\\Nقُلْتَ الحَقَّ."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 7.458,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَأَعْطاهُ كِتابًا آخَرَ أَقْدَمَ مِنْهُ.",
+   "caption": "وَأَعْطاهُ كِتابًا آخَرَ\\Nأَقْدَمَ مِنْهُ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 7.708,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَ عَمُّ سالِمٍ: الأَمينُ يُؤْتَمَنُ عَلى الأَكْثَرِ.",
+   "caption": "قالَ عَمُّ سالِمٍ:\\Nالأَمينُ يُؤْتَمَنُ عَلى الأَكْثَرِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 7.75,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "غَرَبَتِ الشَّمسُ، وَياسِرٌ يَحمِلُ الكِتابَ الجَديدَ.",
+   "caption": "غَرَبَتِ الشَّمسُ،\\Nوَياسِرٌ يَحمِلُ الكِتابَ الجَديدَ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 7.458,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لِأَنَّ مَن حَفِظَ الأَمانَةَ، حَفِظَهُ النّاسُ.",
+   "caption": "لِأَنَّ مَن حَفِظَ الأَمانَةَ،\\Nحَفِظَهُ النّاسُ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep39_s01.mp3",
+   "audio/ep39_s02.mp3",
+   "audio/ep39_s03.mp3",
+   "audio/ep39_s04.mp3",
+   "audio/ep39_s05.mp3",
+   "audio/ep39_s06.mp3",
+   "audio/ep39_s07.mp3",
+   "audio/ep39_s08.mp3",
+   "audio/ep39_s09.mp3",
+   "audio/ep39_s10.mp3",
+   "audio/ep39_s11.mp3",
+   "audio/ep39_s12.mp3",
+   "audio/ep39_s13.mp3",
+   "audio/ep39_s14.mp3",
+   "audio/ep39_s15.mp3",
+   "audio/ep39_s16.mp3",
+   "audio/ep39_s17.mp3",
+   "audio/ep39_s18.mp3",
+   "audio/ep39_s19.mp3",
+   "audio/ep39_s20.mp3",
+   "audio/ep39_s21.mp3",
+   "audio/ep39_s22.mp3",
+   "audio/ep39_s23.mp3",
+   "audio/ep39_s24.mp3",
+   "audio/ep39_s25.mp3",
+   "audio/ep39_s26.mp3",
+   "audio/ep39_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  195,
+  235
+ ]
+}
