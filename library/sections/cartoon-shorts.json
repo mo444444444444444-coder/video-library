@@ -1463,8 +1463,8 @@
    "duration_s": 32.709,
    "size_bytes": 10992253,
    "tag": "cartoon-shorts",
-   "status": "hold",
-   "hold_reason": "caption in master truncated: «كُلَّ» بلا «يَوْمٍ» — الحلقة نفسها محتاجة إعادة رندر"
+   "status": "superseded",
+   "superseded_by": "short-hikayat-ep49-r2"
   },
   {
    "slug": "short-hikayat-ep48",
@@ -1728,6 +1728,14 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep29-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 8592869,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-hikayat-ep49-r2",
+   "title": "بِرُّ الْكَبِيرِ بَرَكَةٌ فِي الْبَيْتِ — مقطع ٣٣ث",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-hikayat-ep49-r2.mp4",
+   "duration_s": 32.708,
+   "size_bytes": 11116047,
    "tag": "cartoon-shorts"
   }
  ]
