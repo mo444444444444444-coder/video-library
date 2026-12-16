@@ -97,11 +97,16 @@
       + '.schips{display:flex;gap:8px;overflow-x:auto;padding:10px 12px 6px;max-width:100%;margin:0;'
       + 'scrollbar-width:none}'
       + '.schips::-webkit-scrollbar{display:none}'
-      + '.sfade{position:absolute;top:0;bottom:6px;left:0;width:56px;pointer-events:none;'
-      + 'display:flex;align-items:center;justify-content:flex-start;padding-left:4px;'
-      + 'background:linear-gradient(to right,var(--bg) 30%,rgba(11,26,51,0));'
-      + 'color:var(--gold2);font-size:22px;font-weight:800;line-height:1;opacity:0;transition:opacity .18s}'
+      + '.sfade{position:absolute;top:0;bottom:6px;left:0;width:72px;pointer-events:none;'
+      + 'background:linear-gradient(to right,var(--bg) 52%,rgba(11,26,51,0));'
+      + 'opacity:0;transition:opacity .18s}'
       + '.schips-wrap.more .sfade{opacity:1}'
+      + '.snext{position:absolute;left:8px;top:50%;transform:translateY(-60%);width:34px;height:34px;'
+      + 'border-radius:50%;border:1px solid var(--line);background:#17325e;color:var(--gold2);'
+      + 'display:grid;place-items:center;font-size:18px;font-weight:800;line-height:1;cursor:pointer;'
+      + 'padding:0;opacity:0;transition:opacity .18s;box-shadow:0 2px 8px rgba(0,0,0,.35)}'
+      + '.schips-wrap.more .snext{opacity:1}'
+      + '.schips-wrap:not(.more) .snext{pointer-events:none}'
       + '.sstart{position:absolute;top:0;bottom:6px;right:0;width:40px;pointer-events:none;'
       + 'background:linear-gradient(to left,var(--bg) 30%,rgba(11,26,51,0));opacity:0;transition:opacity .18s}'
       + '.schips-wrap.start .sstart{opacity:1}'
@@ -150,12 +155,23 @@
     var fade = document.createElement('i');
     fade.className = 'sfade';
     fade.setAttribute('aria-hidden', 'true');
-    fade.textContent = '\u2039';
+    var snext = document.createElement('button');
+    snext.type = 'button';
+    snext.className = 'snext';
+    snext.setAttribute('aria-label', '\u0627\u0644\u0633\u0648\u0631 \u0627\u0644\u062a\u0627\u0644\u064a\u0629');
+    snext.textContent = '\u2039';
+    snext.addEventListener('click', function (e) {
+      e.preventDefault();
+      var step = Math.round(wrap.clientWidth * 0.72);
+      wrap.scrollLeft -= step;
+      setTimeout(syncFade, 260);
+    });
     var sstart = document.createElement('i');
     sstart.className = 'sstart';
     sstart.setAttribute('aria-hidden', 'true');
     outer.appendChild(sstart);
     outer.appendChild(fade);
+    outer.appendChild(snext);
 
     var tools = document.querySelector('.tools');
     var libchips = document.querySelector('.chips');
