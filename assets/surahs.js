@@ -119,6 +119,7 @@
       b.setAttribute('data-s', String(idx));
       b.innerHTML = label + (count ? '<b>' + toAr(count) + '</b>' : '');
       b.addEventListener('click', function () {
+        if (active === null && idx !== null) snapshot();
         chips.forEach(function (o) { o.classList.remove('on'); });
         b.classList.add('on');
         active = idx;
@@ -143,18 +144,28 @@
     var countEl = document.getElementById('epcount') || document.querySelector('.head .count');
     var baseCount = countEl ? countEl.textContent.trim() : '';
 
+    var snap = null;
+    function snapshot() {
+      snap = { hidden: cards.filter(function (el) { return el.classList.contains('hide'); }),
+               more: (document.getElementById('more') || {}).className || '' };
+    }
     function restore() {
       var frag = document.createDocumentFragment();
       cards.slice().sort(function (a, b) { return a.__i - b.__i; }).forEach(function (el) { frag.appendChild(el); });
       grid.appendChild(frag);
+      if (snap) {
+        cards.forEach(function (el) { el.classList.remove('hide'); });
+        snap.hidden.forEach(function (el) { el.classList.add('hide'); });
+        var m = document.getElementById('more');
+        if (m) m.className = snap.more;
+      }
     }
 
     function apply() {
       var shown = 0;
       if (active === null) {
-        cards.forEach(function (el) { el.classList.remove('hide'); });
-        shown = cards.length;
         restore();
+        shown = cards.filter(function (el) { return !el.classList.contains('hide'); }).length;
       } else {
         var list = active === -1 ? unknown : groups[active];
         cards.forEach(function (el) { el.classList.add('hide'); });
