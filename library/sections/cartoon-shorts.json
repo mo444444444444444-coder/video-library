@@ -482,7 +482,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep38.mp4",
    "duration_s": 36.5,
    "size_bytes": 2531435,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep38-35s"
   },
   {
    "slug": "short-kz-ep37",
@@ -490,7 +492,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep37.mp4",
    "duration_s": 36.5,
    "size_bytes": 2501791,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep37-35s"
   },
   {
    "slug": "short-kz-ep29",
@@ -592,7 +596,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep35.mp4",
    "duration_s": 36.5,
    "size_bytes": 2483250,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep35-35s"
   },
   {
    "slug": "short-kz-ep34",
@@ -706,7 +712,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep15.mp4",
    "duration_s": 36.5,
    "size_bytes": 2465818,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep15-35s"
   },
   {
    "slug": "short-kz-ep12",
@@ -1000,7 +1008,9 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep36.mp4",
    "duration_s": 36.0,
    "size_bytes": 2512889,
-   "tag": "cartoon-shorts"
+   "tag": "cartoon-shorts",
+   "status": "superseded",
+   "superseded_by": "short-kz-ep36-35s"
   },
   {
    "slug": "short-hikayat-ep117",
@@ -1786,6 +1796,46 @@
    "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep34-35s.mp4",
    "duration_s": 35.25,
    "size_bytes": 7756745,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep35-35s",
+   "title": "شورت صَديقُ المَطَر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep35-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7405816,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep36-35s",
+   "title": "المِفتاحُ الصَّغير — مقطع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep36-35s.mp4",
+   "duration_s": 35.292,
+   "size_bytes": 6366970,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep37-35s",
+   "title": "شورت خُبزٌ لِلجَميع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep37-35s.mp4",
+   "duration_s": 35.292,
+   "size_bytes": 7856685,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep38-35s",
+   "title": "شورت الظِّلُّ الَّذي صَنَعناه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep38-35s.mp4",
+   "duration_s": 35.292,
+   "size_bytes": 7469700,
+   "tag": "cartoon-shorts"
+  },
+  {
+   "slug": "short-kz-ep15-35s",
+   "title": "شورت نَخلَةُ الجَميع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep15-35s.mp4",
+   "duration_s": 35.25,
+   "size_bytes": 7231576,
    "tag": "cartoon-shorts"
   }
  ]
