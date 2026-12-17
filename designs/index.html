@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مذكرتك وبوستراتك جاهزة للطبع | تصميم كتب ومذكرات للمدرسين</title>
+<meta name="description" content="تصميم مذكرات وكتب وبوسترات للمدرسين، جاهزة للطبع. عيّنات من شغل اتعمل بالفعل، وأسعار واضحة، وتسليم في أيام.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مذكرتك وبوستراتك جاهزة للطبع">
+<meta property="og:description" content="تصميم مذكرات وكتب وبوسترات للمدرسين، جاهزة للطبع. عيّنات من شغل اتعمل بالفعل.">
+<meta property="og:image" content="https://mo444444444444444-coder.github.io/video-library/designs/photos/og.jpg">
+<meta property="og:url" content="https://mo444444444444444-coder.github.io/video-library/designs/">
+<meta name="theme-color" content="#f4efec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sand:#f4efec; --page:#ffffff; --ink:#251f21; --ink2:#585254; --ink3:#8b8385;
+    --hair:#eae9ea; --teal:#5f8f83; --gold:#c39a4e;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--sand); color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;
+    font-weight:400; line-height:1.75; font-size:15px;
+  }
+  .wrap{max-width:1040px; margin:0 auto; padding:16px}
+  .card{
+    background:var(--page); border-radius:24px; padding:24px;
+    box-shadow:0 1px 2px rgba(37,31,33,.05), 0 28px 56px -36px rgba(37,31,33,.30);
+  }
+  header{padding-bottom:20px; border-bottom:1px solid var(--hair)}
+  h1{margin:0 0 10px; font-size:clamp(25px,7.2vw,38px); line-height:1.3; font-weight:700; letter-spacing:-.01em}
+  .fact{margin:0 0 14px; color:var(--teal); font-weight:600; font-size:14px}
+  .intro{margin:0; color:var(--ink2); font-size:15px}
+  section{padding:26px 0; border-bottom:1px solid var(--hair)}
+  section:last-of-type{border-bottom:0}
+  .label{margin:0 0 6px; color:var(--ink3); font-size:12.5px; letter-spacing:.02em}
+  h2{margin:0 0 16px; font-size:clamp(19px,5vw,23px); line-height:1.4; font-weight:600}
+  .gallery{
+    display:flex; gap:12px; overflow-x:auto; padding:2px 2px 14px;
+    scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;
+  }
+  .gallery::-webkit-scrollbar{height:6px}
+  .gallery::-webkit-scrollbar-thumb{background:#ded8d4; border-radius:99px}
+  .shot{
+    flex:0 0 auto; scroll-snap-align:start; padding:0; border:1px solid var(--hair);
+    border-radius:12px; background:#fff; overflow:hidden; cursor:zoom-in;
+    box-shadow:0 1px 2px rgba(37,31,33,.05), 0 12px 24px -20px rgba(37,31,33,.45);
+  }
+  .shot img{display:block; height:250px; width:auto}
+  .facts{margin:18px 0 0; border-top:1px solid var(--hair)}
+  .factrow{display:flex; gap:16px; justify-content:space-between; align-items:baseline; padding:11px 0; border-bottom:1px solid var(--hair)}
+  .factrow dt{margin:0; color:var(--ink3); font-size:13px; flex:0 0 auto}
+  .factrow dd{margin:0; font-size:14.5px; text-align:left}
+  .note{margin:16px 0 0; color:var(--ink2); font-size:14px}
+  .price{display:flex; gap:14px; align-items:baseline; padding:15px 0; border-bottom:1px solid var(--hair)}
+  .price:first-of-type{border-top:1px solid var(--hair)}
+  .num{flex:0 0 auto; color:var(--ink3); font-size:13px; min-width:14px}
+  .pbody{flex:1 1 auto; min-width:0}
+  .pname{display:block; font-weight:600; font-size:15.5px}
+  .pdetail{display:block; color:var(--ink2); font-size:13.5px; line-height:1.65}
+  .pvalue{flex:0 0 auto; font-weight:600; font-size:15.5px; color:var(--teal); white-space:nowrap}
+  .callout{
+    margin-top:20px; background:#f8f3ee; border-radius:14px; padding:15px 17px;
+    border-inline-start:3px solid var(--gold);
+  }
+  .callout b{display:block; font-size:14px; margin-bottom:3px}
+  .callout span{color:var(--ink2); font-size:14px}
+  ol.steps{margin:0; padding:0; list-style:none; counter-reset:s}
+  ol.steps li{counter-increment:s; position:relative; padding:0 34px 0 0; margin-bottom:14px; color:var(--ink); font-size:15px}
+  ol.steps li::before{
+    content:counter(s); position:absolute; inset-inline-start:0; top:3px;
+    width:24px; height:24px; border-radius:50%; background:#eef3f1; color:var(--teal);
+    font-size:12.5px; font-weight:600; display:flex; align-items:center; justify-content:center;
+  }
+  ol.steps li:last-child{margin-bottom:0}
+  footer{padding-top:22px; color:var(--ink2); font-size:13.5px; line-height:1.8}
+  .lightbox{
+    position:fixed; inset:0; background:rgba(24,20,21,.92); display:none;
+    align-items:center; justify-content:center; padding:16px; z-index:50;
+  }
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%; max-height:92vh; border-radius:8px; box-shadow:0 30px 60px rgba(0,0,0,.5)}
+  .lightbox button{
+    position:absolute; top:10px; inset-inline-end:10px; width:44px; height:44px;
+    border:0; border-radius:50%; background:rgba(255,255,255,.14); color:#fff;
+    font-size:22px; line-height:1; cursor:pointer;
+  }
+  @media (min-width:768px){
+    .wrap{padding:32px}
+    .card{padding:36px}
+    .shot img{height:320px}
+    .intro{font-size:16px}
+    body{font-size:15.5px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <header>
+      <h1>مذكرتك وبوستراتك جاهزة للطبع</h1>
+      <p class="fact">تصميم كتب ومذكرات وبوسترات للمدرسين</p>
+      <p class="intro">اللي تحت شغل اتعمل بالفعل لمدرسين، مش نماذج متخيّلة. بص على الغلاف والفهرس وصفحة من جوّه، واختار اللي يناسبك.</p>
+    </header>
+
+    <section>
+      <p class="label">كتاب جاهز</p>
+      <h2>كتاب النماذج الاسترشادية</h2>
+      <div class="gallery">
+        <button class="shot" type="button"><img src="photos/gu-cover.jpg" alt="غلاف الكتاب الأخضر وعليه ختم الوزارة" loading="lazy"></button>
+        <button class="shot" type="button"><img src="photos/gu-index.jpg" alt="صفحة الفهرس وفيها النماذج مقسومة على السنوات" loading="lazy"></button>
+        <button class="shot" type="button"><img src="photos/gu-page.jpg" alt="صفحة من نموذج فيها أسئلة اختيار من متعدد وقطعة" loading="lazy"></button>
+      </div>
+      <dl class="facts">
+        <div class="factrow"><dt>النماذج</dt><dd>22 نموذجًا من 2021 حتى 2026</dd></div>
+        <div class="factrow"><dt>الأسئلة</dt><dd>869 سؤالًا</dd></div>
+        <div class="factrow"><dt>الصفحات</dt><dd>157 صفحة مقاس A4</dd></div>
+        <div class="factrow"><dt>الفهرس</dt><dd>أرقام الصفحات مطابقة للمطبوع</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <p class="label">عيّنة تصميم</p>
+      <h2>كتاب الامتحانات</h2>
+      <div class="gallery">
+        <button class="shot" type="button"><img src="photos/ex-cover.jpg" alt="غلاف الكتاب الكحلي وعليه اسم المدرس" loading="lazy"></button>
+        <button class="shot" type="button"><img src="photos/ex-index.jpg" alt="صفحة الفهرس وفيها الورقات وأرقام صفحاتها" loading="lazy"></button>
+        <button class="shot" type="button"><img src="photos/ex-page.jpg" alt="صفحة من الامتحان فيها قطعة وأسئلة اختيار من متعدد" loading="lazy"></button>
+      </div>
+      <dl class="facts">
+        <div class="factrow"><dt>التصميم</dt><dd>غلاف وفهرس وتنسيق لكل ورقة</dd></div>
+        <div class="factrow"><dt>المقاس</dt><dd>A4 جاهز للطبع</dd></div>
+        <div class="factrow"><dt>الترقيم</dt><dd>أرقام الصفحات مطابقة للمطبوع</dd></div>
+      </dl>
+      <p class="note">دي عيّنة تصميم. الكتاب الكامل بيتعمل على مادتك وعدد الأوراق اللي عندك.</p>
+    </section>
+
+    <section>
+      <p class="label">تلات مستويات</p>
+      <h2>الأسعار</h2>
+      <div class="price">
+        <span class="num">1</span>
+        <span class="pbody"><span class="pname">مذكرة كاملة</span><span class="pdetail">لحد 200 صفحة: غلاف وفهرس وتنسيق كامل وملف PDF جاهز للطبع</span></span>
+        <span class="pvalue">4,500 ج.م</span>
+      </div>
+      <div class="price">
+        <span class="num">2</span>
+        <span class="pbody"><span class="pname">باقة 10 بوسترات</span><span class="pdetail">كل بوستر بفكرة وخط وستايل مختلف</span></span>
+        <span class="pvalue">1,500 ج.م</span>
+      </div>
+      <div class="price">
+        <span class="num">3</span>
+        <span class="pbody"><span class="pname">المذكرة والباقة مع بعض</span><span class="pdetail">توفير 500 ج.م عن الطلب منفصلين</span></span>
+        <span class="pvalue">5,500 ج.م</span>
+      </div>
+      <div class="callout">
+        <b>مدة التسليم</b>
+        <span>المذكرة 5 أيام عمل. الباقة 48 ساعة. الاتنين مع بعض 7 أيام عمل. وتعديلين على التصميم قبل التسليم النهائي.</span>
+      </div>
+    </section>
+
+    <section>
+      <p class="label">الخطوات</p>
+      <h2>إزاي نبدأ</h2>
+      <ol class="steps">
+        <li>تبعتلي المادة اللي عندك أو الملف، وأي ستايل بتحبه.</li>
+        <li>أبعتلك الغلاف وأول 3 صفحات قبل ما أكمل، توافق أو تعدّل.</li>
+        <li>أسلّمك الملف النهائي PDF جاهز للطبع.</li>
+      </ol>
+    </section>
+
+    <footer>
+      الأسعار للتصميم والتنسيق والطبع على حسابك، ومتحدّثة 17 ديسمبر 2026. الصور من كتب اتعملت بالفعل. للطلب رد على الرسالة اللي وصلتك باللينك.
+    </footer>
+  </div>
+</div>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="صورة الصفحة">
+  <button type="button" id="lbclose" aria-label="إغلاق">×</button>
+  <img id="lbimg" src="" alt="">
+</div>
+<script>
+  (function(){
+    var lb = document.getElementById('lb');
+    var img = document.getElementById('lbimg');
+    var close = document.getElementById('lbclose');
+    function open(src, alt){ img.src = src; img.alt = alt || ''; lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function shut(){ lb.classList.remove('open'); img.src = ''; document.body.style.overflow = ''; }
+    Array.prototype.forEach.call(document.querySelectorAll('.shot'), function(b){
+      b.addEventListener('click', function(){ var i = b.querySelector('img'); open(i.src, i.alt); });
+    });
+    close.addEventListener('click', shut);
+    lb.addEventListener('click', function(e){ if (e.target === lb) shut(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') shut(); });
+  })();
+</script>
+</body>
+</html>
