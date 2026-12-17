@@ -428,17 +428,22 @@
       var order = [];
       groups.forEach(function (g) { g.items.forEach(function (x) { order.push(x); }); });
       var idx = order.indexOf(el);
-      if (idx < 0) return;
-      if (idx >= shown) shown = idx + 1;
-      render();
+      if (idx < 0) { shown = 1e9; render(); }
+      else if (idx >= shown) { shown = idx + 1; render(); }
       if (el.classList.contains('hide')) {
         search.value = '';
         activeFilter = null;
         chips.forEach(function (c, i) { c.classList.toggle('on', i === 0); });
-        shown = idx + 1;
+        if (idx >= 0) shown = idx + 1;
         render();
+        el.classList.remove('hide');
       }
-      setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 60);
+      /* الصور بتتحمّل تحت وبتحرّك الصفحة، فنعيد الضبط كذا مرة لحد ما تستقر */
+      var tries = 0;
+      (function settle() {
+        el.scrollIntoView({ block: 'start' });
+        if (++tries < 6) setTimeout(settle, 250 * tries);
+      })();
     }
     revealHash();
     window.addEventListener('hashchange', revealHash);
