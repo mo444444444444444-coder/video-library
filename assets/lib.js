@@ -418,6 +418,30 @@
     label();
     if (mode !== 'new') applyOrder();
     render();
+
+    /* ---------- فتح الكارت المطلوب من الهاش (#epNNNN) ---------- */
+    function revealHash() {
+      var id = (location.hash || '').replace(/^#/, '');
+      if (!id) return;
+      var el = document.getElementById(id);
+      if (!el || !isItem(el)) return;
+      var order = [];
+      groups.forEach(function (g) { g.items.forEach(function (x) { order.push(x); }); });
+      var idx = order.indexOf(el);
+      if (idx < 0) return;
+      if (idx >= shown) shown = idx + 1;
+      render();
+      if (el.classList.contains('hide')) {
+        search.value = '';
+        activeFilter = null;
+        chips.forEach(function (c, i) { c.classList.toggle('on', i === 0); });
+        shown = idx + 1;
+        render();
+      }
+      setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 60);
+    }
+    revealHash();
+    window.addEventListener('hashchange', revealHash);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
