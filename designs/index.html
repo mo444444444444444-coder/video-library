@@ -56,6 +56,16 @@
   .factrow dt{margin:0; color:var(--ink3); font-size:13px; flex:0 0 auto}
   .factrow dd{margin:0; font-size:14.5px; text-align:left}
   .note{margin:16px 0 0; color:var(--ink2); font-size:14px}
+  .offerbox{background:#f8f3ee; border:1px solid #eee5dc; border-radius:16px; padding:18px 18px 16px; border-inline-start:3px solid var(--gold)}
+  .offerhead{display:flex; align-items:baseline; justify-content:space-between; gap:10px}
+  .offerhead h2{margin:0; min-width:0; font-size:clamp(17px,4.5vw,22px)}
+  .offerprice{color:var(--teal); font-weight:700; font-size:20px; white-space:nowrap}
+  .offerlist{list-style:none; margin:10px 0 0; padding:0; display:grid; gap:6px}
+  .offerlist li{position:relative; padding-inline-start:18px; color:var(--ink); font-size:14.5px}
+  .offerlist li::before{content:""; position:absolute; inset-inline-start:0; top:10px; width:6px; height:6px; border-radius:50%; background:var(--gold)}
+  .offerfoot{margin:12px 0 0; color:var(--ink2); font-size:13.5px}
+  .promise{margin:16px 0 0; color:var(--ink); font-size:14px; padding-inline-start:12px; border-inline-start:2px solid var(--teal)}
+  @media (min-width:768px){ .offerlist{grid-template-columns:repeat(3,auto); gap:18px} }
   .price{display:flex; gap:14px; align-items:baseline; padding:15px 0; border-bottom:1px solid var(--hair)}
   .price:first-of-type{border-top:1px solid var(--hair)}
   .num{flex:0 0 auto; color:var(--ink3); font-size:13px; min-width:14px}
@@ -107,6 +117,22 @@
       <p class="intro">اللي تحت شغل اتعمل بالفعل لمدرسين، مش نماذج متخيّلة. بص على الغلاف والفهرس وصفحة من جوّه، واختار اللي يناسبك.</p>
     </header>
 
+    <section class="offer">
+      <p class="label">ابدأ من هنا</p>
+      <div class="offerbox">
+        <div class="offerhead">
+          <h2>باقة المراجعة النهائية</h2>
+          <span class="offerprice">800 ج.م</span>
+        </div>
+        <ul class="offerlist">
+          <li>غلاف مذكرة</li>
+          <li>3 بوسترات</li>
+          <li>تنسيق امتحان واحد</li>
+        </ul>
+        <p class="offerfoot">تسليم 48 ساعة.</p>
+      </div>
+    </section>
+
     <section>
       <p class="label">كتاب جاهز</p>
       <h2>كتاب النماذج الاسترشادية</h2>
@@ -140,12 +166,12 @@
     </section>
 
     <section>
-      <p class="label">تلات مستويات</p>
+      <p class="label">أربع مستويات</p>
       <h2>الأسعار</h2>
       <div class="price">
         <span class="num">1</span>
-        <span class="pbody"><span class="pname">مذكرة كاملة</span><span class="pdetail">لحد 200 صفحة: غلاف وفهرس وتنسيق كامل وملف PDF جاهز للطبع</span></span>
-        <span class="pvalue">4,500 ج.م</span>
+        <span class="pbody"><span class="pname">باقة المراجعة النهائية</span><span class="pdetail">غلاف مذكرة و3 بوسترات وتنسيق امتحان واحد</span></span>
+        <span class="pvalue">800 ج.م</span>
       </div>
       <div class="price">
         <span class="num">2</span>
@@ -154,9 +180,15 @@
       </div>
       <div class="price">
         <span class="num">3</span>
-        <span class="pbody"><span class="pname">المذكرة والباقة مع بعض</span><span class="pdetail">توفير 500 ج.م عن الطلب منفصلين</span></span>
+        <span class="pbody"><span class="pname">مذكرة كاملة</span><span class="pdetail">لحد 200 صفحة: غلاف وفهرس وتنسيق كامل وملف PDF جاهز للطبع</span></span>
+        <span class="pvalue">4,500 ج.م</span>
+      </div>
+      <div class="price">
+        <span class="num">4</span>
+        <span class="pbody"><span class="pname">المذكرة و10 بوسترات مع بعض</span><span class="pdetail">توفير 500 ج.م عن الطلب منفصلين</span></span>
         <span class="pvalue">5,500 ج.م</span>
       </div>
+      <p class="promise">رد على واتساب في نفس اليوم، وملف جاهز للمطبعة + الملف القابل للتعديل.</p>
       <div class="callout">
         <b>مدة التسليم</b>
         <span>المذكرة 5 أيام عمل. الباقة 48 ساعة. الاتنين مع بعض 7 أيام عمل. وتعديلين على التصميم قبل التسليم النهائي.</span>
