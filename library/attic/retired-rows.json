@@ -103,5 +103,20 @@
   "format": "short",
   "retired_at": "2026-12-18",
   "retired_reason": "v129: 70% fill + 75s cap (Main, 18 Dec 2026); replaced in place"
+ },
+ {
+  "id": "religious-new/ep1583",
+  "section": "السلسلة الدينية",
+  "kind": "ديني",
+  "title": "الحلقة ١٥٨٣ · سورة الذاريات: يوم هم على النار يفتنون (١٣)",
+  "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious-r4/ep1583-r9-87ea1964e3.mp4",
+  "poster": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious-r4/ep1583-r9-270f5039b1-vertical.jpg",
+  "mb": 0.47,
+  "at": "2026-12-16",
+  "tag": "religious-r4",
+  "duration_s": 21.24,
+  "format": "short",
+  "retired_at": "2026-12-18",
+  "retired_reason": "Main 18 Dec 2026: 1583 rebuilt on a chosen 3-line split so the card passes 70% fill in height and width"
  }
 ]
