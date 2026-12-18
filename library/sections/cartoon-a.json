@@ -1,1095 +1,1095 @@
 {
-  "section": "cartoon",
-  "series": "الكرتون زمان",
-  "owner": "cartoon-a",
-  "items": [
-    {
-      "slug": "kz-ep05-alrahma-la-tadii-r16",
-      "title": "الرَّحمَةُ لا تَضيع",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep05-alrahma-la-tadii-r16.mp4",
-      "duration_s": 216.6,
-      "size_bytes": 32985816,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep06-alwaqt-la-yaud-r13",
-      "title": "الوَقتُ لا يَعود",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep06-alwaqt-la-yaud-r13.mp4",
-      "duration_s": 219.0,
-      "size_bytes": 33852473,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep08-alkanz-r3",
-      "title": "الكَنزُ الَّذي نَسِيتُه",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep08-alkanz-r3.mp4",
-      "duration_s": 215.7,
-      "size_bytes": 32312336,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep09-alyadan-alnazifatan-r3",
-      "title": "اليَدانِ النَّظيفَتان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep09-alyadan-alnazifatan-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32340923,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep10-alkurah-wa-amm-hasan-r7",
-      "title": "الكُرَةُ وَالعَمُّ حَسَن",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep10-alkurah-wa-amm-hasan-r7.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32534420,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep11-alwalad-allathi-qal-alhaqiqah-r3",
-      "title": "الوَلَدُ الَّذي قالَ الحَقيقَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep11-alwalad-allathi-qal-alhaqiqah-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32276564,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep12-haql-salim-r4",
-      "title": "حَقلُ سَليم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep12-haql-salim-r4.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32390650,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep13-alraghif-almukhtalif-r4",
-      "title": "الرَّغيفُ الَّذي قَسَمناه",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep13-alraghif-almukhtalif-r4.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32457824,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep14-alkis-allathi-wajadtuh-r3",
-      "title": "الكيسُ الَّذي وَجَدتُه",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep14-alkis-allathi-wajadtuh-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32719405,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep15-nakhlat-aljami-r4",
-      "title": "نَخلَةُ الجَميع",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep15-nakhlat-aljami-r4.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32351236,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep16-alfanos-fi-allayl-r3",
-      "title": "الفانوسُ في اللَّيل",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep16-alfanos-fi-allayl-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32318248,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep17-asafir-alshita-r3",
-      "title": "عَصافيرُ الشِّتاء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep17-asafir-alshita-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32603831,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep18-qidr-alsabr-r3",
-      "title": "قِدرُ الصَّبر",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep18-qidr-alsabr-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32340902,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep19-bab-alilm-r3",
-      "title": "بابُ العِلم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep19-bab-alilm-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32512192,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep20-ajaruna-walmayh-r3",
-      "title": "جارُنا وَالماء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep20-ajaruna-walmayh-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32490335,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep21-shajarat-alimun-r3",
-      "title": "شَجَرَةُ اللَّيمون",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep21-shajarat-alimun-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32415996,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep22-zill-alam-r2",
-      "title": "ظِلُّ العَمِّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep22-zill-alam-r2.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32438909,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep23-aljisr-alkhashabi-r2",
-      "title": "الجِسرُ الخَشَبيّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep23-aljisr-alkhashabi-r2.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32661714,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep24-waad-salim-v2-r2",
-      "title": "وَعْدُ سَليم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep24-waad-salim-v2-r2.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32438817,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep25-sullam-rasheed-r5",
-      "title": "سُلَّمُ عَمِّ رَشيد",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep25-sullam-rasheed-r5.mp4",
-      "duration_s": 215.7,
-      "size_bytes": 32966970,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep26-qindil-alhay-r4",
-      "title": "قِنديلُ الحَيِّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep26-qindil-alhay-r4.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32553333,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep27-bir-alhay-r3",
-      "title": "بِئرُ الحَيِّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep27-bir-alhay-r3.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32557190,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep28-khubz-alfajr-r7",
-      "title": "خُبزُ الفَجر",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep28-khubz-alfajr-r7.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32767665,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep29-aljarra-walajala-r10",
-      "title": "الجَرَّةُ وَالعَجَلَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep29-aljarra-walajala-r10.mp4",
-      "duration_s": 215.8,
-      "size_bytes": 32692895,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep30-almizan-aladl",
-      "title": "الميزانُ العَدل",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep30-almizan-aladl.mp4",
-      "duration_s": 216.3,
-      "size_bytes": 32775143,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep31-alzuhur-alladhi-istarhna-r2",
-      "title": "الظُّهرُ الَّذي اِستَرَحنا فيه",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep31-alzuhur-alladhi-istarhna-r2.mp4",
-      "duration_s": 216.5,
-      "size_bytes": 32807537,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep32-alshama-allati-shareknaha-r2",
-      "title": "الشَّمعَةُ الَّتي شارَكناها",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep32-alshama-allati-shareknaha-r2.mp4",
-      "duration_s": 216.2,
-      "size_bytes": 32744197,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep33-bayt-annaml-almuhaddam-r2",
-      "title": "بَيتُ النَّملِ المُهدَّم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep33-bayt-annaml-almuhaddam-r2.mp4",
-      "duration_s": 210.3,
-      "size_bytes": 31940142,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep34-altariq-alladhi-aslahahu-alhay",
-      "title": "الطَّريقُ الَّذي أَصلَحَهُ الحَي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep34-altariq-alladhi-aslahahu-alhay.mp4",
-      "duration_s": 202.3,
-      "size_bytes": 30612666,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep35-sadiq-almatar-r2",
-      "title": "صَديقُ المَطَر",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep35-sadiq-almatar-r2.mp4",
-      "duration_s": 200.3,
-      "size_bytes": 30271764,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep36-almiftah-alsaghir-r2",
-      "title": "المِفتاحُ الصَّغير",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep36-almiftah-alsaghir-r2.mp4",
-      "duration_s": 201.5,
-      "size_bytes": 30695009,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep37-khubz-liljami-r2",
-      "title": "خُبزٌ لِلجَميع",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep37-khubz-liljami-r2.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 30214131,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep38-alzill-alladhi-sanahnah",
-      "title": "الظِّلُّ الَّذي صَنَعناه",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep38-alzill-alladhi-sanahnah.mp4",
-      "duration_s": 198.7,
-      "size_bytes": 29840275,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep39-alkitab-alladhi-aadtuh-r2",
-      "title": "الكِتابُ الَّذي أَعَدتُهُ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep39-alkitab-alladhi-aadtuh-r2.mp4",
-      "duration_s": 200.5,
-      "size_bytes": 30531442,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep40-alsabr-yunbit-r2",
-      "title": "الصَّبرُ يُنبِتُ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep40-alsabr-yunbit-r2.mp4",
-      "duration_s": 199.0,
-      "size_bytes": 29804560,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep41-ashkur-ma-indy",
-      "title": "أَشكُرُ ما عِندي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep41-ashkur-ma-indy.mp4",
-      "duration_s": 198.3,
-      "size_bytes": 29955653,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep42-naoud-asadqaa",
-      "title": "نَعودُ أَصدِقاء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep42-naoud-asadqaa.mp4",
-      "duration_s": 198.0,
-      "size_bytes": 47734140,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep43-uhawil-marratan-ukhra",
-      "title": "أُحاوِلُ مَرَّةً أُخْرى",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep43-uhawil-marratan-ukhra.mp4",
-      "duration_s": 199.0,
-      "size_bytes": 30173549,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep44-asal-iza-lam-aarif",
-      "title": "أَسْأَلُ إِذا لَمْ أَعرِف",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep44-asal-iza-lam-aarif.mp4",
-      "duration_s": 198.4,
-      "size_bytes": 29946113,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep45-alwaqt-la-yantazir",
-      "title": "الوَقْتُ لا يَنتَظِر",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep45-alwaqt-la-yantazir.mp4",
-      "duration_s": 203.7,
-      "size_bytes": 30734523,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep46-aatadhir-hina-ukhti",
-      "title": "أَعتَذِرُ حينَ أُخطِئ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep46-aatadhir-hina-ukhti.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 30149536,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep47-amanat-alsunduq",
-      "title": "أَحفَظُ الأَمانَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep47-amanat-alsunduq.mp4",
-      "duration_s": 203.5,
-      "size_bytes": 30542462,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep48-usaid-fi-albeit",
-      "title": "أُساعِدُ في البَيت",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep48-usaid-fi-albeit.mp4",
-      "duration_s": 201.5,
-      "size_bytes": 30386752,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep49-la-ahkum-qabla-an-aarif",
-      "title": "لا أَحكُمُ قَبلَ أَن أَعرِف",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep49-la-ahkum-qabla-an-aarif.mp4",
-      "duration_s": 202.5,
-      "size_bytes": 30937173,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep50-alrifq-bilhayawan",
-      "title": "الرِّفْقُ بِالحَيَوان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep50-alrifq-bilhayawan.mp4",
-      "duration_s": 202.0,
-      "size_bytes": 30596464,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep51-alsidq-filbay",
-      "title": "الصِّدقُ في البَيع",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep51-alsidq-filbay.mp4",
-      "duration_s": 201.7,
-      "size_bytes": 30765650,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep52-altaghallub-alalghadab",
-      "title": "أَملِكُ غَضَبي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep52-altaghallub-alalghadab.mp4",
-      "duration_s": 200.8,
-      "size_bytes": 30367026,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep53-ihtiram-almualim",
-      "title": "أَحتَرِمُ مُعَلِّمي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep53-ihtiram-almualim.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 30523918,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep54-alnazafa-fi-makanina",
-      "title": "نُحافِظُ عَلى مَكانِنا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep54-alnazafa-fi-makanina.mp4",
-      "duration_s": 199.4,
-      "size_bytes": 30527217,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep55-birr-alwalidayn",
-      "title": "أَبٌ يَتعَبُ مِن أَجلِنا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep55-birr-alwalidayn.mp4",
-      "duration_s": 202.9,
-      "size_bytes": 30891956,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep56-altawun-qutwat-alqalb",
-      "title": "نَعمَلُ مَعًا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep56-altawun-qutwat-alqalb.mp4",
-      "duration_s": 203.1,
-      "size_bytes": 30600171,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep57-alsabr-wa-almuhawala",
-      "title": "أُحاوِلُ مِن جَديد",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep57-alsabr-wa-almuhawala.mp4",
-      "duration_s": 206.5,
-      "size_bytes": 31519822,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep58-adab-altaam-wa-adam-alisraf",
-      "title": "أَدَبُ الطَّعام",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep58-adab-altaam-wa-adam-alisraf.mp4",
-      "duration_s": 202.2,
-      "size_bytes": 30347289,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep59-silat-alrahim-wa-ziyarat-almareed",
-      "title": "بابُ الخالَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep59-silat-alrahim-wa-ziyarat-almareed.mp4",
-      "duration_s": 201.9,
-      "size_bytes": 43039006,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep60-alistidhan-qabla-aldkhoul-r2",
-      "title": "أَستَأذِنُ أَوَّلًا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep60-alistidhan-qabla-aldkhoul-r2.mp4",
-      "duration_s": 201.6,
-      "size_bytes": 30395765,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep61-alrifq-bil-asghar",
-      "title": "رِفقًا بِالصَّغير",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep61-alrifq-bil-asghar.mp4",
-      "duration_s": 201.7,
-      "size_bytes": 29811292,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep62-alshukr-ala-alnima",
-      "title": "الشُّكرُ يُزيد",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep62-alshukr-ala-alnima.mp4",
-      "duration_s": 200.8,
-      "size_bytes": 30394353,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep63-almuhafaza-ala-almiah",
-      "title": "قَطرَةٌ تُهِمّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep63-almuhafaza-ala-almiah.mp4",
-      "duration_s": 202.8,
-      "size_bytes": 30099388,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep64-la-naskhar-min-ahad",
-      "title": "لا نَضحَكُ عَلى أَحَد",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep64-la-naskhar-min-ahad.mp4",
-      "duration_s": 205.9,
-      "size_bytes": 54984225,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep65-musaadat-alkabir",
-      "title": "يَدٌ لِلعَمِّ سالِم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep65-musaadat-alkabir.mp4",
-      "duration_s": 203.5,
-      "size_bytes": 30217650,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep66-alitiraf-bilkhata",
-      "title": "أَعتَرِفُ أَمامَ الجَميع",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep66-alitiraf-bilkhata.mp4",
-      "duration_s": 206.5,
-      "size_bytes": 31115326,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep67-tartib-alashia",
-      "title": "رَتِّب قَبلَ النَّوم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep67-tartib-alashia.mp4",
-      "duration_s": 203.5,
-      "size_bytes": 30413566,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep68-la-nudee-alkahraba",
-      "title": "لا نُضيِعُ الكَهرباء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep68-la-nudee-alkahraba.mp4",
-      "duration_s": 208.0,
-      "size_bytes": 31621220,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep69-alssamt-indama-yatakallam",
-      "title": "الصَّمتُ عِندَما يَتَكَلَّمُ الكَبير",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep69-alssamt-indama-yatakallam.mp4",
-      "duration_s": 206.4,
-      "size_bytes": 30698800,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep70-alssidq-ma3a-aljar",
-      "title": "الصِّدقُ مَعَ الجار",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep70-alssidq-ma3a-aljar.mp4",
-      "duration_s": 201.5,
-      "size_bytes": 30237357,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep71-alhifaz-ala-alwaqt",
-      "title": "الحِفاظُ عَلى الوَقتِ في المَدرَسَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep71-alhifaz-ala-alwaqt.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 29521704,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep72-musa3adat-alkabir",
-      "title": "مُساعَدَةُ كَبيرِ السِّنّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep72-musa3adat-alkabir.mp4",
-      "duration_s": 204.7,
-      "size_bytes": 30804620,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep73-aliqtisad-filmaa",
-      "title": "الاِقتِصادُ في الماء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep73-aliqtisad-filmaa.mp4",
-      "duration_s": 199.4,
-      "size_bytes": 29294355,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep74-alrifq-bilhayawan",
-      "title": "الرِّفْقُ بِالحَيَوان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep74-alrifq-bilhayawan.mp4",
-      "duration_s": 197.5,
-      "size_bytes": 29644784,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep75-taqdim-alawn-liljar",
-      "title": "تَقَديمُ العَونِ لِلجار",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep75-taqdim-alawn-liljar.mp4",
-      "duration_s": 195.6,
-      "size_bytes": 29003505,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep76-alitidhar-ind-alkhata",
-      "title": "الاِعتِذارُ عِندَ الخَطَأ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep76-alitidhar-ind-alkhata.mp4",
-      "duration_s": 201.2,
-      "size_bytes": 30295582,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep77-birr-alwalidayn",
-      "title": "بِرُّ الوالِدَين",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep77-birr-alwalidayn.mp4",
-      "duration_s": 205.0,
-      "size_bytes": 30557486,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep78-husn-alsann",
-      "title": "حُسنُ الظَّنِّ بِالنّاس",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep78-husn-alsann.mp4",
-      "duration_s": 201.3,
-      "size_bytes": 30090825,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep79-annazafa-minaliman",
-      "title": "النَّظافَةُ مِنَ الإيمان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep79-annazafa-minaliman.mp4",
-      "duration_s": 203.2,
-      "size_bytes": 30129059,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep80-alssidq-filklam",
-      "title": "الصَّدقُ في الكَلام",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep80-alssidq-filklam.mp4",
-      "duration_s": 204.7,
-      "size_bytes": 30550964,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep81-al3amal-biiqtan",
-      "title": "العَمَلُ بِإِتقان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep81-al3amal-biiqtan.mp4",
-      "duration_s": 203.8,
-      "size_bytes": 30344325,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep82-alshukr-alan3iam",
-      "title": "الشُّكرُ عَلى النِّعَم",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep82-alshukr-alan3iam.mp4",
-      "duration_s": 203.8,
-      "size_bytes": 30334546,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep83-alijtihad-filtalab",
-      "title": "الاِجتِهادُ في الطَّلَب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep83-alijtihad-filtalab.mp4",
-      "duration_s": 198.8,
-      "size_bytes": 29926724,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep84-alamanah-filwadia",
-      "title": "الأَمانَةُ في الوَديعَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep84-alamanah-filwadia.mp4",
-      "duration_s": 198.9,
-      "size_bytes": 29783459,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep85-qatratun-tuhsab",
-      "title": "قَطرَةٌ تُحسَبُ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep85-qatratun-tuhsab.mp4",
-      "duration_s": 198.3,
-      "size_bytes": 29956286,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep86-alwaad-dayn",
-      "title": "الوَعْدُ دَينٌ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep86-alwaad-dayn.mp4",
-      "duration_s": 200.8,
-      "size_bytes": 30076032,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep87-kalima-jariha",
-      "title": "كَلِمَةٌ جارِحَةٌ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep87-kalima-jariha.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29896470,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep88-kull-shay-fi-makanih",
-      "title": "كُلُّ شَيءٍ في مَكانِهِ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep88-kull-shay-fi-makanih.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 29990719,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep89-adab-almascid",
-      "title": "أَدَبُ المَسجِدِ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep89-adab-almascid.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 29669877,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep90-hadiqat-adil",
-      "title": "حَديقَةُ عادِل",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep90-hadiqat-adil.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 29827663,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep91-asma3-jayyidan",
-      "title": "أَسمَعُ جَيِّدًا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep91-asma3-jayyidan.mp4",
-      "duration_s": 200.3,
-      "size_bytes": 29859333,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep92-usa3id-ummi",
-      "title": "أُساعِدُ أُمّي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep92-usa3id-ummi.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29454938,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep93-shukran-ya-3amm",
-      "title": "شُكرًا يا عَمّي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep93-shukran-ya-3amm.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 30013615,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep94-alssidq-filtijara",
-      "title": "الصِّدقُ في التِّجارَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep94-alssidq-filtijara.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29877650,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep95-nahnu-ma3an",
-      "title": "نَحنُ مَعًا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep95-nahnu-ma3an.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 30128419,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep96-jaruna-alsaqf",
-      "title": "سَطحُ جارِنا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep96-jaruna-alsaqf.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 30028755,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep97-alam-assinn",
-      "title": "أَلَمُ السِّنِّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep97-alam-assinn.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 30458603,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep98-alkura-ma3an",
-      "title": "الكُرَةُ مَعًا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep98-alkura-ma3an.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 30045251,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep99-antazir-dawri",
-      "title": "أَنتَظِرُ دَوري",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep99-antazir-dawri.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 29627193,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep100-aabur-alsharee-biaman_v2",
-      "title": "أَعبُرُ الشّارِعَ بِأَمان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep100-aabur-alsharee-biaman_v2.mp4",
-      "duration_s": 216.7,
-      "size_bytes": 47087000,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep101-uhafiz-ala-kitabi",
-      "title": "أُحافِظُ عَلى كِتابي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep101-uhafiz-ala-kitabi.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29977988,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep102-adab-alta3am",
-      "title": "آدابُ الطَّعام",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep102-adab-alta3am.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29889360,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep103-nazafat-alhayy",
-      "title": "نَظافَةُ الحَيِّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep103-nazafat-alhayy.mp4",
-      "duration_s": 200.3,
-      "size_bytes": 29969038,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep104-huduu-allayl",
-      "title": "هُدوءُ اللَّيل",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep104-huduu-allayl.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 29998958,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep105-ihfaz-aynayk",
-      "title": "عَينايَ كَنزي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep105-ihfaz-aynayk.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29720416,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep106-alhasad-ma3an",
-      "title": "الحَصادُ مَعًا",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep106-alhasad-ma3an.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 29801255,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep107-uhafiz-ala-asnani",
-      "title": "أُحافِظُ عَلى أَسْناني",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep107-uhafiz-ala-asnani.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29856056,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep108-la-nudee-alkhubz",
-      "title": "لا نُضيِّعُ الخُبز",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep108-la-nudee-alkhubz.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29386222,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep109-usa3id-filmatbakh",
-      "title": "أُساعِدُ في المَطبَخ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep109-usa3id-filmatbakh.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 30314082,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep110-adab-ziyarat-almareed_v2",
-      "title": "أَزورُ جاري المَريض",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep110-adab-ziyarat-almareed_v2.mp4",
-      "duration_s": 200.2,
-      "size_bytes": 29680550,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep111-la-nusrif-filmaa",
-      "title": "لا نُسرِفُ في الماء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep111-la-nusrif-filmaa.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 37112143,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep112-awaffir-min-masroofi",
-      "title": "أُوَفِّرُ مِن مَصروفي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep112-awaffir-min-masroofi.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 40965887,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep113-la-atakallam-an-ahad-bisoo_v2",
-      "title": "لا أَتَكَلَّمُ عَن أَحَدٍ بِسوء",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep113-la-atakallam-an-ahad-bisoo_v2.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 50424106,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep114-la-aftah-albab-lighareeb",
-      "title": "لا أَفتَحِ البابَ لِغَريب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep114-la-aftah-albab-lighareeb.mp4",
-      "duration_s": 216.8,
-      "size_bytes": 34124016,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep115-antazir-dawri",
-      "title": "أَنتَظِرُ دَوري",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep115-antazir-dawri.mp4",
-      "duration_s": 199.4,
-      "size_bytes": 33816123,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep116-usharik-luabi",
-      "title": "أُشارِكُ لُعَبي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep116-usharik-luabi.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 29715086,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep118-altibba-tamshi",
-      "title": "الطِّيبَةُ تَمْشِي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep118-altibba-tamshi.mp4",
-      "duration_s": 200.1,
-      "size_bytes": 31453531,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep119-ashrah-aldarsa",
-      "title": "أَشرَحُ الدَّرسَ لِصَديقي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep119-ashrah-aldarsa.mp4",
-      "duration_s": 200.0,
-      "size_bytes": 35171130,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep120-astadhin-qabla-an-usawwir",
-      "title": "أَستَأذِنُ قَبلَ أَن أُصَوِّر",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep120-astadhin-qabla-an-usawwir.mp4",
-      "duration_s": 176.0,
-      "size_bytes": 28901561,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep121-aqra-alrisala",
-      "title": "أَقرَأُ الرِّسالَةَ لِمَن لا يَقرَأ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep121-aqra-alrisala.mp4",
-      "duration_s": 176.0,
-      "size_bytes": 26617193,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep122-ihfaz-sirr-sadiqi",
-      "title": "أَحفَظُ سِرَّ صَديقي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep122-ihfaz-sirr-sadiqi.mp4",
-      "duration_s": 176.2,
-      "size_bytes": 31583837,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep123-alamanah-kanz",
-      "title": "الأَمانَةُ كَنز",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep123-alamanah-kanz.mp4",
-      "duration_s": 171.1,
-      "size_bytes": 28950081,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep125-la-asbah-wahdi",
-      "title": "لا أَسبَحُ وَحدي",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep125-la-asbah-wahdi.mp4",
-      "duration_s": 169.1,
-      "size_bytes": 29506204,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep126-al-asad-wal-far",
-      "title": "الأَسَدُ وَالفَأر",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep126-al-asad-wal-far.mp4",
-      "duration_s": 450.458,
-      "size_bytes": 20754894,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep127-al-sulahfah-wal-arnab",
-      "title": "السُّلَحفاةُ وَالأَرنب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep127-al-sulahfah-wal-arnab.mp4",
-      "duration_s": 233.4,
-      "size_bytes": 15179871,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep128-al-hamama-wal-namla",
-      "title": "الحَمامَةُ وَالنَّملَة",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep128-al-hamama-wal-namla.mp4",
-      "duration_s": 236.4,
-      "size_bytes": 24203442,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep129-al-ghurab-al-atshan",
-      "title": "الغُرابُ العَطشان",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep129-al-ghurab-al-atshan.mp4",
-      "duration_s": 222.7,
-      "size_bytes": 18054246,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep130-al-thalab-wal-inab",
-      "title": "الثَّعلَبُ وَالعِنَب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep130-al-thalab-wal-inab.mp4",
-      "duration_s": 222.4,
-      "size_bytes": 13802725,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep131-al-namla-wal-jundub",
-      "title": "النَّملَةُ وَالجُندُب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep131-al-namla-wal-jundub.mp4",
-      "duration_s": 222.4,
-      "size_bytes": 25095303,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep132-al-kalb-wal-zill",
-      "title": "الكَلبُ وَالظِّلّ",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep132-al-kalb-wal-zill.mp4",
-      "duration_s": 222.4,
-      "size_bytes": 23158597,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep133-al-thalab-wal-ghurab",
-      "title": "الثَّعلَبُ وَالغُراب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-ep133-fix-branch/kz-ep133-al-thalab-wal-ghurab.mp4",
-      "duration_s": 222.4,
-      "size_bytes": 26107538,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep134-al-asad-wal-thalab",
-      "title": "الأَسَدُ وَالثَّعلَب",
-      "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-ep134/kz-ep134-al-asad-wal-thalab.mp4",
-      "duration_s": 222.4,
-      "size_bytes": 20324609,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep135-al-kalb-wal-thalab",
-      "title": "الكَلبُ وَالثَّعلَب",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep135/kz-ep135-al-kalb-wal-thalab.mp4",
-      "duration_s": 230.833,
-      "size_bytes": 25267006,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep136-al-thalab-wal-sulahfa",
-      "title": "الثَّعلَبُ وَالسُّلَحفاة",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep136/kz-ep136-al-thalab-wal-sulahfa.mp4",
-      "duration_s": 206.2,
-      "size_bytes": 23500182,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep137-al-ghurab-wal-hamama",
-      "title": "الغُرابُ وَالحَمامَة",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep137/kz-ep137-al-ghurab-wal-hamama.mp4",
-      "duration_s": 206.2,
-      "size_bytes": 22694417,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep138-al-ar-nab-wal-sulahfa",
-      "title": "الأَرنَبُ وَالسُّلَحفاة",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep138/kz-ep138-al-ar-nab-wal-sulahfa.mp4",
-      "duration_s": 206.2,
-      "size_bytes": 21466764,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep139-al-far-wal-thalab",
-      "title": "الفَأرُ وَالثَّعلَب",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep139/kz-ep139-al-far-wal-thalab.mp4",
-      "duration_s": 201.0,
-      "size_bytes": 22926736,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep140-al-hamama-wal-thalab-al-mutanakkir",
-      "title": "الحَمامَةُ وَالثَّعلَبُ المُتَنَكِّر",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep140/kz-ep140-al-hamama-wal-thalab-al-mutanakkir.mp4",
-      "duration_s": 214.44,
-      "size_bytes": 25422824,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep141-al-sulahfa-allati-aradat-an-tatir",
-      "title": "السُّلَحفاةُ الَّتي أَرادَت أَن تَطير",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep141/kz-ep141-al-sulahfa-allati-aradat-an-tatir.mp4",
-      "duration_s": 212.04,
-      "size_bytes": 23593997,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep143-al-awwal-awwalan",
-      "title": "الأَوَّلُ أَوَّلًا",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep143/kz-ep143-al-awwal-awwalan.mp4",
-      "duration_s": 209.78,
-      "size_bytes": 25939670,
-      "tag": "cartoon"
-    },
-    {
-      "slug": "kz-ep144-al-jarrah-al-mashquqah",
-      "title": "الجَرَّةُ المَشقوقَة",
-      "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep144/kz-ep144-al-jarrah-al-mashquqah.mp4",
-      "duration_s": 217.88,
-      "size_bytes": 24205224,
-      "tag": "cartoon"
-    }
-  ]
+ "section": "cartoon",
+ "series": "الكرتون زمان",
+ "owner": "cartoon-a",
+ "items": [
+  {
+   "slug": "kz-ep05-alrahma-la-tadii-r16",
+   "title": "الرَّحمَةُ لا تَضيع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep05-alrahma-la-tadii-r16.mp4",
+   "duration_s": 216.6,
+   "size_bytes": 32985816,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep06-alwaqt-la-yaud-r13",
+   "title": "الوَقتُ لا يَعود",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep06-alwaqt-la-yaud-r13.mp4",
+   "duration_s": 219.0,
+   "size_bytes": 33852473,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep08-alkanz-r3",
+   "title": "الكَنزُ الَّذي نَسِيتُه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep08-alkanz-r3.mp4",
+   "duration_s": 215.7,
+   "size_bytes": 32312336,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep09-alyadan-alnazifatan-r3",
+   "title": "اليَدانِ النَّظيفَتان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep09-alyadan-alnazifatan-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32340923,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep10-alkurah-wa-amm-hasan-r7",
+   "title": "الكُرَةُ وَالعَمُّ حَسَن",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep10-alkurah-wa-amm-hasan-r7.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32534420,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep11-alwalad-allathi-qal-alhaqiqah-r3",
+   "title": "الوَلَدُ الَّذي قالَ الحَقيقَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep11-alwalad-allathi-qal-alhaqiqah-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32276564,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep12-haql-salim-r4",
+   "title": "حَقلُ سَليم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep12-haql-salim-r4.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32390650,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep13-alraghif-almukhtalif-r4",
+   "title": "الرَّغيفُ الَّذي قَسَمناه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep13-alraghif-almukhtalif-r4.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32457824,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep14-alkis-allathi-wajadtuh-r3",
+   "title": "الكيسُ الَّذي وَجَدتُه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep14-alkis-allathi-wajadtuh-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32719405,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep15-nakhlat-aljami-r4",
+   "title": "نَخلَةُ الجَميع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep15-nakhlat-aljami-r4.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32351236,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep16-alfanos-fi-allayl-r3",
+   "title": "الفانوسُ في اللَّيل",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep16-alfanos-fi-allayl-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32318248,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep17-asafir-alshita-r3",
+   "title": "عَصافيرُ الشِّتاء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep17-asafir-alshita-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32603831,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep18-qidr-alsabr-r3",
+   "title": "قِدرُ الصَّبر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep18-qidr-alsabr-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32340902,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep19-bab-alilm-r3",
+   "title": "بابُ العِلم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep19-bab-alilm-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32512192,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep20-ajaruna-walmayh-r3",
+   "title": "جارُنا وَالماء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep20-ajaruna-walmayh-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32490335,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep21-shajarat-alimun-r3",
+   "title": "شَجَرَةُ اللَّيمون",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep21-shajarat-alimun-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32415996,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep22-zill-alam-r2",
+   "title": "ظِلُّ العَمِّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep22-zill-alam-r2.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32438909,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep23-aljisr-alkhashabi-r2",
+   "title": "الجِسرُ الخَشَبيّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep23-aljisr-alkhashabi-r2.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32661714,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep24-waad-salim-v2-r2",
+   "title": "وَعْدُ سَليم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep24-waad-salim-v2-r2.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32438817,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep25-sullam-rasheed-r5",
+   "title": "سُلَّمُ عَمِّ رَشيد",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep25-sullam-rasheed-r5.mp4",
+   "duration_s": 215.7,
+   "size_bytes": 32966970,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep26-qindil-alhay-r4",
+   "title": "قِنديلُ الحَيِّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep26-qindil-alhay-r4.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32553333,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep27-bir-alhay-r3",
+   "title": "بِئرُ الحَيِّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep27-bir-alhay-r3.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32557190,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep28-khubz-alfajr-r7",
+   "title": "خُبزُ الفَجر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep28-khubz-alfajr-r7.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32767665,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep29-aljarra-walajala-r10",
+   "title": "الجَرَّةُ وَالعَجَلَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep29-aljarra-walajala-r10.mp4",
+   "duration_s": 215.8,
+   "size_bytes": 32692895,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep30-almizan-aladl",
+   "title": "الميزانُ العَدل",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep30-almizan-aladl.mp4",
+   "duration_s": 216.3,
+   "size_bytes": 32775143,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep31-alzuhur-alladhi-istarhna-r2",
+   "title": "الظُّهرُ الَّذي اِستَرَحنا فيه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep31-alzuhur-alladhi-istarhna-r2.mp4",
+   "duration_s": 216.5,
+   "size_bytes": 32807537,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep32-alshama-allati-shareknaha-r2",
+   "title": "الشَّمعَةُ الَّتي شارَكناها",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep32-alshama-allati-shareknaha-r2.mp4",
+   "duration_s": 216.2,
+   "size_bytes": 32744197,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep33-bayt-annaml-almuhaddam-r2",
+   "title": "بَيتُ النَّملِ المُهدَّم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep33-bayt-annaml-almuhaddam-r2.mp4",
+   "duration_s": 210.3,
+   "size_bytes": 31940142,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep34-altariq-alladhi-aslahahu-alhay",
+   "title": "الطَّريقُ الَّذي أَصلَحَهُ الحَي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep34-altariq-alladhi-aslahahu-alhay.mp4",
+   "duration_s": 202.3,
+   "size_bytes": 30612666,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep35-sadiq-almatar-r2",
+   "title": "صَديقُ المَطَر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep35-sadiq-almatar-r2.mp4",
+   "duration_s": 200.3,
+   "size_bytes": 30271764,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep36-almiftah-alsaghir-r2",
+   "title": "المِفتاحُ الصَّغير",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep36-almiftah-alsaghir-r2.mp4",
+   "duration_s": 201.5,
+   "size_bytes": 30695009,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep37-khubz-liljami-r2",
+   "title": "خُبزٌ لِلجَميع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep37-khubz-liljami-r2.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 30214131,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep38-alzill-alladhi-sanahnah",
+   "title": "الظِّلُّ الَّذي صَنَعناه",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep38-alzill-alladhi-sanahnah.mp4",
+   "duration_s": 198.7,
+   "size_bytes": 29840275,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep39-alkitab-alladhi-aadtuh-r2",
+   "title": "الكِتابُ الَّذي أَعَدتُهُ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep39-alkitab-alladhi-aadtuh-r2.mp4",
+   "duration_s": 200.5,
+   "size_bytes": 30531442,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep40-alsabr-yunbit-r2",
+   "title": "الصَّبرُ يُنبِتُ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep40-alsabr-yunbit-r2.mp4",
+   "duration_s": 199.0,
+   "size_bytes": 29804560,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep41-ashkur-ma-indy",
+   "title": "أَشكُرُ ما عِندي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep41-ashkur-ma-indy.mp4",
+   "duration_s": 198.3,
+   "size_bytes": 29955653,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep42-naoud-asadqaa",
+   "title": "نَعودُ أَصدِقاء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep42-naoud-asadqaa.mp4",
+   "duration_s": 198.0,
+   "size_bytes": 47734140,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep43-uhawil-marratan-ukhra",
+   "title": "أُحاوِلُ مَرَّةً أُخْرى",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep43-uhawil-marratan-ukhra.mp4",
+   "duration_s": 199.0,
+   "size_bytes": 30173549,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep44-asal-iza-lam-aarif",
+   "title": "أَسْأَلُ إِذا لَمْ أَعرِف",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep44-asal-iza-lam-aarif.mp4",
+   "duration_s": 198.4,
+   "size_bytes": 29946113,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep45-alwaqt-la-yantazir",
+   "title": "الوَقْتُ لا يَنتَظِر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep45-alwaqt-la-yantazir.mp4",
+   "duration_s": 203.7,
+   "size_bytes": 30734523,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep46-aatadhir-hina-ukhti",
+   "title": "أَعتَذِرُ حينَ أُخطِئ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep46-aatadhir-hina-ukhti.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 30149536,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep47-amanat-alsunduq",
+   "title": "أَحفَظُ الأَمانَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep47-amanat-alsunduq.mp4",
+   "duration_s": 203.5,
+   "size_bytes": 30542462,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep48-usaid-fi-albeit",
+   "title": "أُساعِدُ في البَيت",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep48-usaid-fi-albeit.mp4",
+   "duration_s": 201.5,
+   "size_bytes": 30386752,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep49-la-ahkum-qabla-an-aarif",
+   "title": "لا أَحكُمُ قَبلَ أَن أَعرِف",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep49-la-ahkum-qabla-an-aarif.mp4",
+   "duration_s": 202.5,
+   "size_bytes": 30937173,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep50-alrifq-bilhayawan",
+   "title": "الرِّفْقُ بِالحَيَوان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep50-alrifq-bilhayawan.mp4",
+   "duration_s": 202.0,
+   "size_bytes": 30596464,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep51-alsidq-filbay",
+   "title": "الصِّدقُ في البَيع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep51-alsidq-filbay.mp4",
+   "duration_s": 201.7,
+   "size_bytes": 30765650,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep52-altaghallub-alalghadab",
+   "title": "أَملِكُ غَضَبي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep52-altaghallub-alalghadab.mp4",
+   "duration_s": 200.8,
+   "size_bytes": 30367026,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep53-ihtiram-almualim",
+   "title": "أَحتَرِمُ مُعَلِّمي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep53-ihtiram-almualim.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 30523918,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep54-alnazafa-fi-makanina",
+   "title": "نُحافِظُ عَلى مَكانِنا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep54-alnazafa-fi-makanina.mp4",
+   "duration_s": 199.4,
+   "size_bytes": 30527217,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep55-birr-alwalidayn",
+   "title": "أَبٌ يَتعَبُ مِن أَجلِنا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep55-birr-alwalidayn.mp4",
+   "duration_s": 202.9,
+   "size_bytes": 30891956,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep56-altawun-qutwat-alqalb",
+   "title": "نَعمَلُ مَعًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep56-altawun-qutwat-alqalb.mp4",
+   "duration_s": 203.1,
+   "size_bytes": 30600171,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep57-alsabr-wa-almuhawala",
+   "title": "أُحاوِلُ مِن جَديد",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep57-alsabr-wa-almuhawala.mp4",
+   "duration_s": 206.5,
+   "size_bytes": 31519822,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep58-adab-altaam-wa-adam-alisraf",
+   "title": "أَدَبُ الطَّعام",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep58-adab-altaam-wa-adam-alisraf.mp4",
+   "duration_s": 202.2,
+   "size_bytes": 30347289,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep59-silat-alrahim-wa-ziyarat-almareed",
+   "title": "بابُ الخالَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep59-silat-alrahim-wa-ziyarat-almareed.mp4",
+   "duration_s": 201.9,
+   "size_bytes": 43039006,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep60-alistidhan-qabla-aldkhoul-r2",
+   "title": "أَستَأذِنُ أَوَّلًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep60-alistidhan-qabla-aldkhoul-r2.mp4",
+   "duration_s": 201.6,
+   "size_bytes": 30395765,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep61-alrifq-bil-asghar",
+   "title": "رِفقًا بِالصَّغير",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep61-alrifq-bil-asghar.mp4",
+   "duration_s": 201.7,
+   "size_bytes": 29811292,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep62-alshukr-ala-alnima",
+   "title": "الشُّكرُ يُزيد",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep62-alshukr-ala-alnima.mp4",
+   "duration_s": 200.8,
+   "size_bytes": 30394353,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep63-almuhafaza-ala-almiah",
+   "title": "قَطرَةٌ تُهِمّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep63-almuhafaza-ala-almiah.mp4",
+   "duration_s": 202.8,
+   "size_bytes": 30099388,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep64-la-naskhar-min-ahad",
+   "title": "لا نَضحَكُ عَلى أَحَد",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep64-la-naskhar-min-ahad.mp4",
+   "duration_s": 205.9,
+   "size_bytes": 54984225,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep65-musaadat-alkabir",
+   "title": "يَدٌ لِلعَمِّ سالِم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep65-musaadat-alkabir.mp4",
+   "duration_s": 203.5,
+   "size_bytes": 30217650,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep66-alitiraf-bilkhata",
+   "title": "أَعتَرِفُ أَمامَ الجَميع",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep66-alitiraf-bilkhata.mp4",
+   "duration_s": 206.5,
+   "size_bytes": 31115326,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep67-tartib-alashia",
+   "title": "رَتِّب قَبلَ النَّوم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep67-tartib-alashia.mp4",
+   "duration_s": 203.5,
+   "size_bytes": 30413566,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep68-la-nudee-alkahraba",
+   "title": "لا نُضيِعُ الكَهرباء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep68-la-nudee-alkahraba.mp4",
+   "duration_s": 208.0,
+   "size_bytes": 31621220,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep69-alssamt-indama-yatakallam",
+   "title": "الصَّمتُ عِندَما يَتَكَلَّمُ الكَبير",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep69-alssamt-indama-yatakallam.mp4",
+   "duration_s": 206.4,
+   "size_bytes": 30698800,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep70-alssidq-ma3a-aljar",
+   "title": "الصِّدقُ مَعَ الجار",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep70-alssidq-ma3a-aljar.mp4",
+   "duration_s": 201.5,
+   "size_bytes": 30237357,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep71-alhifaz-ala-alwaqt",
+   "title": "الحِفاظُ عَلى الوَقتِ في المَدرَسَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep71-alhifaz-ala-alwaqt.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 29521704,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep72-musa3adat-alkabir",
+   "title": "مُساعَدَةُ كَبيرِ السِّنّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep72-musa3adat-alkabir.mp4",
+   "duration_s": 204.7,
+   "size_bytes": 30804620,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep73-aliqtisad-filmaa",
+   "title": "الاِقتِصادُ في الماء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep73-aliqtisad-filmaa.mp4",
+   "duration_s": 199.4,
+   "size_bytes": 29294355,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep74-alrifq-bilhayawan",
+   "title": "الرِّفْقُ بِالحَيَوان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep74-alrifq-bilhayawan.mp4",
+   "duration_s": 197.5,
+   "size_bytes": 29644784,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep75-taqdim-alawn-liljar",
+   "title": "تَقَديمُ العَونِ لِلجار",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep75-taqdim-alawn-liljar.mp4",
+   "duration_s": 195.6,
+   "size_bytes": 29003505,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep76-alitidhar-ind-alkhata",
+   "title": "الاِعتِذارُ عِندَ الخَطَأ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep76-alitidhar-ind-alkhata.mp4",
+   "duration_s": 201.2,
+   "size_bytes": 30295582,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep77-birr-alwalidayn",
+   "title": "بِرُّ الوالِدَين",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep77-birr-alwalidayn.mp4",
+   "duration_s": 205.0,
+   "size_bytes": 30557486,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep78-husn-alsann",
+   "title": "حُسنُ الظَّنِّ بِالنّاس",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep78-husn-alsann.mp4",
+   "duration_s": 201.3,
+   "size_bytes": 30090825,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep79-annazafa-minaliman",
+   "title": "النَّظافَةُ مِنَ الإيمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep79-annazafa-minaliman.mp4",
+   "duration_s": 203.2,
+   "size_bytes": 30129059,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep80-alssidq-filklam",
+   "title": "الصَّدقُ في الكَلام",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep80-alssidq-filklam.mp4",
+   "duration_s": 204.7,
+   "size_bytes": 30550964,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep81-al3amal-biiqtan",
+   "title": "العَمَلُ بِإِتقان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep81-al3amal-biiqtan.mp4",
+   "duration_s": 203.8,
+   "size_bytes": 30344325,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep82-alshukr-alan3iam",
+   "title": "الشُّكرُ عَلى النِّعَم",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep82-alshukr-alan3iam.mp4",
+   "duration_s": 203.8,
+   "size_bytes": 30334546,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep83-alijtihad-filtalab",
+   "title": "الاِجتِهادُ في الطَّلَب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep83-alijtihad-filtalab.mp4",
+   "duration_s": 198.8,
+   "size_bytes": 29926724,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep84-alamanah-filwadia",
+   "title": "الأَمانَةُ في الوَديعَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep84-alamanah-filwadia.mp4",
+   "duration_s": 198.9,
+   "size_bytes": 29783459,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep85-qatratun-tuhsab",
+   "title": "قَطرَةٌ تُحسَبُ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep85-qatratun-tuhsab.mp4",
+   "duration_s": 198.3,
+   "size_bytes": 29956286,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep86-alwaad-dayn",
+   "title": "الوَعْدُ دَينٌ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep86-alwaad-dayn.mp4",
+   "duration_s": 200.8,
+   "size_bytes": 30076032,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep87-kalima-jariha",
+   "title": "كَلِمَةٌ جارِحَةٌ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep87-kalima-jariha.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29896470,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep88-kull-shay-fi-makanih",
+   "title": "كُلُّ شَيءٍ في مَكانِهِ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep88-kull-shay-fi-makanih.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 29990719,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep89-adab-almascid",
+   "title": "أَدَبُ المَسجِدِ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep89-adab-almascid.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 29669877,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep90-hadiqat-adil",
+   "title": "حَديقَةُ عادِل",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep90-hadiqat-adil.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 29827663,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep91-asma3-jayyidan",
+   "title": "أَسمَعُ جَيِّدًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep91-asma3-jayyidan.mp4",
+   "duration_s": 200.3,
+   "size_bytes": 29859333,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep92-usa3id-ummi",
+   "title": "أُساعِدُ أُمّي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep92-usa3id-ummi.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29454938,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep93-shukran-ya-3amm",
+   "title": "شُكرًا يا عَمّي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep93-shukran-ya-3amm.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 30013615,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep94-alssidq-filtijara",
+   "title": "الصِّدقُ في التِّجارَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep94-alssidq-filtijara.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29877650,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep95-nahnu-ma3an",
+   "title": "نَحنُ مَعًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep95-nahnu-ma3an.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 30128419,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep96-jaruna-alsaqf",
+   "title": "سَطحُ جارِنا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep96-jaruna-alsaqf.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 30028755,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep97-alam-assinn",
+   "title": "أَلَمُ السِّنِّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep97-alam-assinn.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 30458603,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep98-alkura-ma3an",
+   "title": "الكُرَةُ مَعًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep98-alkura-ma3an.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 30045251,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep99-antazir-dawri",
+   "title": "أَنتَظِرُ دَوري",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep99-antazir-dawri.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 29627193,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep100-aabur-alsharee-biaman_v2",
+   "title": "أَعبُرُ الشّارِعَ بِأَمان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep100-aabur-alsharee-biaman_v2.mp4",
+   "duration_s": 216.7,
+   "size_bytes": 47087000,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep101-uhafiz-ala-kitabi",
+   "title": "أُحافِظُ عَلى كِتابي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep101-uhafiz-ala-kitabi.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29977988,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep102-adab-alta3am",
+   "title": "آدابُ الطَّعام",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep102-adab-alta3am.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29889360,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep103-nazafat-alhayy",
+   "title": "نَظافَةُ الحَيِّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep103-nazafat-alhayy.mp4",
+   "duration_s": 200.3,
+   "size_bytes": 29969038,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep104-huduu-allayl",
+   "title": "هُدوءُ اللَّيل",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep104-huduu-allayl.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 29998958,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep105-ihfaz-aynayk",
+   "title": "عَينايَ كَنزي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep105-ihfaz-aynayk.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29720416,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep106-alhasad-ma3an",
+   "title": "الحَصادُ مَعًا",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep106-alhasad-ma3an.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 29801255,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep107-uhafiz-ala-asnani",
+   "title": "أُحافِظُ عَلى أَسْناني",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep107-uhafiz-ala-asnani.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29856056,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep108-la-nudee-alkhubz",
+   "title": "لا نُضيِّعُ الخُبز",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep108-la-nudee-alkhubz.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29386222,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep109-usa3id-filmatbakh",
+   "title": "أُساعِدُ في المَطبَخ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep109-usa3id-filmatbakh.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 30314082,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep110-adab-ziyarat-almareed_v2",
+   "title": "أَزورُ جاري المَريض",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep110-adab-ziyarat-almareed_v2.mp4",
+   "duration_s": 200.2,
+   "size_bytes": 29680550,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep111-la-nusrif-filmaa",
+   "title": "لا نُسرِفُ في الماء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep111-la-nusrif-filmaa.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 37112143,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep112-awaffir-min-masroofi",
+   "title": "أُوَفِّرُ مِن مَصروفي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep112-awaffir-min-masroofi.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 40965887,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep113-la-atakallam-an-ahad-bisoo_v2",
+   "title": "لا أَتَكَلَّمُ عَن أَحَدٍ بِسوء",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep113-la-atakallam-an-ahad-bisoo_v2.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 50424106,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep114-la-aftah-albab-lighareeb",
+   "title": "لا أَفتَحِ البابَ لِغَريب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep114-la-aftah-albab-lighareeb.mp4",
+   "duration_s": 216.8,
+   "size_bytes": 34124016,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep115-antazir-dawri",
+   "title": "أَنتَظِرُ دَوري",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep115-antazir-dawri.mp4",
+   "duration_s": 199.4,
+   "size_bytes": 33816123,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep116-usharik-luabi",
+   "title": "أُشارِكُ لُعَبي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep116-usharik-luabi.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 29715086,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep118-altibba-tamshi",
+   "title": "الطِّيبَةُ تَمْشِي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep118-altibba-tamshi.mp4",
+   "duration_s": 200.1,
+   "size_bytes": 31453531,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep119-ashrah-aldarsa",
+   "title": "أَشرَحُ الدَّرسَ لِصَديقي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep119-ashrah-aldarsa.mp4",
+   "duration_s": 200.0,
+   "size_bytes": 35171130,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep120-astadhin-qabla-an-usawwir",
+   "title": "أَستَأذِنُ قَبلَ أَن أُصَوِّر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep120-astadhin-qabla-an-usawwir.mp4",
+   "duration_s": 176.0,
+   "size_bytes": 28901561,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep121-aqra-alrisala",
+   "title": "أَقرَأُ الرِّسالَةَ لِمَن لا يَقرَأ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep121-aqra-alrisala.mp4",
+   "duration_s": 176.0,
+   "size_bytes": 26617193,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep122-ihfaz-sirr-sadiqi",
+   "title": "أَحفَظُ سِرَّ صَديقي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep122-ihfaz-sirr-sadiqi.mp4",
+   "duration_s": 176.2,
+   "size_bytes": 31583837,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep123-alamanah-kanz",
+   "title": "الأَمانَةُ كَنز",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep123-alamanah-kanz.mp4",
+   "duration_s": 171.1,
+   "size_bytes": 28950081,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep125-la-asbah-wahdi",
+   "title": "لا أَسبَحُ وَحدي",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/kz-ep125-la-asbah-wahdi.mp4",
+   "duration_s": 169.1,
+   "size_bytes": 29506204,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep126-al-asad-wal-far",
+   "title": "الأَسَدُ وَالفَأر",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep126-al-asad-wal-far.mp4",
+   "duration_s": 450.458,
+   "size_bytes": 20754894,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep127-al-sulahfah-wal-arnab",
+   "title": "السُّلَحفاةُ وَالأَرنب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep127-al-sulahfah-wal-arnab.mp4",
+   "duration_s": 233.4,
+   "size_bytes": 15179871,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep128-al-hamama-wal-namla",
+   "title": "الحَمامَةُ وَالنَّملَة",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep128-al-hamama-wal-namla.mp4",
+   "duration_s": 236.4,
+   "size_bytes": 24203442,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep129-al-ghurab-al-atshan",
+   "title": "الغُرابُ العَطشان",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep129-al-ghurab-al-atshan.mp4",
+   "duration_s": 222.7,
+   "size_bytes": 18054246,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep130-al-thalab-wal-inab",
+   "title": "الثَّعلَبُ وَالعِنَب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep130-al-thalab-wal-inab.mp4",
+   "duration_s": 222.4,
+   "size_bytes": 13802725,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep131-al-namla-wal-jundub",
+   "title": "النَّملَةُ وَالجُندُب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep131-al-namla-wal-jundub.mp4",
+   "duration_s": 222.4,
+   "size_bytes": 25095303,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep132-al-kalb-wal-zill",
+   "title": "الكَلبُ وَالظِّلّ",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-fix-ellipsis/kz-ep132-al-kalb-wal-zill.mp4",
+   "duration_s": 222.4,
+   "size_bytes": 23158597,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep133-al-thalab-wal-ghurab",
+   "title": "الثَّعلَبُ وَالغُراب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-ep133-fix-branch/kz-ep133-al-thalab-wal-ghurab.mp4",
+   "duration_s": 222.4,
+   "size_bytes": 26107538,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep134-al-asad-wal-thalab",
+   "title": "الأَسَدُ وَالثَّعلَب",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-ep134/kz-ep134-al-asad-wal-thalab.mp4",
+   "duration_s": 222.4,
+   "size_bytes": 20324609,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep135-al-kalb-wal-thalab",
+   "title": "الكَلبُ وَالثَّعلَب",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep135/kz-ep135-al-kalb-wal-thalab.mp4",
+   "duration_s": 230.833,
+   "size_bytes": 25267006,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep136-al-thalab-wal-sulahfa",
+   "title": "الثَّعلَبُ وَالسُّلَحفاة",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep136/kz-ep136-al-thalab-wal-sulahfa.mp4",
+   "duration_s": 206.2,
+   "size_bytes": 23500182,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep137-al-ghurab-wal-hamama",
+   "title": "الغُرابُ وَالحَمامَة",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep137/kz-ep137-al-ghurab-wal-hamama.mp4",
+   "duration_s": 206.2,
+   "size_bytes": 22694417,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep138-al-ar-nab-wal-sulahfa",
+   "title": "الأَرنَبُ وَالسُّلَحفاة",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep138/kz-ep138-al-ar-nab-wal-sulahfa.mp4",
+   "duration_s": 206.2,
+   "size_bytes": 21466764,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep139-al-far-wal-thalab",
+   "title": "الفَأرُ وَالثَّعلَب",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep139/kz-ep139-al-far-wal-thalab.mp4",
+   "duration_s": 201.0,
+   "size_bytes": 22926736,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep140-al-hamama-wal-thalab-al-mutanakkir",
+   "title": "الحَمامَةُ وَالثَّعلَبُ المُتَنَكِّر",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep140/kz-ep140-al-hamama-wal-thalab-al-mutanakkir.mp4",
+   "duration_s": 214.44,
+   "size_bytes": 25422824,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep141-al-sulahfa-allati-aradat-an-tatir",
+   "title": "السُّلَحفاةُ الَّتي أَرادَت أَن تَطير",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep141/kz-ep141-al-sulahfa-allati-aradat-an-tatir.mp4",
+   "duration_s": 212.04,
+   "size_bytes": 23593997,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep143-al-awwal-awwalan",
+   "title": "الأَوَّلُ أَوَّلًا",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep143/kz-ep143-al-awwal-awwalan.mp4",
+   "duration_s": 209.78,
+   "size_bytes": 25939670,
+   "tag": "cartoon"
+  },
+  {
+   "slug": "kz-ep144-al-jarrah-al-mashquqah",
+   "title": "الجَرَّةُ المَشقوقَة",
+   "url": "https://github.com/mo444444444444-coder/video-media/releases/download/cartoon-ep144/kz-ep144-al-jarrah-al-mashquqah.mp4",
+   "duration_s": 217.88,
+   "size_bytes": 25454235,
+   "tag": "cartoon"
+  }
+ ]
 }
