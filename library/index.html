@@ -19,7 +19,9 @@ a{color:inherit}.topbar{position:sticky;top:0;z-index:5;display:flex;justify-con
 @media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:1300px){.grid{grid-template-columns:repeat(5,1fr)}}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.card img,.card .ph{width:100%;display:block;aspect-ratio:3/4;object-fit:cover;background:#08132a}
+.card img,.card .ph{width:100%;display:block;aspect-ratio:3/4;background:#08132a}
+.card img{height:auto;object-fit:contain}
+.card img.landscape{aspect-ratio:16/9}
 .card .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:linear-gradient(160deg,#132a52,#0a1830);padding:6px;text-align:center}
 .card .ph .n{font-size:22px;font-weight:800;color:#e0b655;line-height:1}
 .card .ph .sr{font-size:9.5px;color:#a9b6cc;line-height:1.2}
@@ -63,10 +65,16 @@ function render(){
     const ttl=toAr(d.t||d.title);
     const num=(ttl.match(/[\d\u0660-\u0669]+/)||[''])[0];
     const ph=`<div class="ph" aria-hidden="true"><span class="n">${num||'▶'}</span><span class="sr">${d.section}</span></div>`;
-    el.innerHTML=`${d.poster?`<img loading="lazy" decoding="async" width="360" height="640" src="${d.poster}" alt="${ttl}">`:ph}
+    el.innerHTML=`${d.poster?`<img loading="lazy" decoding="async" src="${d.poster}" alt="${ttl}">`:ph}
       <div class="b"><div class="t" title="${ttl}">${ttl}</div>
       <div class="s"><span class="sec">${d.section}</span><span>·</span><span>${fmt(d.mb)}</span></div>
       <a class="dl" href="${d.url}" download>تحميل</a></div>`;
+    const poster=el.querySelector('img');
+    if(poster){
+      const fitPoster=()=>poster.classList.toggle('landscape',poster.naturalWidth>poster.naturalHeight);
+      poster.addEventListener('load',fitPoster,{once:true});
+      if(poster.complete) fitPoster();
+    }
     g.appendChild(el);
   });
   if(VIEW.length===0&&NEXT<CHUNKS.length&&!BUSY){
