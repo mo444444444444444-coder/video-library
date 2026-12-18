@@ -14,7 +14,7 @@
   # فحص فقط
   python3 scripts/pub_library.py check
 """
-import json, base64, os, subprocess, sys, time, argparse, datetime
+import json, base64, os, re, subprocess, sys, time, argparse, datetime
 
 REPO = os.environ.get('LIB_REPO', 'mo444444444444444-coder/video-library')
 BRANCH = os.environ.get('LIB_BRANCH', 'main')
@@ -221,9 +221,38 @@ def chunk_ids(chunks):
     return out
 
 
+REV_ROW = re.compile(r'-(r|v)\d+$')
+
+
+def head_ids(head):
+    return [i['id'] for i in head.get('items', [])]
+
+
+def url_carded(man, cards):
+    """url -> id للصفوف اللي لها كارت فعلاً (في الشانكات أو في head.items)."""
+    out = {}
+    for i in man['items']:
+        if i['id'] in cards and i.get('url'):
+            out.setdefault(i['url'], i['id'])
+    return out
+
+
+def skip_row(item, cards, urled):
+    """صف مش المفروض يكون له كارت:
+    - مراجعة قديمة (-r2 / -r3 / -v2 ...) مطوية على كارت الحلقة،
+    - أو رابط له كارت موجود تحت id تاني."""
+    if REV_ROW.search(item['id']):
+        return 'revision'
+    other = urled.get(item.get('url') or '')
+    if other and other != item['id']:
+        return 'url-has-card:' + other
+    return None
+
+
 def report(man, chunks, head):
     mids = [i['id'] for i in man['items']]
     cids = chunk_ids(chunks)
+    hids = head_ids(head)
     seen = {}
     dups = []
     for c in chunks:
@@ -232,12 +261,13 @@ def report(man, chunks, head):
                 dups.append((i['id'], seen[i['id']], c['name']))
             else:
                 seen[i['id']] = c['name']
-    missing = [x for x in mids if x not in seen]
+    cards = set(seen) | set(hids)
+    missing = [x for x in mids if x not in cards]
     orphan = [x for x in seen if x not in set(mids)]
-    print('manifest=%d (count=%s) | chunks=%d items (%d unique) | head.count=%s'
-          % (len(mids), man.get('count'), len(cids), len(seen), head.get('count')))
-    print('missing-from-chunks=%d | duplicates=%d | orphans-in-chunks=%d'
-          % (len(missing), len(dups), len(orphan)))
+    print('manifest=%d (count=%s) | chunks=%d items (%d unique) | head.items=%d | head.count=%s'
+          % (len(mids), man.get('count'), len(cids), len(seen), len(hids), head.get('count')))
+    print('cards=%d | missing-from-cards=%d | duplicates=%d | orphans-in-chunks=%d'
+          % (len(cards), len(missing), len(dups), len(orphan)))
     return missing, dups, orphan
 
 
@@ -297,8 +327,22 @@ def cmd_reconcile(a):
                 print('  dedupe', c['name'], len(c['items']), '->', len(keep))
                 c['items'] = keep
                 c['dirty'] = True
-        # ٢) إضافة الناقص من المانيفست
-        add = [byid[x] for x in missing if x in byid]
+        # ٢) إضافة الناقص من المانيفست — مع تخطي صفوف المراجعة والروابط اللي لها كارت
+        cards = set(chunk_ids(chunks)) | set(head_ids(head))
+        urled = url_carded(man, cards)
+        add = []
+        skipped = []
+        for x in missing:
+            it = byid.get(x)
+            if it is None:
+                continue
+            why = skip_row(it, cards, urled)
+            if why:
+                skipped.append((x, why))
+                continue
+            add.append(it)
+        if skipped:
+            print('  skipped %d rows: %s' % (len(skipped), ', '.join('%s (%s)' % s for s in skipped[:6]) + (' …' if len(skipped) > 6 else '')))
         for item in add:
             tail = chunks[-1]
             if len(tail['items']) >= CHUNK_MAX:
@@ -323,14 +367,20 @@ def cmd_reconcile(a):
             print('  write index', put('library/idx/index.json', idx, 'fix(library): فهرس الشانكات'))
         man['count'] = len(man['items'])
         print('  write manifest count', put('library/manifest.json', man, 'fix(library): ضبط عدد المانيفست'))
-        total = sum(len(c['items']) for c in chunks)
-        head['count'] = total
-        head['items'] = [byid[i['id']] for i in chunks[-1]['items'][-20:]][-20:]
-        print('  write head', head['count'], put('library/idx/head.json', head, 'fix(library): head.count = مجموع الشانكات'))
+        # head.items بطاقات زيها زي الشانكات: منمسحهاش، بنشيل بس المكرر مع الشانكات
+        chunk_set = set(chunk_ids(chunks))
+        keep_head = [i for i in head.get('items', []) if i['id'] not in chunk_set]
+        for i in keep_head:
+            if i['id'] not in byid:
+                byid[i['id']] = i
+        head['items'] = keep_head
+        head['count'] = len(keep_head) + sum(len(c['items']) for c in chunks)
+        print('  write head', head['count'], put('library/idx/head.json', head, 'fix(library): head.count = head.items + الشانكات'))
         # ٤) تحقق
         man2, idx2, chunks2, head2 = load_state()
         missing2, dups2, orphan2 = report(man2, chunks2, head2)
-        ok = not missing2 and not dups2 and head2['count'] == sum(len(c['items']) for c in chunks2) == len(chunk_ids(chunks2))
+        ok = (not missing2 and not dups2
+              and head2['count'] == len(head_ids(head2)) + sum(len(c['items']) for c in chunks2))
         print('RECONCILE', 'PASS' if ok else 'FAIL')
         return 0 if ok else 1
     finally:
