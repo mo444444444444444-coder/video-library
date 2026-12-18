@@ -304,6 +304,30 @@ def cmd_add(a):
         release_lock()
 
 
+def cmd_fill_duration(a):
+    """ملء duration_s للصفوف الناقصة من خريطة id -> ثواني، تحت القفل."""
+    mp = json.load(open(a.map))
+    acquire_lock('pub_library/fill-duration')
+    try:
+        man = raw('library/manifest.json')
+        filled = []
+        for it in man['items']:
+            if it['id'] in mp and 'duration_s' not in it:
+                it['duration_s'] = float(mp[it['id']])
+                filled.append(it['id'])
+        print('fill', len(filled), filled[:5], '...' if len(filled) > 5 else '')
+        if filled:
+            man['count'] = len(man['items'])
+            print('manifest ->', put('library/manifest.json', man, 'fix(library): duration_s for %d rows' % len(filled)))
+            run_rebuild(push=True)
+        man2 = raw('library/manifest.json')
+        left = [i['id'] for i in man2['items'] if i['id'] in mp and 'duration_s' not in i]
+        print('VERIFY', 'PASS' if not left else 'FAIL', '| filled=%d still_missing=%d' % (len(filled), len(left)))
+        return 0 if not left else 1
+    finally:
+        release_lock()
+
+
 def cmd_check(a):
     man, idx, chunks, head = load_state()
     missing, dups, orphan = report(man, chunks, head)
@@ -400,6 +424,7 @@ if __name__ == '__main__':
 pa.add_argument('--duration', type=float, default=None, help='مدة الفيديو بالثواني (تُكتب في المانيفست كـ duration_s)')
     pa.set_defaults(func=cmd_add)
     pc = sub.add_parser('check'); pc.set_defaults(func=cmd_check)
+pf = sub.add_parser('fill-duration'); pf.add_argument('--map', required=True); pf.set_defaults(func=cmd_fill_duration)
     pr = sub.add_parser('reconcile'); pr.add_argument('--dry', action='store_true'); pr.set_defaults(func=cmd_reconcile)
     args = ap.parse_args()
     sys.exit(args.func(args))
