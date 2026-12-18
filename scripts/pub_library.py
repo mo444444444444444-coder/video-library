@@ -278,6 +278,8 @@ def cmd_add(a):
         man = raw('library/manifest.json')
         item = {'id': a.id, 'section': a.section, 'kind': a.kind, 'title': a.title,
                 'url': a.url, 'poster': a.poster, 'mb': a.mb, 'at': a.at, 'tag': a.tag}
+        if getattr(a, 'duration', None) is not None:
+            item['duration_s'] = a.duration
         if not any(i['id'] == a.id for i in man['items']):
             man['items'].append(item)
             man['count'] = len(man['items'])
@@ -395,6 +397,7 @@ if __name__ == '__main__':
     pa.add_argument('--mb', type=float, default=0.0); pa.add_argument('--section', default='شورتس السلسلة الدينية')
     pa.add_argument('--kind', default='ديني'); pa.add_argument('--at', default=datetime.date.today().isoformat())
     pa.add_argument('--tag', default='religious'); pa.add_argument('--poster', default=None)
+pa.add_argument('--duration', type=float, default=None, help='مدة الفيديو بالثواني (تُكتب في المانيفست كـ duration_s)')
     pa.set_defaults(func=cmd_add)
     pc = sub.add_parser('check'); pc.set_defaults(func=cmd_check)
     pr = sub.add_parser('reconcile'); pr.add_argument('--dry', action='store_true'); pr.set_defaults(func=cmd_reconcile)
