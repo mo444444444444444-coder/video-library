@@ -20710,11 +20710,13 @@
    "section": "الكرتون زمان",
    "kind": "كرتون",
    "title": "short-kz-ep23",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon/short-kz-ep23.mp4",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep23-35s.mp4",
    "poster": null,
-   "mb": 2.53,
+   "mb": 7.02,
    "at": "2026-12-12",
-   "tag": "cartoon"
+   "tag": "cartoon-shorts",
+   "duration_s": 35.25,
+   "size_bytes": 7016745
   },
   {
    "id": "religious-new/ep219",
@@ -45960,60 +45962,65 @@
    "section": "الكرتون زمان",
    "kind": "كرتون",
    "title": "شورت سُلَّمُ عَمِّ رَشيد",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep25.mp4",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep25-35s.mp4",
    "poster": null,
-   "mb": 2.54,
+   "mb": 7.81,
    "at": "2026-12-14",
    "tag": "cartoon-shorts",
-   "duration_s": 36.5
+   "duration_s": 32.958,
+   "size_bytes": 7806540
   },
   {
    "id": "cartoon/short-kz-ep26",
    "section": "الكرتون زمان",
    "kind": "كرتون",
    "title": "شورت قِنديلُ الحَيِّ",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep26.mp4",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep26-35s.mp4",
    "poster": null,
-   "mb": 2.5,
+   "mb": 8.71,
    "at": "2026-12-14",
    "tag": "cartoon-shorts",
-   "duration_s": 36.5
+   "duration_s": 35.25,
+   "size_bytes": 8707570
   },
   {
    "id": "cartoon/short-kz-ep27",
    "section": "الكرتون زمان",
    "kind": "كرتون",
    "title": "شورت بِئرُ الحَيِّ",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep27.mp4",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep27-35s.mp4",
    "poster": null,
-   "mb": 2.52,
+   "mb": 7.99,
    "at": "2026-12-14",
    "tag": "cartoon-shorts",
-   "duration_s": 36.5
+   "duration_s": 35.25,
+   "size_bytes": 7991572
   },
   {
    "id": "cartoon/short-kz-ep28",
    "section": "الكرتون زمان",
    "kind": "كرتون",
    "title": "شورت خُبزُ الفَجر",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep28.mp4",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep28-35s.mp4",
    "poster": null,
-   "mb": 2.43,
+   "mb": 8.61,
    "at": "2026-12-14",
    "tag": "cartoon-shorts",
-   "duration_s": 36.5
+   "duration_s": 35.25,
+   "size_bytes": 8611259
   },
   {
    "id": "cartoon/short-kz-ep29",
    "section": "الكرتون زمان",
    "kind": "كرتون",
    "title": "شورت الجَرَّةُ وَالعَجَلَة",
-   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep29.mp4",
+   "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/cartoon-2/short-kz-ep29-35s.mp4",
    "poster": null,
-   "mb": 2.51,
+   "mb": 8.59,
    "at": "2026-12-14",
    "tag": "cartoon-shorts",
-   "duration_s": 36.5
+   "duration_s": 35.25,
+   "size_bytes": 8592869
   }
  ],
  "episodes_total": 3695,
