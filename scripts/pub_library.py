@@ -83,6 +83,86 @@ def delete(path, msg, tries=4):
     return False
 
 
+def raw_text(path):
+    return _curl(['-sSL', '-H', 'Authorization: token ' + TOKEN, '-H', 'Accept: application/vnd.github.raw', API + path])
+
+
+def _blob_sha(data):
+    import hashlib
+    return hashlib.sha1(b'blob %d\0' % len(data) + data).hexdigest()
+
+
+def push_file(path, data, msg, tries=5):
+    """ارفع الملف لو محتواه اتغير فعلاً (مقارنة بـsha بتاع git)."""
+    if isinstance(data, str):
+        data = data.encode()
+    if meta(path).get('sha') == _blob_sha(data):
+        return False
+    for _ in range(tries):
+        m = meta(path)
+        body = {'message': msg, 'content': base64.b64encode(data).decode(), 'branch': BRANCH}
+        if 'sha' in m:
+            body['sha'] = m['sha']
+        open('/tmp/_pub_body.json', 'w').write(json.dumps(body))
+        out = _curl(['-X', 'PUT', '-H', 'Authorization: token ' + TOKEN,
+                     '-H', 'Content-Type: application/json',
+                     '--data-binary', '@/tmp/_pub_body.json', API + path])
+        if 'commit' in out:
+            return True
+        time.sleep(1)
+    raise RuntimeError('push failed: ' + path)
+
+
+def run_rebuild(push=True):
+    """الفهرس بيتكتب بسكربت البناء — مسار كتابة واحد، والقفل في إيدينا.
+
+    بنجمع الحالة الحيّة في مجلد مؤقت، نشغّل scripts/rebuild-library-index.py
+    عليه بـLIB_NO_LOCK=1 (إحنا ماسكين القفل أصلاً)، وبعدين نرفع اللي اتغير.
+    """
+    import tempfile
+    here = os.path.dirname(os.path.abspath(__file__))
+    work = tempfile.mkdtemp(prefix='libbuild-')
+    os.makedirs(os.path.join(work, 'library', 'idx'))
+    os.makedirs(os.path.join(work, 'religious'))
+    os.makedirs(os.path.join(work, 'scripts'))
+    man = raw('library/manifest.json')
+    idx = raw('library/idx/index.json')
+    head = raw('library/idx/head.json')
+    w = lambda rel, txt: open(os.path.join(work, rel), 'w').write(txt)
+    w('library/manifest.json', json.dumps(man, ensure_ascii=False))
+    w('library/idx/index.json', json.dumps(idx, ensure_ascii=False))
+    w('library/idx/head.json', json.dumps(head, ensure_ascii=False))
+    for c in idx['chunks']:
+        w('library/idx/' + c, json.dumps(raw('library/idx/' + c), ensure_ascii=False))
+    w('religious/index.html', raw_text('religious/index.html'))
+    for _f in ('rebuild-library-index.py', 'pub_library.py'):
+        open(os.path.join(work, 'scripts', _f), 'w').write(
+            open(os.path.join(here, _f)).read())
+    env = dict(os.environ, LIB_NO_LOCK='1')
+    r = subprocess.run([sys.executable, 'scripts/rebuild-library-index.py'],
+                       cwd=work, env=env, capture_output=True, text=True)
+    print(r.stdout[-1200:])
+    if r.returncode != 0:
+        raise RuntimeError('rebuild failed: ' + (r.stdout + r.stderr)[-800:])
+    if not push:
+        return work
+    msg = 'feat(library): rebuild idx under lock'
+    new_idx = json.load(open(os.path.join(work, 'library/idx/index.json')))
+    pushed = []
+    if push_file('library/idx/index.json', open(os.path.join(work, 'library/idx/index.json'), 'rb').read(), msg):
+        pushed.append('index.json')
+    if push_file('library/idx/head.json', open(os.path.join(work, 'library/idx/head.json'), 'rb').read(), msg):
+        pushed.append('head.json')
+    for c in new_idx['chunks']:
+        if push_file('library/idx/' + c, open(os.path.join(work, 'library/idx', c), 'rb').read(), msg):
+            pushed.append(c)
+    page = open(os.path.join(work, 'religious/index.html'), 'rb').read()
+    if push_file('religious/index.html', page, 'fix(page): استرجاع نهاية الصفحة'):
+        pushed.append('religious/index.html')
+    print('rebuild pushed:', pushed or 'لا تغيير')
+    return work
+
+
 def acquire_lock(owner, timeout=180):
     start = time.time()
     while time.time() - start < timeout:
@@ -165,43 +245,28 @@ def report(man, chunks, head):
 def cmd_add(a):
     acquire_lock('pub_library/add:%s' % a.id)
     try:
-        man, idx, chunks, head = load_state()
+        man = raw('library/manifest.json')
         item = {'id': a.id, 'section': a.section, 'kind': a.kind, 'title': a.title,
                 'url': a.url, 'poster': a.poster, 'mb': a.mb, 'at': a.at, 'tag': a.tag}
-        changed = False
         if not any(i['id'] == a.id for i in man['items']):
             man['items'].append(item)
             man['count'] = len(man['items'])
             print('manifest ->', man['count'], put('library/manifest.json', man, 'feat(library): %s' % a.id))
-            changed = True
         else:
             print('manifest: موجود بالفعل')
-        present = a.id in set(chunk_ids(chunks))
-        if not present:
-            tail = chunks[-1]
-            if len(tail['items']) >= CHUNK_MAX:
-                newname = 'p%03d.json' % (len(chunks) + 1)
-                idx['chunks'].append(newname)
-                print('index ->', put('library/idx/index.json', idx, 'feat(library): شانك جديد %s' % newname))
-                tail = {'name': newname, 'items': []}
-                chunks.append(tail)
-            tail['items'].append(item)
-            print(tail['name'], '->', len(tail['items']), put('library/idx/' + tail['name'], {'items': tail['items']},
-                                                             'feat(library): %s' % a.id))
-        else:
-            print('chunk: موجود بالفعل')
-        head['count'] = man['count']
-        head['items'] = man['items'][-20:]
-        print('head ->', put('library/idx/head.json', head, 'feat(library): تحديث head'))
-        # تحقق
-        man2, idx2, chunks2, head2 = load_state()
-        cids = chunk_ids(chunks2)
+        # الفهرس مبيتكتبش هنا خالص: البناء هو اللي بيكتبه، والقفل في إيدينا
+        run_rebuild(push=True)
+        man2 = raw('library/manifest.json')
+        head2 = raw('library/idx/head.json')
+        cids = chunk_ids(load_state()[2])
+        in_head = sum(1 for i in head2['items'] if i['id'] == a.id)
         ok = (any(i['id'] == a.id for i in man2['items'])
-              and cids.count(a.id) == 1
-              and head2['count'] == len(cids) == man2['count'])
-        print('VERIFY', 'PASS' if ok else 'FAIL', '| id_in_manifest=%s id_in_one_chunk=%s head=%s chunks=%s manifest=%s'
-              % (any(i['id'] == a.id for i in man2['items']), cids.count(a.id) == 1,
-                 head2['count'], len(cids), man2['count']))
+              and cids.count(a.id) + in_head == 1
+              and head2['count'] == len(head2['items']) + len(cids))
+        print('VERIFY', 'PASS' if ok else 'FAIL',
+              '| in_manifest=%s in_head=%d in_chunks=%d head.count=%s cards=%d'
+              % (any(i['id'] == a.id for i in man2['items']), in_head, cids.count(a.id),
+                 head2['count'], len(head2['items']) + len(cids)))
         return 0 if ok else 1
     finally:
         release_lock()
