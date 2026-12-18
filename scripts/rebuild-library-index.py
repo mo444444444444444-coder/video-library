@@ -10,8 +10,11 @@ Rules (each one was a real failure):
   * the build is fail-closed: duplicate links or duplicate ids in the result mean
     nothing is written at all.
 """
+import atexit
 import json
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -20,6 +23,25 @@ M = json.loads(Path('library/manifest.json').read_text())
 items = M['items']
 if M['count'] != len(items):
     sys.exit(f'FAIL manifest count {M["count"]} != items {len(items)}')
+
+# One writer at a time. Every process that writes the library (adds, fixes,
+# rebuilds) takes the same repository lock, library/idx/.lock, through the
+# shared helpers in scripts/pub_library.py. This script refuses to run while
+# another writer holds the lock: a rebuild from a manifest that is one add
+# behind would delete the card that add just wrote.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    from pub_library import acquire_lock, release_lock
+except Exception as _e:
+    sys.exit(f'FAIL cannot load the shared lock helpers from scripts/pub_library.py: {_e}')
+_HOLD = os.environ.get('LIB_NO_LOCK') != '1'
+if _HOLD:
+    try:
+        acquire_lock('rebuild-library-index',
+                     timeout=int(os.environ.get('LIB_LOCK_WAIT', '180')))
+    except Exception as _e:
+        sys.exit(f'FAIL another writer holds library/idx/.lock: {_e} - refusing this build')
+    atexit.register(release_lock)
 
 ARABIC = re.compile(r'[\u0600-\u06FF]')
 REVISION = re.compile(r'(?:-r\d+|-v\d+)$')
@@ -231,3 +253,24 @@ if folded or folded_url:
           [r['id'] for r in folded + folded_url])
 print('chunks', len(chunks), chunks[0], chunks[-1], 'removed stale', removed)
 print('dup urls 0 dup ids 0 | head.count', head['count'], 'index total', len(written))
+
+# --push commits and pushes the build while the lock is still held, so no add
+# can land between the rebuild and the push.
+if '--push' in sys.argv:
+    _paths = ['library/manifest.json', 'library/idx', 'religious/index.html']
+    for _attempt in range(1, 4):
+        subprocess.run(['git', 'add'] + _paths, check=True)
+        _st = subprocess.run(['git', 'status', '--porcelain'], capture_output=True, text=True).stdout
+        if not _st.strip():
+            print('push: nothing to commit')
+            break
+        subprocess.run(['git', 'commit', '-m',
+                        f'library: rebuild idx under lock ({len(uniq)} cards)'], check=True)
+        _r = subprocess.run(['git', 'push'], capture_output=True, text=True)
+        if _r.returncode == 0:
+            print('push: done')
+            break
+        print('push rejected, retry', _attempt, _r.stderr[-300:])
+        subprocess.run(['git', 'pull', '--rebase'], capture_output=True, text=True)
+    else:
+        sys.exit('FAIL push failed after 3 attempts')
