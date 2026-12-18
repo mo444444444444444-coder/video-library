@@ -73,5 +73,20 @@
   "format": "short",
   "retired_at": "2026-12-18",
   "retired_reason": "v124 tafsir keeps the ayah word (Main, 18 Dec); replaced in place"
+ },
+ {
+  "id": "religious-new/ep1568",
+  "section": "السلسلة الدينية",
+  "kind": "ديني",
+  "title": "الحلقة ١٥٦٨ · سورة ق: إنا نحن نحيي ونميت وإلينا المصير (٤٣)",
+  "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious-r4/ep1568-r9-1e141e8db1.mp4",
+  "poster": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious-r4/ep1568-r9-7067b8e009-vertical.jpg",
+  "mb": 0.65,
+  "at": "2026-12-16",
+  "tag": "religious-r4",
+  "duration_s": 29.53,
+  "format": "short",
+  "retired_at": "2026-12-18",
+  "retired_reason": "v128: 3-line fill + one right edge (Main, 18 Dec 2026); replaced in place"
  }
 ]
