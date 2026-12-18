@@ -67,9 +67,21 @@
    "status": "scheduled"
   },
   "_shorts": {
-   "ivafZvKIECQ": "public",
-   "mIdKlvVEjdU": "public",
-   "TW_6gq3YkNE": "public"
+   "ivafZvKIECQ": {
+    "url": "https://youtube.com/shorts/ivafZvKIECQ",
+    "title": "أين ذهبت الجزرة؟",
+    "status": "public"
+   },
+   "mIdKlvVEjdU": {
+    "url": "https://youtube.com/shorts/mIdKlvVEjdU",
+    "title": "البحر مليان زبالة!",
+    "status": "public"
+   },
+   "TW_6gq3YkNE": {
+    "url": "https://youtube.com/shorts/TW_6gq3YkNE",
+    "title": "هل خاف كوكو من الظلام؟",
+    "status": "public"
+   }
   }
  },
  "religious": {}
