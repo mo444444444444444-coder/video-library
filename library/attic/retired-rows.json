@@ -28,5 +28,20 @@
   "format": "short",
   "retired_at": "2026-12-18",
   "retired_reason": "v122 verse face: 2-word line allowed up to 10 words (Main, 18 Dec); replaced in place"
+ },
+ {
+  "id": "religious-new/ep1548",
+  "section": "السلسلة الدينية",
+  "kind": "ديني",
+  "title": "الحلقة ١٥٤٨ · سورة ق: وقال قرينه هذا ما لدي عتيد (٢٣)",
+  "url": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious-r4/ep1548-r9-011cdbbef5.mp4",
+  "poster": "https://github.com/mo444444444444444-coder/video-media/releases/download/religious-r4/ep1548-r9-c0c7cd85d1-vertical.jpg",
+  "mb": 0.41,
+  "at": "2026-12-16",
+  "tag": "religious-r4",
+  "duration_s": 20.29,
+  "format": "short",
+  "retired_at": "2026-12-18",
+  "retired_reason": "v124 tafsir keeps the ayah word (Main, 18 Dec); replaced in place"
  }
 ]
