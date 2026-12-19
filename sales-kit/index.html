@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شنطة شغل — مدرسين مصر</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b1a33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1a33; --bg2:#10264a; --card:#132b52; --line:#2a4373;
+  --ink:#f3ecd8; --dim:#a9b6cc; --gold:#e0b655; --gold2:#f2d68a;
+  --ok:#3fbf8f; --warn:#ffce6b; --red:#ff8f8f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(180deg,#0b1a33,#0a172c 60%,#0b1a33);color:var(--ink);
+  font-family:Cairo,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85;overflow-x:hidden}
+a{color:var(--gold2);text-decoration:none;border-bottom:1px dotted rgba(242,214,138,.45)}
+a:active{opacity:.75}
+h1,h2,h3{font-family:"El Messiri",Cairo,Tahoma,sans-serif;line-height:1.4;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:0 14px 40px}
+.top{position:sticky;top:0;z-index:30;background:rgba(11,26,51,.96);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line)}
+.top .in{max-width:640px;margin:0 auto;padding:9px 12px;display:flex;gap:8px;align-items:center;justify-content:space-between}
+.top .brand{font-size:13px;color:var(--dim);white-space:nowrap}
+.nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;font-size:13px;font-weight:700;color:var(--gold2);background:#122a52;border:1px solid var(--line);
+  border-bottom:1px solid var(--line);border-radius:999px;padding:7px 12px;min-height:36px;display:inline-flex;align-items:center}
+header.hero{padding:26px 0 8px;text-align:center}
+header.hero h1{font-size:27px;color:var(--gold)}
+header.hero p{margin:10px 0 0;color:var(--dim);font-size:15px}
+.badge{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:999px;font-size:12.5px;
+  border:1px solid var(--line);background:#0e2044;color:var(--warn)}
+section{margin-top:26px}
+.sec-h{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.sec-h .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#1b1200;
+  font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.sec-h h2{font-size:20px;color:var(--gold2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.card + .card{margin-top:12px}
+.copybox{background:#0e2044;border:1px solid var(--line);border-radius:14px;padding:14px 14px 10px}
+.copybox pre{white-space:pre-wrap;word-wrap:break-word;margin:0;font-family:Cairo,Tahoma,sans-serif;
+  font-size:15px;line-height:1.95;color:var(--ink)}
+.btnrow{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+button.copy{font-family:Cairo,sans-serif;font-size:13.5px;font-weight:700;cursor:pointer;
+  background:var(--gold);color:#1b1200;border:0;border-radius:10px;padding:10px 16px;min-height:42px}
+button.copy.ghost{background:transparent;color:var(--gold2);border:1px solid var(--line)}
+button.copy:active{transform:translateY(1px)}
+.tiers{display:grid;gap:10px}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 14px;position:relative}
+.tier.mid{border-color:rgba(224,182,85,.55);box-shadow:0 0 0 1px rgba(224,182,85,.15) inset}
+.tier h3{font-size:17px;color:var(--gold2)}
+.tier .price{font-family:"El Messiri",sans-serif;font-size:23px;color:var(--gold);margin:2px 0 4px}
+.tier .price small{font-size:13px;color:var(--dim);font-weight:400}
+.tier ul{margin:6px 0 0;padding-inline-start:18px;color:#dfe6f3;font-size:14.5px}
+.tier li{margin:3px 0}
+.tag{position:absolute;top:12px;left:12px;font-size:11px;background:var(--gold);color:#1b1200;
+  border-radius:999px;padding:3px 10px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid rgba(42,67,115,.7);vertical-align:top}
+th{color:var(--gold2);font-weight:700;font-size:13px;background:rgba(18,42,82,.6)}
+td.mine{color:#bff0d8;font-weight:700;white-space:nowrap}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line)}
+.scroll table{margin:0;min-width:420px}
+.scroll table th:first-child,.scroll table td:first-child{padding-inline-start:10px}
+.grp{display:flex;flex-direction:column;gap:2px;padding:11px 12px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;margin-bottom:9px}
+.grp .g-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.grp .g-name{font-weight:700;font-size:15.5px;color:var(--ink)}
+.grp .g-mem{flex:none;font-size:12.5px;color:var(--gold2);background:#0e2044;border:1px solid var(--line);
+  border-radius:999px;padding:2px 9px;white-space:nowrap}
+.grp .g-meta{font-size:12.5px;color:var(--dim)}
+.grp a{font-size:12.5px;word-break:break-all}
+.note{border-radius:14px;padding:12px 14px;font-size:14px;margin-top:12px}
+.note.warn{background:rgba(255,206,107,.09);border:1px solid rgba(255,206,107,.4);color:#ffe3ab}
+.note.ok{background:rgba(63,191,143,.09);border:1px solid rgba(63,191,143,.35);color:#c8f3e1}
+.note.red{background:rgba(255,143,143,.08);border:1px solid rgba(255,143,143,.35);color:#ffd2d2}
+ol.steps{padding-inline-start:20px;margin:6px 0 0;font-size:14.5px}
+ol.steps li{margin:7px 0}
+.src{font-size:13px;color:var(--dim)}
+.src li{margin:6px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+summary{cursor:pointer;font-weight:700;color:var(--gold2);font-size:15px}
+footer{margin-top:34px;text-align:center;color:var(--dim);font-size:12.5px;border-top:1px solid var(--line);padding-top:16px}
+.toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%) translateY(20px);opacity:0;
+  background:var(--ok);color:#06231a;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;
+  transition:.25s;z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(50%) translateY(0)}
+@media(min-width:560px){.tiers.two{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <span class="brand">شنطة شغل</span>
+  <nav class="nav">
+    <a href="#offer">العرض</a><a href="#price">السعر</a><a href="#groups">المدرسين</a><a href="#msg">الرسالة</a><a href="#plan">الخطة</a>
+  </nav>
+</div></div>
+
+<div class="wrap">
+<header class="hero">
+  <h1>شنطة شغل جاهزة — مدرسين مصر</h1>
+  <p>كل اللي محتاجه عشان تبيع تصميماتك ومنصتك لمدرس مصري: العرض، السعر، فين المدرسين، والرسالة. جاهز للنسخ من الموبايل.</p>
+  <span class="badge">إعداد فقط — مفيش رسالة اتبعتت ولا مليم اتصرف</span>
+</header>
+
+<!-- 1 -->
+<section id="offer">
+  <div class="sec-h"><span class="n">١</span><h2>العرض</h2></div>
+  <p style="color:var(--dim);font-size:14px;margin:0 0 10px">النص ده تقدر تحطه في أي رسالة أو بوست. قصير، وبيقول اللي بيعمله المدرس بياخده.</p>
+  <div class="copybox">
+<pre id="offerText">أنا بشتغل مع المدرسين، وبشيل عنهم حاجتين بتاخد وقتهم ومبتفرقش في الشرح:
+
+١) تصميماتك: بوستات، أغلفة ملازم، بانرات، شهادات — بشكل يليق باسمك ويوقف الطالب وهو بيتصفح.
+٢) منصة باسمك انت: كورساتك ودروسك في مكان واحد، امتحانات بتتصحح لوحدها، حضور، شهادات، ومتابعة لولي الأمر — على لينك باسمك، مش صفحة على فيسبوك.
+
+مش قوالب: كل مدرس بياخد ستايل على مقاسه، واسمه هو الظاهر. تشوف نماذج الأول، وتدفع لما تعجبك.</pre>
+    <div class="btnrow">
+      <button class="copy" data-copy="offerText">انسخ العرض</button>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="price">
+  <div class="sec-h"><span class="n">٢</span><h2>الأسعار</h2></div>
+
+  <div class="tiers">
+    <div class="tier">
+      <h3>تصميمات — أساسي</h3>
+      <div class="price">950 <small>ج.م</small></div>
+      <ul>
+        <li>٤ بوستات تصميم خاص بكل واحد</li>
+        <li>غلاف ملزمة واحد</li>
+        <li>تسليم ٤ أيام + مراجعتين</li>
+      </ul>
+    </div>
+    <div class="tier mid">
+      <span class="tag">الأكثر طلبًا</span>
+      <h3>تصميمات — الشهر</h3>
+      <div class="price">2,900 <small>ج.م / شهر</small></div>
+      <ul>
+        <li>١٥ بوست + غلافين + بانر</li>
+        <li>كل تصميم بفكرة مختلفة، مش قالب مكرر</li>
+        <li>تسليم على مدار الشهر + ملفات جاهزة للطباعة</li>
+      </ul>
+    </div>
+    <div class="tier">
+      <h3>تصميمات — الدورة كاملة</h3>
+      <div class="price">5,900 <small>ج.م</small></div>
+      <ul>
+        <li>٣٠ بوست + ٣ أغلفة</li>
+        <li>تنسيق ملزمة لحد ٦٠ صفحة (بنفس ترتيب المحتوى، بدون حذف حرف)</li>
+        <li>شهادات أو إعلان امتحان (٢ تصميم)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tiers two" style="margin-top:12px">
+    <div class="tier">
+      <h3>منصة — بداية</h3>
+      <div class="price">750 <small>ج.م / شهر</small></div>
+      <ul>
+        <li>لحد ١٠٠ طالب</li>
+        <li>لينك باسمه، كورسات ودروس</li>
+        <li>امتحانات بتصحيح تلقائي + أكواد دخول</li>
+      </ul>
+    </div>
+    <div class="tier mid">
+      <span class="tag">الأنسب</span>
+      <h3>منصة — احترافي</h3>
+      <div class="price">1,500 <small>ج.م / شهر</small></div>
+      <ul>
+        <li>لحد ٤٠٠ طالب</li>
+        <li>متجر ملازم + شهادات + حضور</li>
+        <li>متابعة ولي الأمر + مساعدين بصلاحيات</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tier" style="margin-top:10px">
+    <h3>منصة — تمليك</h3>
+    <div class="price">12,000 <small>ج.م مرة واحدة + 300 ج.م / شهر صيانة</small></div>
+    <ul>
+      <li>المنصة باسمه هو، وبياناته لوحده</li>
+      <li>نسخة من محتواه يستلمها في أي وقت</li>
+      <li>تعديلات على مقاسه خلال الشهر</li>
+    </ul>
+  </div>
+
+  <details style="margin-top:14px">
+    <summary>ليه السعر ده؟ (أرقام السوق الحقيقية)</summary>
+    <p class="src" style="margin:10px 0 6px">كل رقم تحت منشور على موقع صاحبه، مقروء في ديسمبر ٢٠٢٦. الدولار ≈ ٥٤.٢ جنيه (اليوم السابع، ١٩ ديسمبر ٢٠٢٦).</p>
+    <div class="scroll">
+      <table>
+        <tr><th>التصميم</th><th>السوق</th><th>سعري</th></tr>
+        <tr><td>بوست واحد</td><td>١٠٠–٢٠٠ مبتدئ · ٢٥٠–٥٠٠ متوسط · ٥٠٠–١,٥٠٠ محترف</td><td class="mine">≈١٩٠ داخل الباكدج</td></tr>
+        <tr><td>١٥ بوست في الشهر</td><td>١,٥٠٠–٢,٥٠٠ · ٣,٠٠٠–٥,٠٠٠ · ٦,٠٠٠–١٢,٠٠٠</td><td class="mine">2,900 + غلافين وبانر</td></tr>
+        <tr><td>٣٠ بوست في الشهر</td><td>٢,٥٠٠–٤,٠٠٠ · ٥,٠٠٠–٨,٠٠٠ · ١٠,٠٠٠–٢٠,٠٠٠</td><td class="mine">5,900 + أغلفة وتنسيق</td></tr>
+        <tr><td>غلاف ملزمة</td><td>من ٥٠ (بمساعدة AI) لحد ٥٠٠ في السوق</td><td class="mine">١٥٠–٢٥٠</td></tr>
+        <tr><td>تنسيق مذكرة</td><td>٢٠٠ ج.م لحد ٢٥ صفحة ≈ ٨ ج.م / صفحة</td><td class="mine">داخل باقة الدورة</td></tr>
+      </table>
+    </div>
+    <div class="scroll" style="margin-top:12px">
+      <table>
+        <tr><th>المنصة</th><th>السعر المعلن في السوق</th><th>سعري</th></tr>
+        <tr><td>سناتر</td><td>٩٩٩ / ١,٩٩٩ / ٢,٩٩٩ ج.م شهريًا</td><td class="mine">750 / 1,500</td></tr>
+        <tr><td>تعليمي</td><td>١,٢٠٠ / ٢,٩٠٠ / ٥,٩٩٩</td><td class="mine">750 / 1,500</td></tr>
+        <tr><td>نجمة</td><td>٤٩٩ / ١,١٩٩ / ٤,٢٩٩</td><td class="mine">750 / 1,500</td></tr>
+        <tr><td>برمجة منصة مخصوصة</td><td>٢٥,٠٠٠ (Web Academy) — ٤٠,٠٠٠ (إنجاز ميديا) + استضافة ٥٥–٧٥ دولار</td><td class="mine">12,000 + 300/شهر</td></tr>
+      </table>
+    </div>
+    <p class="src" style="margin:10px 0 0">الخلاصة: التصميم واقف في نص السوق (بين المتوسط والمحترف) لأن الشغل مش قوالب. والمنصة أقل من أرخص منافس مباشر في أول باقة، عشان أول بيع يبقى سهل — وبعدين الباقات الأعلى هي اللي بتفلوس.</p>
+  </details>
+</section>
+
+<!-- 3 -->
+<section id="groups">
+  <div class="sec-h"><span class="n">٣</span><h2>فين المدرسين</h2></div>
+  <p style="color:var(--dim);font-size:14px;margin:0 0 10px">جروبات فيها مدرسين مصريين بجد. الأرقام دي متأكد منها يوم ١٩ ديسمبر ٢٠٢٦ من صفحة كل جروب. الانضمام لبعضها محتاج موافقة أدمن.</p>
+
+  <div class="grp"><div class="g-top"><span class="g-name">English teachers all over Egypt</span><span class="g-mem">٩١٠ ألف</span></div>
+    <span class="g-meta">جروب عام — مدرسي إنجليزي وكل المراحل</span>
+    <a href="https://www.facebook.com/groups/kppsu.english.teachers" target="_blank" rel="noopener">facebook.com/groups/kppsu.english.teachers</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">اتحاد معلمي مصر</span><span class="g-mem">٧٥٤ ألف</span></div>
+    <span class="g-meta">جروب عام — مدرسين من كل المواد والمحافظات</span>
+    <a href="https://www.facebook.com/groups/egy.teacher.union" target="_blank" rel="noopener">facebook.com/groups/egy.teacher.union</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">مدرسين أونلاين — Online teachers</span><span class="g-mem">٥٤٨ ألف</span></div>
+    <span class="g-meta">جروب عام — اللي بيشتغلوا أونلاين (أقرب ناس للمنصة)</span>
+    <a href="https://www.facebook.com/groups/393691115855559" target="_blank" rel="noopener">facebook.com/groups/393691115855559</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">رابطة معلمي مصر</span><span class="g-mem">٣٣٧ ألف</span></div>
+    <span class="g-meta">جروب مغلق — لازم طلب انضمام</span>
+    <a href="https://www.facebook.com/groups/egypt.teachers" target="_blank" rel="noopener">facebook.com/groups/egypt.teachers</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">جروب معلمي الحصة فقط</span><span class="g-mem">١٢٤ ألف</span></div>
+    <span class="g-meta">جروب عام — معلمي الحصة (بيشتغلوا بمقابل قليل وبيحتاجوا تصميم رخيص)</span>
+    <a href="https://www.facebook.com/groups/2258451708008382" target="_blank" rel="noopener">facebook.com/groups/2258451708008382</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">جروب معلمي الرياضيات</span><span class="g-mem">٩٢ ألف</span></div>
+    <span class="g-meta">جروب عام — مادة واحدة، جمهور مركز</span>
+    <a href="https://www.facebook.com/groups/1197840520239343" target="_blank" rel="noopener">facebook.com/groups/1197840520239343</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">جروب المعلمين والمعلمات</span><span class="g-mem">٧٨ ألف</span></div>
+    <span class="g-meta">جروب عام — كل المواد</span>
+    <a href="https://www.facebook.com/groups/845598719312044" target="_blank" rel="noopener">facebook.com/groups/845598719312044</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">تجمع مدرسي الماث في مصر</span><span class="g-mem">٧٥ ألف</span></div>
+    <span class="g-meta">جروب عام — مدرسي ماث</span>
+    <a href="https://www.facebook.com/groups/693703301936521" target="_blank" rel="noopener">facebook.com/groups/693703301936521</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">معلمي مصر</span><span class="g-mem">١٩ ألف</span></div>
+    <span class="g-meta">جروب مغلق — مدرسين في مراحل مختلفة</span>
+    <a href="https://www.facebook.com/groups/Teachers.Egyptt" target="_blank" rel="noopener">facebook.com/groups/Teachers.Egyptt</a></div>
+
+  <div class="grp"><div class="g-top"><span class="g-name">ملتقى معلمين ومعلمات مصر</span><span class="g-mem">٢.٥ ألف</span></div>
+    <span class="g-meta">جروب عام صغير — تفاعل أهدى، مناسب للتعريف</span>
+    <a href="https://www.facebook.com/groups/moaalemen" target="_blank" rel="noopener">facebook.com/groups/moaalemen</a></div>
+
+  <div class="grp" style="background:#0e2044">
+    <div class="g-top"><span class="g-name">مجتمع معلمى مصر (موقع)</span><span class="g-mem">موقع</span></div>
+    <span class="g-meta">مجتمع مدرسين مصريين، فيه قسم مجموعات وصفحات — آخر نشاط ديسمبر ٢٠٢٦</span>
+    <a href="https://egyteachers.com/" target="_blank" rel="noopener">egyteachers.com</a>
+  </div>
+
+  <div class="note warn">قاعدة مهمة: متبعتش لناس مش عارفهم في الخاص بكميات. رسالة واحدة، واحدة واحدة، واللي يرد تكمل معاه. الجروبات هنا للتعريف والانضمام، مش للنشر فيها.</div>
+</section>
+
+<!-- 4 -->
+<section id="msg">
+  <div class="sec-h"><span class="n">٤</span><h2>الرسالة الجاهزة</h2></div>
+  <p style="color:var(--dim);font-size:14px;margin:0 0 10px">باللهجة المصرية، من غير اسم شركة ومن غير كلام كبير. غيّر اسم المدرس بس.</p>
+
+  <div class="copybox">
+<pre id="msg1">السلام عليكم أستاذ [الاسم]،
+أنا بشتغل تصميمات ومنصات للمدرسين. شفت صفحتك وعجبني شغلك، وحبيت أعرض عليك حاجتين من غير أي التزام:
+تصميمات البوستات والأغلفة بشكل يليق باسمك، ومنصة باسمك انت فيها كورساتك وامتحاناتك وطلابك.
+لو تحب أبعتلك ٣ نماذج من شغلي تشوفهم، قول لي وأنا أبعتهم على طول.
+تحياتي</pre>
+    <div class="btnrow"><button class="copy" data-copy="msg1">انسخ الرسالة</button></div>
+  </div>
+
+  <div class="copybox" style="margin-top:10px">
+<pre id="msg2">أستاذ [الاسم]، بتابعك من غير إزعاج. لو حابب تشوف نماذج التصميم أو المنصة، ابعتلي كلمة وأنا جاهز. ولو مش وقته، مفيش مشكلة خالص.</pre>
+    <div class="btnrow"><button class="copy ghost" data-copy="msg2">انسخ رسالة المتابعة</button></div>
+  </div>
+
+  <div class="note ok">الرسالة دي مش بتوعد بحاجة انت مش جاهز تعملها: نماذج الأول، وبعدها اتفاق. ومفيش فيها أي اسم شركة ولا كلام عن حد تاني.</div>
+</section>
+
+<!-- 5 -->
+<section id="plan">
+  <div class="sec-h"><span class="n">٥</span><h2>خطة أول أسبوع</h2></div>
+  <div class="card">
+    <ol class="steps">
+      <li>انضم لأول ٣ جروبات من اللي فوق (من غير ما تنشر حاجة).</li>
+      <li>اختار ١٠ مدرسين شفت شغلهم، وابعت لكل واحد رسالة واحدة بس.</li>
+      <li>جهّز ٣ نماذج جاهزة للإرسال: بوست، غلاف ملزمة، وصورة من المنصة.</li>
+      <li>اللي يرد: ابعت النماذج + السعر باقة واحدة بس (الأقرب لاحتياجه).</li>
+      <li>أول طلب: ٥٠٪ مقدم، والباقي على التسليم.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="check">
+  <div class="sec-h"><span class="n">٦</span><h2>قبل ما تبيع — راجع الحاجتين دول</h2></div>
+  <div class="note red">
+    <strong>١) حماية الفيديو.</strong> لحد دلوقتي الدروس بتشتغل من يوتيوب (Unlisted)، وده أضعف نقطة لو مدرس كبير سألك عن التسريب. متوعدش بحماية مش متأكد إنها شغالة — اتأكد الأول، وبعدها اتكلم.
+  </div>
+  <div class="note warn" style="margin-top:10px">
+    <strong>٢) لينك كل مدرس لوحده.</strong> قبل أي اتفاق، افتح لينك المنصة وسجّل كمدرس جديد، وتأكد إن اللي بيسجّل بيبقى صاحب المنصة لوحده وإن بياناته مش مشتركة مع حد.
+  </div>
+  <div class="note ok" style="margin-top:10px">
+    <strong>٣) الاسم.</strong> المنصة بتاخد اسم المدرس اللي بيسجّل — مفيش اسم حد تاني على الموقع.
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="src">
+  <div class="sec-h"><span class="n">٧</span><h2>المصادر</h2></div>
+  <div class="card">
+    <ul class="src" style="padding-inline-start:18px;margin:0">
+      <li>نظملي — أسعار التصميم الجرافيكي في مصر ٢٠٢٦ (تحديث ١٤ ديسمبر ٢٠٢٦): <a href="https://nazemly.com/article/graphic-design-prices-egypt" target="_blank" rel="noopener">nazemly.com</a></li>
+      <li>سناتر — الأسعار: <a href="https://snatr.com/pricing" target="_blank" rel="noopener">snatr.com/pricing</a> · جدول أسعار كل المنصات: <a href="https://snatr.com/guides/platform-prices-egypt" target="_blank" rel="noopener">snatr.com/guides</a></li>
+      <li>تعليمي — أسعار مصر: <a href="https://taalemy.com/egypt" target="_blank" rel="noopener">taalemy.com/egypt</a> · مقارنة المنصات: <a href="https://taalemy.com/best-teaching-platform-egypt" target="_blank" rel="noopener">taalemy.com</a></li>
+      <li>نجمة — الباقات: <a href="https://negmah.com/pricing" target="_blank" rel="noopener">negmah.com/pricing</a></li>
+      <li>إنجاز ميديا — سعر تصميم منصة تعليمية (٤٠,٠٠٠ ج.م + استضافة دولارية): <a href="https://engazmedia.com/%d8%b3%d8%b9%d8%b1-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%85%d9%86%d8%b5%d8%a9-%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%af%d8%b1%d8%b3%d9%8a%d9%86/" target="_blank" rel="noopener">engazmedia.com</a></li>
+      <li>El-Shekh Tech Pro — تصميمات المدرسين (تبدأ من ١٥٠ ج.م للتصميم): <a href="https://elshekhtechpro.com/services/teachers-designs/" target="_blank" rel="noopener">elshekhtechpro.com</a></li>
+      <li>سهلاوي فريلانس — تفريغ وتنسيق مذكرات ٢٠٠ ج.م (١٧ ديسمبر ٢٠٢٦): <a href="https://sahlawy.com/" target="_blank" rel="noopener">sahlawy.com</a></li>
+      <li>اليوم السابع — سعر الدولار ١٩ ديسمبر ٢٠٢٦: <a href="https://www.youm7.com/" target="_blank" rel="noopener">youm7.com</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  صفحة شغل داخلية — مش بتتبعت لحد.<br>
+  الأرقام والأسعار متجمعة يوم ١٩ ديسمبر ٢٠٢٦.
+</footer>
+</div>
+
+<div class="toast" id="toast">اتنسخ ✓</div>
+<script>
+(function(){
+  var toast=document.getElementById('toast'),t;
+  function show(m){toast.textContent=m;toast.classList.add('on');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('on')},1600);}
+  function copyText(txt){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(txt).then(function(){show('اتنسخ ✓')},function(){fallback(txt)});
+    }
+    fallback(txt);
+  }
+  function fallback(txt){
+    var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.focus();ta.select();
+    try{document.execCommand('copy');show('اتنسخ ✓')}catch(e){show('حدد النص وانسخه بإيدك')}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('button.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=document.getElementById(b.getAttribute('data-copy'));
+      if(el)copyText(el.innerText);
+    });
+  });
+})();
+</script>
+</body>
+</html>
