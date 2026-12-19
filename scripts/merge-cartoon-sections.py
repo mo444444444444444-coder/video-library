@@ -65,4 +65,3 @@ if added:
     MAN.write_text(json.dumps(man, ensure_ascii=False), encoding='utf-8')
 print('added', len(added), '| dup', len(skipped_dupe), '| revision', len(skipped_rev), '| no-url', skipped_nourl)
 print('manifest rows', len(man['items']), 'count', man['count'])
-

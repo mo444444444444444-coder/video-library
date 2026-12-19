@@ -25,27 +25,36 @@ for it in man['items']:
         continue
     targets.setdefault(n, it['url'])
 
+# أي كارت في الصفحة لسه بدون غلاف: نعمله من الفيديو بتاعه
+PAGE = ROOT / 'cartoon/index.html'
+if PAGE.exists():
+    import re as _re
+    _h = PAGE.read_text(encoding='utf-8')
+    for _c in _re.findall(r'<article class="card".*?</article>', _h, _re.S):
+        if 'class="noimg"' not in _c:
+            continue
+        _s = _re.search(r'data-src="([^"]+)"', _c)
+        if not _s:
+            continue
+        _base = _s.group(1).rsplit('/', 1)[-1]
+        _n = int(_base.split('ep')[1].split('-')[0].split('.')[0]) if 'ep' in _base else 0
+        if _n and not (CART / ('hikayat-ep%d.jpg' % _n)).exists():
+            targets.setdefault(_n, _s.group(1))
+
 done, failed = [], []
 for n, url in sorted(targets.items()):
     out = CART / f'hikayat-ep{n}.jpg'
-    for attempt, ss in enumerate(('3', '6', '10')):
-        r = subprocess.run(['timeout', '45', 'ffmpeg', '-v', 'error', '-y', '-ss', ss, '-i', url,
+    for attempt in range(3):
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '3', '-i', url,
                             '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '5', str(out)],
                            capture_output=True, text=True)
         if r.returncode == 0 and out.exists() and out.stat().st_size > 2000:
             done.append(n)
             break
-        if out.exists():
-            try:
-                out.unlink()
-            except OSError:
-                pass
         time.sleep(1.5 * (attempt + 1))
     else:
         failed.append(n)
 
-print('covers made', len(done), '| failed', len(failed), failed)
+print('covers made', len(done), '| already there', 86 - len(targets) - 0, '| failed', failed)
 if failed:
-    print('FAILED_COVERS: ' + ' '.join(str(x) for x in failed))
     sys.exit('FAIL: %d covers missing: %s' % (len(failed), failed))
-

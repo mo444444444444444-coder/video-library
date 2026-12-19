@@ -56,7 +56,30 @@ def split_groups(html):
     return parts
 
 
-html = PAGE.read_text(encoding='utf-8')
+
+def retrofit(html):
+    """أي كارت noimg بقى له غلاف على الديسك: نحط الصورة مكان البلاسهولدر."""
+    def fix(m):
+        card = m.group(0)
+        if 'class="noimg"' not in card:
+            return card
+        src = re.search(r'data-src="([^"]+)"', card)
+        if not src:
+            return card
+        jpg = base(src.group(1))[:-4] + '.jpg'
+        if not (ROOT / 'cartoon' / jpg).exists():
+            return card
+        url = 'https://mo444444444444444-coder.github.io/video-library/cartoon/' + jpg
+        t = re.search(r'<h2[^>]*>(.*?)</h2>', card, re.S)
+        title = t.group(1) if t else ''
+        card = card.replace('<div class="noimg">بدون غلاف</div>',
+                            '<img loading="lazy" src="%s" alt="%s">' % (url, title))
+        card = re.sub(r'data-poster="[^"]*"', 'data-poster="%s"' % url, card)
+        return card
+    return re.sub(r'<article class="card".*?</article>', fix, html, flags=re.S)
+
+
+html = retrofit(PAGE.read_text(encoding='utf-8'))
 man = json.loads(MAN.read_text(encoding='utf-8'))
 items = man['items']
 
@@ -94,6 +117,14 @@ def newest(rows):
 
 hik = newest(hik)
 kz = newest(kz)
+try:
+    with open('/tmp/vl-new-links.txt', 'w') as _f:
+        for n, it in kz:
+            _f.write(it['url'] + '\n')
+        for n, it in hik:
+            _f.write(it['url'] + '\n')
+except Exception as _e:
+    print('warn: could not write /tmp/vl-new-links.txt', _e)
 
 new_h = []
 for n, it in hik:
@@ -140,4 +171,3 @@ if k != 1:
     sys.exit('FAIL no page counter found')
 PAGE.write_text(html2, encoding='utf-8')
 print('cards', len(cards), '->', n_cards, '| added hikayat', len(new_h), '| added kz', len(new_k), '| counter', n_eps, '+', n_comp)
-
