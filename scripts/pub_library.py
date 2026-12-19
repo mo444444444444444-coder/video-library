@@ -304,6 +304,55 @@ def cmd_add(a):
         release_lock()
 
 
+def cmd_update(a):
+    """إعادة رفع: يحدّث صف موجود (url/poster/mb/duration_s/sha256) ويسجّل النسخة
+    القديمة كصف revision يُطوى على كارت الحلقة. الكاتب الوحيد للمانيفست يفضل هو."""
+    acquire_lock('pub_library/update:%s' % a.id)
+    try:
+        man = raw('library/manifest.json')
+        rows = [i for i in man['items'] if i['id'] == a.id]
+        if not rows:
+            print('update: الصف غير موجود', a.id)
+            return 1
+        base = rows[0]
+        k, ids = 1, {i['id'] for i in man['items']}
+        while '%s-r%d' % (a.id, k) in ids:
+            k += 1
+        snap = dict(base)
+        snap['id'] = '%s-r%d' % (a.id, k)
+        man['items'].append(snap)
+        changed = []
+        if a.url and base.get('url') != a.url:
+            base['url'] = a.url
+            changed.append('url')
+        if a.poster and base.get('poster') != a.poster:
+            base['poster'] = a.poster
+            changed.append('poster')
+        if a.mb is not None:
+            base['mb'] = a.mb
+            changed.append('mb')
+        if a.duration is not None:
+            base['duration_s'] = a.duration
+            changed.append('duration_s')
+        if a.hash:
+            base['sha256'] = a.hash
+            changed.append('sha256')
+        man['count'] = len(man['items'])
+        print('update', a.id, 'changed', changed, 'revision', snap['id'])
+        print('manifest ->', put('library/manifest.json', man,
+                                 'fix(library): update %s (%s)' % (a.id, ','.join(changed))))
+        run_rebuild(push=True)
+        man2 = raw('library/manifest.json')
+        base2 = [i for i in man2['items'] if i['id'] == a.id][0]
+        head2 = raw('library/idx/head.json')
+        cids = chunk_ids(load_state()[2])
+        ok = base2.get('url') == a.url and cids.count(a.id) + sum(1 for i in head2['items'] if i['id'] == a.id) == 1
+        print('VERIFY', 'PASS' if ok else 'FAIL', '| url=%s head.count=%s' % ((base2.get('url') or '')[-40:], head2['count']))
+        return 0 if ok else 1
+    finally:
+        release_lock()
+
+
 def cmd_fill_duration(a):
     """ملء duration_s للصفوف الناقصة من خريطة id -> ثواني، تحت القفل."""
     mp = json.load(open(a.map))
@@ -426,5 +475,11 @@ if __name__ == '__main__':
     pc = sub.add_parser('check'); pc.set_defaults(func=cmd_check)
     pf = sub.add_parser('fill-duration'); pf.add_argument('--map', required=True); pf.set_defaults(func=cmd_fill_duration)
     pr = sub.add_parser('reconcile'); pr.add_argument('--dry', action='store_true'); pr.set_defaults(func=cmd_reconcile)
+    pu = sub.add_parser('update')
+    pu.add_argument('--id', required=True); pu.add_argument('--url', default=None)
+    pu.add_argument('--poster', default=None); pu.add_argument('--mb', type=float, default=None)
+    pu.add_argument('--duration', type=float, default=None)
+    pu.add_argument('--hash', default=None, help='sha256 للفيديو الجديد')
+    pu.set_defaults(func=cmd_update)
     args = ap.parse_args()
     sys.exit(args.func(args))
