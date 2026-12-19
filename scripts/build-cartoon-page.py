@@ -197,17 +197,115 @@ html2 = ''.join(out)
 
 # مجموعة «شورتس» تحت الحلقات الكاملة (آخر مجموعة)
 if new_s:
-    _m = re.search(r'<p class="more" id="more">', html2)
+    _m = re.search(r'</main>', html2)
     _ins = ''.join(new_s) + '\n'
     if _m:
         html2 = html2[:_m.start()] + '<div class="gtitle">شورتس</div>\n' + _ins + html2[_m.start():]
     else:
-        html2 = html2.replace('</main>', '<div class="gtitle">شورتس</div>\n' + _ins + '</main>')
+        html2 = html2 + '<div class="gtitle">شورتس</div>\n' + _ins
 
 # إصلاح data-q لكروت hikayat 41–45 (كلها مكتوب فيها 40)
 for n in (41, 42, 43, 44, 45):
     pat = re.compile(r'(<article class="card" data-q="[^"]*?) 40 cartoon 40(">\s*<div class="thumb">.*?data-src="[^"]*/hikayat-ep%d[^"]*")' % n, re.S)
     html2 = pat.sub(lambda m: m.group(1) + f' {ar(n)} {n} cartoon {n}' + m.group(2), html2, count=1)
+
+
+
+# ---------- واجهة الاستخدام: بحث + فلاتر + تحميل تدريجي ----------
+TOOLS_HTML = """<div class="tools" id="tools">
+  <input id="q" type="search" inputmode="search" placeholder="اكتب اسم الحلقة أو رقمها…" autocomplete="off" aria-label="بحث">
+  <div class="chips" id="ch-ch">
+    <button type="button" class="chip on" data-ch="all">الكل</button>
+    <button type="button" class="chip" data-ch="kz">الكرتون زمان</button>
+    <button type="button" class="chip" data-ch="hik">حكايات القراية</button>
+    <button type="button" class="chip" data-ch="short">شورتس</button>
+    <button type="button" class="chip" data-ch="comp">مجمعات</button>
+  </div>
+  <div class="chips" id="ch-type">
+    <button type="button" class="chip on" data-type="all">الكل</button>
+    <button type="button" class="chip" data-type="ep">حلقات</button>
+    <button type="button" class="chip" data-type="short">شورتس</button>
+  </div>
+  <div class="res" id="res"></div>
+</div>"""
+
+TOOLS_CSS = """<style>
+.tools{position:sticky;top:52px;z-index:15;background:rgba(11,26,51,.97);border-bottom:1px solid var(--line);padding:8px 12px 10px}
+.tools input{width:100%;min-height:42px;border-radius:12px;border:1px solid var(--line);background:#0f2242;color:var(--ink);padding:8px 12px;font-size:15px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 0 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:#12294d;color:var(--dim);border-radius:999px;padding:7px 14px;font-size:13.5px;min-height:36px}
+.chip.on{background:var(--gold);color:#22180a;border-color:var(--gold);font-weight:700}
+.res{color:var(--dim);font-size:12.5px;padding-top:6px}
+</style>"""
+
+TOOLS_JS = """<script>
+(function(){
+  var grid=document.getElementById('grid'); if(!grid) return;
+  var cards=[].slice.call(grid.querySelectorAll('article.card'));
+  function norm(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+    .replace(/[\u0623\u0625\u0622\u0627]/g,'\u0627').replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647')
+    .replace(/[\u0660-\u0669]/g,function(d){return String('\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'.indexOf(d))})
+    .toLowerCase();}
+  cards.forEach(function(c){
+    var srcEl=c.querySelector('[data-src]');
+    var src=srcEl?srcEl.getAttribute('data-src'):'';
+    var isShort=/\/short-/.test(src);
+    var isComp=/comp-/.test(src);
+    var ch=(c.id&&c.id.indexOf('kz-ep')===0)?'kz':(isShort?'short':(isComp?'comp':'hik'));
+    c.setAttribute('data-ch',ch);
+    c.setAttribute('data-type',isShort?'short':(isComp?'comp':'ep'));
+    var h=c.querySelector('h2');
+    c._q=norm(c.getAttribute('data-q')+' '+(h?h.textContent:''));
+    var im=c.querySelector('img'); if(im){im.setAttribute('decoding','async');}
+  });
+  var ch='all',ty='all',q='';
+  function apply(){
+    var n=0, m=document.getElementById('more');
+    cards.forEach(function(c){
+      var ok=(ch==='all'||c.getAttribute('data-ch')===ch)&&(ty==='all'||c.getAttribute('data-type')===ty)&&(!q||c._q.indexOf(q)>=0);
+      c.style.display=ok?'':'none'; if(ok)n++;
+    });
+    document.querySelectorAll('.gtitle').forEach(function(g){
+      var vis=false, el=g.nextElementSibling;
+      while(el && !el.classList.contains('gtitle')){ if(el.classList.contains('card')&&el.style.display!=='none'){vis=true;break;} el=el.nextElementSibling; }
+      g.style.display=vis?'':'none';
+    });
+    var r=document.getElementById('res'); if(r) r.textContent=n+' نتيجة';
+    if(m) m.style.display=(q||ch!=='all'||ty!=='all')?'none':'';
+  }
+  function chips(id,attr,set){
+    var box=document.getElementById(id); if(!box) return;
+    box.addEventListener('click',function(e){
+      var b=e.target.closest('.chip'); if(!b) return;
+      box.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); set(b.getAttribute(attr)); apply();
+    });
+  }
+  var qi=document.getElementById('q');
+  if(qi) qi.addEventListener('input',function(){ q=norm(this.value.trim()); apply(); });
+  chips('ch-ch','data-ch',function(v){ch=v});
+  chips('ch-type','data-type',function(v){ty=v});
+  apply();
+})();
+</script>"""
+
+
+def enhance(html):
+    """يحط البحث والفلاتر والتحميل التدريجي — مرة واحدة، idempotent."""
+    html = re.sub(r'<div class="tools" id="tools">.*?</div>\s*</div>\s*</div>', '', html, flags=re.S)
+    html = re.sub(r'<style>\s*\.tools\{.*?</style>', '', html, flags=re.S)
+    html = re.sub(r'<script>\s*\(function\(\)\{\s*var grid=document\.getElementById\(.grid.\);.*?</script>', '', html, flags=re.S)
+    if '<style>' in html:
+        html = html.replace('</head>', TOOLS_CSS + '</head>', 1)
+    if '<main' in html:
+        html = html.replace('<main', TOOLS_HTML + '\n<main', 1)
+    if '</body>' in html:
+        html = html.replace('</body>', TOOLS_JS + '\n</body>', 1)
+    # تحميل تدريجي: أي صورة من غير loading=lazy تتظبط
+    html = re.sub(r'<img (?![^>]*loading=)', '<img loading="lazy" decoding="async" ', html)
+    return html
+
 
 cards2 = re.findall(r'<article class="card".*?</article>', html2, re.S)
 n_cards = len(cards2)
@@ -218,5 +316,6 @@ new_count = f'<p class="count">{ar(n_eps)} حلقة + {ar(n_comp)} مجمعات 
 html2, k = re.subn(r'<p class="count">[^<]*</p>', new_count, html2, count=1)
 if k != 1:
     sys.exit('FAIL no page counter found')
+html2 = enhance(html2)
 PAGE.write_text(html2, encoding='utf-8')
 print('cards', len(cards), '->', n_cards, '| added hikayat', len(new_h), '| added kz', len(new_k), '| added shorts', len(new_s), '| counter', n_eps, '+', n_comp, '+', n_short)
