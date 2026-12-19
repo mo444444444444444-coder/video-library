@@ -212,31 +212,32 @@ for n in (41, 42, 43, 44, 45):
 
 
 # ---------- واجهة الاستخدام: بحث + فلاتر + تحميل تدريجي ----------
-TOOLS_HTML = """<div class="tools" id="tools">
+TOOLS_HTML = """<div class="ctools" id="ctools">
   <input id="q" type="search" inputmode="search" placeholder="اكتب اسم الحلقة أو رقمها…" autocomplete="off" aria-label="بحث">
-  <div class="chips" id="ch-ch">
-    <button type="button" class="chip on" data-ch="all">الكل</button>
-    <button type="button" class="chip" data-ch="kz">الكرتون زمان</button>
-    <button type="button" class="chip" data-ch="hik">حكايات القراية</button>
-    <button type="button" class="chip" data-ch="short">شورتس</button>
-    <button type="button" class="chip" data-ch="comp">مجمعات</button>
+  <div class="cchips" id="ch-ch">
+    <button type="button" class="cchip on" data-ch="all">الكل</button>
+    <button type="button" class="cchip" data-ch="kz">الكرتون زمان</button>
+    <button type="button" class="cchip" data-ch="hik">حكايات القراية</button>
+    <button type="button" class="cchip" data-ch="short">شورتس</button>
+    <button type="button" class="cchip" data-ch="comp">مجمعات</button>
   </div>
-  <div class="chips" id="ch-type">
-    <button type="button" class="chip on" data-type="all">الكل</button>
-    <button type="button" class="chip" data-type="ep">حلقات</button>
-    <button type="button" class="chip" data-type="short">شورتس</button>
+  <div class="cchips" id="ch-type">
+    <button type="button" class="cchip on" data-type="all">الكل</button>
+    <button type="button" class="cchip" data-type="ep">حلقات</button>
+    <button type="button" class="cchip" data-type="short">شورتس</button>
   </div>
-  <div class="res" id="res"></div>
+  <div class="cres" id="res"></div>
 </div>"""
 
 TOOLS_CSS = """<style>
-.tools{position:sticky;top:52px;z-index:15;background:rgba(11,26,51,.97);border-bottom:1px solid var(--line);padding:8px 12px 10px}
-.tools input{width:100%;min-height:42px;border-radius:12px;border:1px solid var(--line);background:#0f2242;color:var(--ink);padding:8px 12px;font-size:15px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 0 0;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;border:1px solid var(--line);background:#12294d;color:var(--dim);border-radius:999px;padding:7px 14px;font-size:13.5px;min-height:36px}
-.chip.on{background:var(--gold);color:#22180a;border-color:var(--gold);font-weight:700}
-.res{color:var(--dim);font-size:12.5px;padding-top:6px}
+.ctools{position:sticky;top:52px;z-index:15;background:rgba(11,26,51,.97);border-bottom:1px solid var(--line);padding:8px 12px 10px}
+.ctools input{width:100%;min-height:42px;border-radius:12px;border:1px solid var(--line);background:#0f2242;color:var(--ink);padding:8px 12px;font-size:15px}
+.cchips{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 0}
+.cchips::-webkit-scrollbar{display:none}
+.cchip{flex:0 0 auto;border:1px solid var(--line);background:#12294d;color:var(--dim);border-radius:999px;padding:7px 14px;font-size:13.5px;min-height:36px}
+.cchip.on{background:var(--gold);color:#22180a;border-color:var(--gold);font-weight:700}
+.cres{color:var(--dim);font-size:12.5px;padding-top:6px}
+.tools:not(#ctools){display:none!important}
 </style>"""
 
 TOOLS_JS = """<script>
@@ -277,8 +278,8 @@ TOOLS_JS = """<script>
   function chips(id,attr,set){
     var box=document.getElementById(id); if(!box) return;
     box.addEventListener('click',function(e){
-      var b=e.target.closest('.chip'); if(!b) return;
-      box.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
+      var b=e.target.closest('.cchip'); if(!b) return;
+      box.querySelectorAll('.cchip').forEach(function(x){x.classList.remove('on')});
       b.classList.add('on'); set(b.getAttribute(attr)); apply();
     });
   }
@@ -293,8 +294,8 @@ TOOLS_JS = """<script>
 
 def enhance(html):
     """يحط البحث والفلاتر والتحميل التدريجي — مرة واحدة، idempotent."""
-    html = re.sub(r'<div class="tools" id="tools">.*?</div>\s*</div>\s*</div>', '', html, flags=re.S)
-    html = re.sub(r'<style>\s*\.tools\{.*?</style>', '', html, flags=re.S)
+    html = re.sub(r'<div class="ctools" id="ctools">.*?</div>\s*</div>\s*</div>', '', html, flags=re.S)
+    html = re.sub(r'<style>\s*\.(?:c)?tools\{.*?</style>', '', html, flags=re.S)
     html = re.sub(r'<script>\s*\(function\(\)\{\s*var grid=document\.getElementById\(.grid.\);.*?</script>', '', html, flags=re.S)
     if '<style>' in html:
         html = html.replace('</head>', TOOLS_CSS + '</head>', 1)
