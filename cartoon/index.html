@@ -2304,4 +2304,25 @@ ul.files li a::before{content:"⬇";color:var(--gold);margin-inline-end:10px}
   apply();
 })();
 </script>
+<script>
+(function(){
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[+d]})}
+  function fix(){
+    var el=document.querySelector("p.count"); if(!el) return;
+    var cards=document.querySelectorAll("article.card"), sh=0, cp=0;
+    for(var i=0;i<cards.length;i++){
+      var id=cards[i].id||"", v=cards[i].querySelector(".play");
+      var src=v?(v.getAttribute("data-src")||""):"";
+      if(id.indexOf("comp-")===0) cp++;
+      else if(id.indexOf("short-")===0 || /\/short-/.test(src)) sh++;
+    }
+    var eps=cards.length-cp-sh, want=ar(eps)+" حلقة + "+ar(cp)+" مجمعات + "+ar(sh)+" شورتس";
+    if(el.textContent!==want) el.textContent=want;
+  }
+  fix();
+  new MutationObserver(fix).observe(document.body,{childList:true,subtree:true,characterData:true});
+  window.addEventListener("load",fix);
+  var n=0,t=setInterval(function(){fix(); if(++n>20) clearInterval(t);},700);
+})();
+</script>
 </body></html>
