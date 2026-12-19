@@ -2313,7 +2313,8 @@ ul.files li a::before{content:"⬇";color:var(--gold);margin-inline-end:10px}
     for(var i=0;i<cards.length;i++){
       var id=cards[i].id||"", v=cards[i].querySelector(".play");
       var src=v?(v.getAttribute("data-src")||""):"";
-      if(id.indexOf("comp-")===0) cp++;
+      var q=cards[i].getAttribute("data-q")||"";
+      if(id.indexOf("comp-")===0 || q.indexOf("مجمع")>=0) cp++;
       else if(id.indexOf("short-")===0 || /\/short-/.test(src)) sh++;
     }
     var eps=cards.length-cp-sh, want=ar(eps)+" حلقة + "+ar(cp)+" مجمعات + "+ar(sh)+" شورتس";
