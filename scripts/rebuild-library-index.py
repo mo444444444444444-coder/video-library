@@ -31,7 +31,7 @@ if M['count'] != len(items):
 # behind would delete the card that add just wrote.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
-    from pub_library import acquire_lock, release_lock
+    from pub_library import acquire_lock, release_lock, commit_batch
 except Exception as _e:
     sys.exit(f'FAIL cannot load the shared lock helpers from scripts/pub_library.py: {_e}')
 _HOLD = os.environ.get('LIB_NO_LOCK') != '1'
@@ -257,20 +257,11 @@ print('dup urls 0 dup ids 0 | head.count', head['count'], 'index total', len(wri
 # --push commits and pushes the build while the lock is still held, so no add
 # can land between the rebuild and the push.
 if '--push' in sys.argv:
-    _paths = ['library/manifest.json', 'library/idx', 'religious/index.html']
-    for _attempt in range(1, 4):
-        subprocess.run(['git', 'add'] + _paths, check=True)
-        _st = subprocess.run(['git', 'status', '--porcelain'], capture_output=True, text=True).stdout
-        if not _st.strip():
-            print('push: nothing to commit')
-            break
-        subprocess.run(['git', 'commit', '-m',
-                        f'library: rebuild idx under lock ({len(uniq)} cards)'], check=True)
-        _r = subprocess.run(['git', 'push'], capture_output=True, text=True)
-        if _r.returncode == 0:
-            print('push: done')
-            break
-        print('push rejected, retry', _attempt, _r.stderr[-300:])
-        subprocess.run(['git', 'pull', '--rebase'], capture_output=True, text=True)
-    else:
-        sys.exit('FAIL push failed after 3 attempts')
+    # دفعة واحدة = commit واحد (Git Data API)، والقفل المحلي في إيدينا
+    _files = {}
+    for _rel in ['library/idx/index.json', 'library/idx/head.json',
+                 'religious/index.html'] + ['library/idx/' + c for c in chunks]:
+        _files[_rel] = open(_rel, 'rb').read()
+    _files['library/manifest.json'] = Path('library/manifest.json').read_bytes()
+    _sha = commit_batch(_files, 'library: rebuild idx (%d cards, دفعة واحدة)' % len(uniq))
+    print('push:', _sha or 'لا تغيير')

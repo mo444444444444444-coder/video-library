@@ -113,7 +113,69 @@ def push_file(path, data, msg, tries=5):
     raise RuntimeError('push failed: ' + path)
 
 
-def run_rebuild(push=True):
+BATCH_GAP = int(os.environ.get('LIB_BATCH_GAP', '300'))
+
+
+def _git(path, method='GET', body=None):
+    args = ['-sS', '-X', method, '-H', 'Authorization: token ' + TOKEN,
+            '-H', 'Accept: application/vnd.github+json',
+            'https://api.github.com/repos/%s%s' % (REPO, path)]
+    if body is not None:
+        open('/tmp/_git_body.json', 'w').write(json.dumps(body, ensure_ascii=False))
+        args += ['-H', 'Content-Type: application/json', '--data-binary', '@/tmp/_git_body.json']
+    out = _curl(args)
+    try:
+        return json.loads(out)
+    except Exception:
+        return {'raw': out}
+
+
+def _wait_gap():
+    """5 دقايق على الأقل بين أي دفعتين على main."""
+    f = '/tmp/video-library-last-batch'
+    try:
+        last = float(open(f).read().strip())
+    except Exception:
+        last = 0.0
+    wait = BATCH_GAP - (time.time() - last)
+    if wait > 0:
+        print('  [batch] استنى %.0f ثانية بين الدفعات' % wait, flush=True)
+        time.sleep(wait)
+
+
+def commit_batch(files, message):
+    """دفعة واحدة = commit واحد على main عن طريق Git Data API.
+
+    files: {path: bytes|str}. الملفات اللي محتواها زي ما هو في main بتتخطى.
+    """
+    files = {k: (v.encode() if isinstance(v, str) else v) for k, v in files.items()}
+    ref = _git('/git/ref/heads/%s' % BRANCH)
+    parent = ref.get('object', {}).get('sha')
+    if not parent:
+        raise RuntimeError('مش لاقي head/%s: %r' % (BRANCH, ref))
+    base_tree = _git('/git/commits/%s' % parent).get('tree', {}).get('sha')
+    tree = _git('/git/trees/%s?recursive=1' % base_tree)
+    have = {e['path']: e['sha'] for e in tree.get('tree', []) if e.get('type') == 'blob'}
+    changed = {p: d for p, d in files.items() if have.get(p) != _blob_sha(d)}
+    if not changed:
+        print('  [batch] مفيش تغيير — مفيش commit')
+        return None
+    _wait_gap()
+    entries = []
+    for path, data in changed.items():
+        blob = _git('/git/blobs', 'POST', {'content': base64.b64encode(data).decode(), 'encoding': 'base64'})
+        entries.append({'path': path, 'mode': '100644', 'type': 'blob', 'sha': blob['sha']})
+    new_tree = _git('/git/trees', 'POST', {'base_tree': base_tree, 'tree': entries})
+    commit = _git('/git/commits', 'POST', {'message': message, 'tree': new_tree['sha'], 'parents': [parent]})
+    upd = _git('/git/refs/heads/%s' % BRANCH, 'PATCH', {'sha': commit['sha'], 'force': False})
+    if 'object' not in upd:
+        raise RuntimeError('فشل تحديث الفرع: %r' % upd)
+    open('/tmp/video-library-last-batch', 'w').write(str(time.time()))
+    print('  [batch] commit %s — %d ملف' % (commit['sha'][:10], len(changed)))
+    return commit['sha']
+
+
+def run_rebuild(push=True, extra=None):
     """الفهرس بيتكتب بسكربت البناء — مسار كتابة واحد، والقفل في إيدينا.
 
     بنجمع الحالة الحيّة في مجلد مؤقت، نشغّل scripts/rebuild-library-index.py
@@ -146,62 +208,62 @@ def run_rebuild(push=True):
         raise RuntimeError('rebuild failed: ' + (r.stdout + r.stderr)[-800:])
     if not push:
         return work
-    msg = 'feat(library): rebuild idx under lock'
+    files = {}
     new_idx = json.load(open(os.path.join(work, 'library/idx/index.json')))
-    pushed = []
-    if push_file('library/idx/index.json', open(os.path.join(work, 'library/idx/index.json'), 'rb').read(), msg):
-        pushed.append('index.json')
-    if push_file('library/idx/head.json', open(os.path.join(work, 'library/idx/head.json'), 'rb').read(), msg):
-        pushed.append('head.json')
+    files['library/idx/index.json'] = open(os.path.join(work, 'library/idx/index.json'), 'rb').read()
+    files['library/idx/head.json'] = open(os.path.join(work, 'library/idx/head.json'), 'rb').read()
     for c in new_idx['chunks']:
-        if push_file('library/idx/' + c, open(os.path.join(work, 'library/idx', c), 'rb').read(), msg):
-            pushed.append(c)
-    page = open(os.path.join(work, 'religious/index.html'), 'rb').read()
-    if push_file('religious/index.html', page, 'fix(page): استرجاع نهاية الصفحة'):
-        pushed.append('religious/index.html')
-    print('rebuild pushed:', pushed or 'لا تغيير')
+        files['library/idx/' + c] = open(os.path.join(work, 'library/idx', c), 'rb').read()
+    files['religious/index.html'] = open(os.path.join(work, 'religious/index.html'), 'rb').read()
+    for k, v in (extra or {}).items():
+        files[k] = json.dumps(v, ensure_ascii=False) if not isinstance(v, (bytes, str)) else v
+    sha = commit_batch(files, 'library: rebuild idx (دفعة واحدة)')
+    print('rebuild pushed:', sha or 'لا تغيير')
     return work
 
 
+_LOCK_FH = None
+
+
 def acquire_lock(owner, timeout=180):
-    start = time.time()
-    while time.time() - start < timeout:
-        m = meta(LOCK)
-        if 'sha' not in m:
-            data = {'message': 'lock: ' + owner,
-                    'content': base64.b64encode(json.dumps({'owner': owner, 'at': datetime.datetime.utcnow().isoformat() + 'Z'}).encode()).decode(),
-                    'branch': BRANCH}
-            open('/tmp/_lock_body.json', 'w').write(json.dumps(data))
-            out = _curl(['-X', 'PUT', '-H', 'Authorization: token ' + TOKEN, '-H', 'Content-Type: application/json',
-                         '--data-binary', '@/tmp/_lock_body.json', API + LOCK])
-            try:
-                if 'commit' in json.loads(out):
-                    return True
-            except Exception:
-                pass
-            time.sleep(1)
-            continue
-        # قفل موجود: نشوف عمره
+    """قفل محلي (flock) في /tmp — مش ملف في الريبو.
+
+    القفل القديم كان ملف في الريبو، وكل acquire/release كان بيعمل commit على main
+    والكوميتات دي كانت بتوقف صفحة المكتبة. القفل هنا محلي على الجهاز وبيتحرر
+    تلقائيًا لو العملية ماتت.
+    """
+    global _LOCK_FH
+    import fcntl
+    path = os.environ.get('LIB_LOCK_FILE', '/tmp/video-library-idx.lock')
+    fh = open(path, 'a+')
+    start_t = time.time()
+    while True:
         try:
-            cur = raw(LOCK)
-            at = datetime.datetime.fromisoformat(cur.get('at', '').replace('Z', ''))
-            age = (datetime.datetime.utcnow() - at).total_seconds()
-        except Exception:
-            age = LOCK_TTL + 1
-        if age > LOCK_TTL:
-            print('  [lock] كسر قفل قديم (%ds)' % age)
-            delete(LOCK, 'lock: كسر قفل قديم')
-            continue
-        print('  [lock] مشغول، انتظار… (%ds)' % age)
-        time.sleep(3)
-    raise RuntimeError('تعذّر أخذ القفل')
+            fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            _LOCK_FH = fh
+            fh.seek(0); fh.truncate()
+            fh.write('%s %s\n' % (owner, datetime.datetime.utcnow().isoformat()))
+            fh.flush()
+            return True
+        except OSError:
+            if time.time() - start_t > timeout:
+                fh.close()
+                raise RuntimeError('القفل المحلي مشغول (%s)' % path)
+            time.sleep(1)
 
 
 def release_lock():
-    delete(LOCK, 'lock: تحرير')
+    global _LOCK_FH
+    if _LOCK_FH is None:
+        return
+    import fcntl
+    try:
+        fcntl.flock(_LOCK_FH, fcntl.LOCK_UN)
+    finally:
+        _LOCK_FH.close()
+        _LOCK_FH = None
 
 
-# ---------- قراءة الحالة ----------
 def load_state():
     man = raw('library/manifest.json')
     idx = raw('library/idx/index.json')
@@ -280,14 +342,17 @@ def cmd_add(a):
                 'url': a.url, 'poster': a.poster, 'mb': a.mb, 'at': a.at, 'tag': a.tag}
         if getattr(a, 'duration', None) is not None:
             item['duration_s'] = a.duration
+        extra = {}
         if not any(i['id'] == a.id for i in man['items']):
             man['items'].append(item)
             man['count'] = len(man['items'])
-            print('manifest ->', man['count'], put('library/manifest.json', man, 'feat(library): %s' % a.id))
+            extra['library/manifest.json'] = man
+            print('manifest ->', man['count'], '(هيتكتب في نفس الدفعة)')
         else:
             print('manifest: موجود بالفعل')
-        # الفهرس مبيتكتبش هنا خالص: البناء هو اللي بيكتبه، والقفل في إيدينا
-        run_rebuild(push=True)
+        # الفهرس مبيتكتبش هنا خالص: البناء هو اللي بيكتبه، والقفل في إيدينا،
+        # والمانيفست والفهرس بيتكتبوا في commit واحد
+        run_rebuild(push=True, extra=extra)
         man2 = raw('library/manifest.json')
         head2 = raw('library/idx/head.json')
         cids = chunk_ids(load_state()[2])
@@ -384,102 +449,16 @@ def cmd_check(a):
 
 
 def cmd_reconcile(a):
+    """مصالحة = البناء من المانيفست، دفعة واحدة. مفيش كتابة تانية."""
     acquire_lock('pub_library/reconcile')
     try:
+        run_rebuild(push=not a.dry)
         man, idx, chunks, head = load_state()
-        missing, dups, orphan = report(man, chunks, head)
-        byid = {i['id']: i for i in man['items']}
-        # ١) إزالة التكرار: نحتفظ بأول ظهور
-        seen = set()
-        for c in chunks:
-            keep = []
-            for i in c['items']:
-                if i['id'] in seen:
-                    continue
-                seen.add(i['id'])
-                keep.append(i)
-            if len(keep) != len(c['items']):
-                print('  dedupe', c['name'], len(c['items']), '->', len(keep))
-                c['items'] = keep
-                c['dirty'] = True
-        # ٢) إضافة الناقص من المانيفست — مع تخطي صفوف المراجعة والروابط اللي لها كارت
-        cards = set(chunk_ids(chunks)) | set(head_ids(head))
-        urled = url_carded(man, cards)
-        add = []
-        skipped = []
-        for x in missing:
-            it = byid.get(x)
-            if it is None:
-                continue
-            why = skip_row(it, cards, urled)
-            if why:
-                skipped.append((x, why))
-                continue
-            add.append(it)
-        if skipped:
-            print('  skipped %d rows: %s' % (len(skipped), ', '.join('%s (%s)' % s for s in skipped[:6]) + (' …' if len(skipped) > 6 else '')))
-        for item in add:
-            tail = chunks[-1]
-            if len(tail['items']) >= CHUNK_MAX:
-                newname = 'p%03d.json' % (len(chunks) + 1)
-                idx['chunks'].append(newname)
-                chunks.append({'name': newname, 'items': []})
-                tail = chunks[-1]
-                print('  new chunk', newname)
-            tail['items'].append(item)
-            tail['dirty'] = True
-        print('  added %d missing items' % len(add))
-        if a.dry:
-            print('DRY RUN — لا كتابة'); return 0
-        # ٣) الكتابة
-        for c in chunks:
-            if c.get('dirty'):
-                print('  write', c['name'], len(c['items']),
-                      put('library/idx/' + c['name'], {'items': c['items']}, 'fix(library): مصالحة %s' % c['name']))
-        if idx['chunks'] != [c['name'] for c in chunks]:
-            print('  write index', put('library/idx/index.json', idx, 'fix(library): فهرس الشانكات'))
-        elif any(c.get('dirty') for c in chunks) and idx['chunks'][-1] != chunks[-1]['name']:
-            print('  write index', put('library/idx/index.json', idx, 'fix(library): فهرس الشانكات'))
-        man['count'] = len(man['items'])
-        print('  write manifest count', put('library/manifest.json', man, 'fix(library): ضبط عدد المانيفست'))
-        # head.items بطاقات زيها زي الشانكات: منمسحهاش، بنشيل بس المكرر مع الشانكات
-        chunk_set = set(chunk_ids(chunks))
-        keep_head = [i for i in head.get('items', []) if i['id'] not in chunk_set]
-        for i in keep_head:
-            if i['id'] not in byid:
-                byid[i['id']] = i
-        head['items'] = keep_head
-        head['count'] = len(keep_head) + sum(len(c['items']) for c in chunks)
-        print('  write head', head['count'], put('library/idx/head.json', head, 'fix(library): head.count = head.items + الشانكات'))
-        # ٤) تحقق
-        man2, idx2, chunks2, head2 = load_state()
-        missing2, dups2, orphan2 = report(man2, chunks2, head2)
-        ok = (not missing2 and not dups2
-              and head2['count'] == len(head_ids(head2)) + sum(len(c['items']) for c in chunks2))
-        print('RECONCILE', 'PASS' if ok else 'FAIL')
+        cids = chunk_ids(chunks)
+        total = len(head.get('items', [])) + len(cids)
+        ok = head.get('count') == total
+        print('VERIFY', 'PASS' if ok else 'FAIL', '| manifest=%d cards=%d head.count=%s'
+              % (len(man['items']), total, head.get('count')))
         return 0 if ok else 1
     finally:
         release_lock()
-
-
-if __name__ == '__main__':
-    ap = argparse.ArgumentParser()
-    sub = ap.add_subparsers(dest='cmd', required=True)
-    pa = sub.add_parser('add')
-    pa.add_argument('--id', required=True); pa.add_argument('--title', required=True); pa.add_argument('--url', required=True)
-    pa.add_argument('--mb', type=float, default=0.0); pa.add_argument('--section', default='شورتس السلسلة الدينية')
-    pa.add_argument('--kind', default='ديني'); pa.add_argument('--at', default=datetime.date.today().isoformat())
-    pa.add_argument('--tag', default='religious'); pa.add_argument('--poster', default=None)
-    pa.add_argument('--duration', type=float, default=None, help='مدة الفيديو بالثواني (تُكتب في المانيفست كـ duration_s)')
-    pa.set_defaults(func=cmd_add)
-    pc = sub.add_parser('check'); pc.set_defaults(func=cmd_check)
-    pf = sub.add_parser('fill-duration'); pf.add_argument('--map', required=True); pf.set_defaults(func=cmd_fill_duration)
-    pr = sub.add_parser('reconcile'); pr.add_argument('--dry', action='store_true'); pr.set_defaults(func=cmd_reconcile)
-    pu = sub.add_parser('update')
-    pu.add_argument('--id', required=True); pu.add_argument('--url', default=None)
-    pu.add_argument('--poster', default=None); pu.add_argument('--mb', type=float, default=None)
-    pu.add_argument('--duration', type=float, default=None)
-    pu.add_argument('--hash', default=None, help='sha256 للفيديو الجديد')
-    pu.set_defaults(func=cmd_update)
-    args = ap.parse_args()
-    sys.exit(args.func(args))
