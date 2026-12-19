@@ -123,6 +123,7 @@ try:
             _f.write(it['url'] + '\n')
         for n, it in hik:
             _f.write(it['url'] + '\n')
+
 except Exception as _e:
     print('warn: could not write /tmp/vl-new-links.txt', _e)
 
@@ -131,6 +132,44 @@ for n, it in hik:
     jpg = ROOT / 'cartoon' / f'hikayat-ep{n}.jpg'
     poster = f'https://mo444444444444444-coder.github.io/video-library/cartoon/hikayat-ep{n}.jpg' if jpg.exists() else (it.get('poster') or '')
     new_h.append(card_hikayat(it['title'], n, it['url'], poster))
+
+# الشورتس: كل صف short-* مالوش كارت
+shorts = []
+for it in items:
+    t = it['id'].split('/')[-1]
+    u = it.get('url') or ''
+    if not u or base(u) in have:
+        continue
+    if re.match(r'short-(hikayat|kz)-ep', t):
+        shorts.append(it)
+
+
+def _short_num(it):
+    m = re.search(r'ep(\d+)', it['id'].split('/')[-1])
+    return int(m.group(1)) if m else 0
+
+
+shorts.sort(key=lambda it: (-_short_num(it), it['id']))
+
+new_s = []
+for it in shorts:
+    t = it['id'].split('/')[-1]
+    n = _short_num(it)
+    own = ROOT / 'cartoon' / (t + '.jpg')
+    ep = ROOT / 'cartoon' / f'hikayat-ep{n}.jpg'
+    if ep.exists():
+        poster = f'https://mo444444444444444-coder.github.io/video-library/cartoon/hikayat-ep{n}.jpg'
+    elif own.exists():
+        poster = f'https://mo444444444444444-coder.github.io/video-library/cartoon/{t}.jpg'
+    else:
+        poster = it.get('poster') or ''
+    new_s.append(card_hikayat(it['title'], n, it['url'], poster))
+try:
+    with open('/tmp/vl-new-links.txt', 'a') as _f:
+        for _it in shorts:
+            _f.write(_it['url'] + '\n')
+except Exception as _e:
+    print('warn: shorts links', _e)
 
 new_k = []
 for n, it in kz:
@@ -156,6 +195,15 @@ for p in parts:
     out.append(p)
 html2 = ''.join(out)
 
+# مجموعة «شورتس» تحت الحلقات الكاملة (آخر مجموعة)
+if new_s:
+    _m = re.search(r'<p class="more" id="more">', html2)
+    _ins = ''.join(new_s) + '\n'
+    if _m:
+        html2 = html2[:_m.start()] + '<div class="gtitle">شورتس</div>\n' + _ins + html2[_m.start():]
+    else:
+        html2 = html2.replace('</main>', '<div class="gtitle">شورتس</div>\n' + _ins + '</main>')
+
 # إصلاح data-q لكروت hikayat 41–45 (كلها مكتوب فيها 40)
 for n in (41, 42, 43, 44, 45):
     pat = re.compile(r'(<article class="card" data-q="[^"]*?) 40 cartoon 40(">\s*<div class="thumb">.*?data-src="[^"]*/hikayat-ep%d[^"]*")' % n, re.S)
@@ -164,10 +212,11 @@ for n in (41, 42, 43, 44, 45):
 cards2 = re.findall(r'<article class="card".*?</article>', html2, re.S)
 n_cards = len(cards2)
 n_comp = sum(1 for c in cards2 if 'comp-' in c)
-n_eps = n_cards - n_comp
-new_count = f'<p class="count">{ar(n_eps)} حلقة + {ar(n_comp)} مجمعات</p>'
+n_short = sum(1 for c in cards2 if re.search(r'/short-(hikayat|kz)-ep', c))
+n_eps = n_cards - n_comp - n_short
+new_count = f'<p class="count">{ar(n_eps)} حلقة + {ar(n_comp)} مجمعات + {ar(n_short)} شورتس</p>'
 html2, k = re.subn(r'<p class="count">[^<]*</p>', new_count, html2, count=1)
 if k != 1:
     sys.exit('FAIL no page counter found')
 PAGE.write_text(html2, encoding='utf-8')
-print('cards', len(cards), '->', n_cards, '| added hikayat', len(new_h), '| added kz', len(new_k), '| counter', n_eps, '+', n_comp)
+print('cards', len(cards), '->', n_cards, '| added hikayat', len(new_h), '| added kz', len(new_k), '| added shorts', len(new_s), '| counter', n_eps, '+', n_comp, '+', n_short)

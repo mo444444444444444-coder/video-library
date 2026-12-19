@@ -23,8 +23,9 @@ m = re.search(r'<p class="count">([^<]*)</p>', html)
 if not m:
     sys.exit('FAIL: no page counter')
 nums = [int(x) for x in re.findall(r'\d+', m.group(1).translate(AR))]
-want = (len(cards) - comp, comp)
-got = (nums[0], nums[1] if len(nums) > 1 else None)
+n_short = sum(1 for c in cards if re.search(r'/short-(hikayat|kz)-ep', c))
+want = (len(cards) - comp - n_short, comp, n_short)
+got = (nums[0], nums[1] if len(nums) > 1 else None, nums[2] if len(nums) > 2 else None)
 print('cards', len(cards), '| counter says', got, '| expected', want, flush=True)
 if got != want:
     sys.exit('FAIL: counter %r != cards %r' % (got, want))

@@ -55,6 +55,41 @@ for n, url in sorted(targets.items()):
     else:
         failed.append(n)
 
+
+# أغلفة الشورتس: لو مفيش غلاف للحلقة الأم، نعمل غلاف من فيديو الشورت نفسه
+import re as _re2
+_short_targets = {}
+for it in man['items']:
+    t = it['id'].split('/')[-1]
+    if not _re2.match(r'short-(hikayat|kz)-ep', t):
+        continue
+    u = it.get('url') or ''
+    if not u:
+        continue
+    ep = _re2.search(r'ep(\d+)', t)
+    if ep and (CART / ('hikayat-ep%s.jpg' % ep.group(1))).exists():
+        continue
+    if (CART / (t + '.jpg')).exists():
+        continue
+    _short_targets[t] = u
+
+for slug, url in sorted(_short_targets.items()):
+    out = CART / (slug + '.jpg')
+    ok = False
+    for attempt in range(2):
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '3', '-i', url,
+                            '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '5', str(out)],
+                           capture_output=True, text=True)
+        if r.returncode == 0 and out.exists() and out.stat().st_size > 2000:
+            ok = True
+            break
+        time.sleep(1.5 * (attempt + 1))
+    if ok:
+        done.append(slug)
+    else:
+        failed.append(slug)
+print('short covers made', len(_short_targets) - len([f for f in failed if isinstance(f, str) and f.startswith('short-')]), '| short failed', len([f for f in failed if isinstance(f, str) and f.startswith('short-')]))
+
 print('covers made', len(done), '| already there', 86 - len(targets) - 0, '| failed', failed)
 if failed:
     sys.exit('FAIL: %d covers missing: %s' % (len(failed), failed))
