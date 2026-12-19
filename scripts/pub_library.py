@@ -443,9 +443,41 @@ def cmd_fill_duration(a):
 
 
 def cmd_check(a):
+    """فحص: 0 لو مفيش عطل حقيقي، 1 لو فيه كارت ناقص أو id متكرر أو head.count غلط.
+
+    صفوف الـfold (مراجعة مطوية على حلقة موجودة، أو نسخة تانية لنفس الـURL)
+    بتتعدّ folded ومش بتتحسب ناقصة — الباني بيسيبها في المانيفست بالتصميم.
+    """
     man, idx, chunks, head = load_state()
-    missing, dups, orphan = report(man, chunks, head)
-    return 0 if not missing and not dups else 1
+    mids = [i['id'] for i in man['items']]
+    cids = chunk_ids(chunks)
+    hids = head_ids(head)
+    cards = set(cids) | set(hids)
+    urled = url_carded(man, cards)
+    folded, missing = [], []
+    for i in man['items']:
+        if i['id'] in cards:
+            continue
+        why = skip_row(i, cards, urled)
+        if why == 'revision' and REV_ROW.sub('', i['id']) not in cards:
+            why = None   # مراجعة من غير كارت للحلقة الأصلية = محتاجة كارت
+        (folded if why else missing).append(i['id'])
+    dup_ids = sorted({x for x in cids if cids.count(x) > 1})
+    dup_cross = sorted(set(cids) & set(hids))
+    orphans = sorted(x for x in set(cids) if x not in set(mids))
+    head_ok = head.get('count') == len(hids) + len(cids)
+    print('manifest=%d | cards=%d (chunks=%d + head=%d) | folded=%d | missing=%d | dup_ids=%d | orphans=%d | head.count=%s %s'
+          % (len(mids), len(cards), len(cids), len(hids), len(folded), len(missing),
+             len(dup_ids) + len(dup_cross), len(orphans), head.get('count'), 'OK' if head_ok else 'MISMATCH'))
+    if missing:
+        print('  كروت ناقصة:', missing[:10])
+    if dup_ids or dup_cross:
+        print('  ids متكررة:', (dup_ids + dup_cross)[:10])
+    if orphans:
+        print('  يتيمة في الشانكات:', orphans[:10])
+    ok = not missing and not dup_ids and not dup_cross and head_ok
+    print('CHECK', 'PASS' if ok else 'FAIL')
+    return 0 if ok else 1
 
 
 def cmd_reconcile(a):
