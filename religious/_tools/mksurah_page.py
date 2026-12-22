@@ -38,8 +38,13 @@ SLUG = {1:'fatiha',2:'baqara',3:'imran',4:'nisa',5:'maida',6:'anam',7:'araf',8:'
         110:'nasr',111:'masad',112:'ikhlas',113:'falaq',114:'nas'}
 
 
+NAMES = Path(__file__).resolve().parent / 'surah_names.json'
+
+
 def surah_names():
-    """name -> number. Uses quran.json when present, else a built-in name list."""
+    """name -> number, from the bundled surah_names.json (quran.json is only a fallback)."""
+    if NAMES.exists():
+        return {k: int(v) for k, v in json.load(open(NAMES, encoding='utf-8')).items()}
     names = {}
     if QURAN.exists():
         for s in json.load(open(QURAN))['surahs']:
