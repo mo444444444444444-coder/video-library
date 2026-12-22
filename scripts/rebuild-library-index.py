@@ -73,6 +73,13 @@ for f in sorted(D.glob('*.json')):
             prev_titles[r['id']] = t
 
 # one card per URL, then one card per episode
+#
+# NOTE (22 Dec 2026): manifest rows > index cards is EXPECTED, not lost rows.
+# The gap is duplicate video URLs (same file listed under two ids) and old
+# revisions (-r1/-r2/-v2/-v3) folded into their episode's card. Every folded
+# row is recorded and printed, and the build fails loudly if any row would
+# vanish without being recorded. See library/idx/README.md before treating a
+# manifest/index difference as a bug.
 by_url, order, folded_url = {}, [], []
 for r in items:
     u = r['url']
